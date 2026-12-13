@@ -1,0 +1,158 @@
+{
+  "surah": 78,
+  "name": "an-Nabaʾ",
+  "englishName": "The Momentous News",
+  "arabicName": "ٱلنَّبَإ",
+  "ayahCount": 40,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 77,
+      "name": "al-Mursalāt"
+    },
+    "next": {
+      "surah": 79,
+      "name": "an-Nāziʿāt"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan (2017)",
+      "note": "Proposed by Nouman Ali Khan (2017)",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Obnoxiously questioning Judgment Day",
+          "from": 1,
+          "to": 5
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Worldly life in pairs",
+          "from": 6,
+          "to": 16,
+          "innerStructure": "B"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Judgment Day",
+          "from": 17,
+          "to": 20
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Hell and Heaven",
+          "from": 21,
+          "to": 36
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Humbled on Judgment Day",
+          "from": 37,
+          "to": 40
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with the disbelievers facetiously asking one another about the Day of Judgment. They speak of it arrogantly, as though the Day will never occur. Allah censures them, then returns to Judgment Day in the conclusion, where He contrasts their arrogance with the total humility shown by all on that Day.",
+            "On that Day, all will stand in rows, without a word shared between them except by Allah’s permission. Those who joked about the Day of Judgment in this life will stand before their inevitable punishment in the next, saying, “If only I were dust!”",
+            "These connections build on the work of al-Biqāʿī in Naẓm al-Durar."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "These are two distinct sections in which Allah pairs items together. [B] juxtaposes the earth with the mountains, the sky with the sun, the night with the day, and the rain with vegetation.",
+            "In [B′], Allah sets the despair and punishment of Hell beside the delights and rewards of Paradise."
+          ]
+        },
+        "C": {
+          "heading": "[C], the center",
+          "paragraphs": [
+            "The sūrah centers on the inevitability of Judgment Day, a summary of everything before and after this section. The Day is coming, and it will be momentous."
+          ]
+        }
+      },
+      "innerStructures": {
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "ring",
+              "label": "Ring",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "from": 6,
+                  "to": 7
+                },
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "from": 8,
+                  "to": 8
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "from": 9,
+                  "to": 9
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "from": 10,
+                  "to": 11
+                },
+                {
+                  "label": "D′",
+                  "pair": "D",
+                  "from": 12,
+                  "to": 13
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "[D] asks us to take a vast view of the earth, in which we find the largest structures to be the mountains. [D′] asks us to take an expansive view of the sky, in which we find the largest structure to be the sun."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "In [E], Allah says He created us in pairs, male and female. In [E′], He pairs the night and the day together.",
+            "This is echoed in Sūrat al-Layl (92:1–3), where Allah swears by the night and the day, and by He who created the male and female."
+          ]
+        },
+        "F": {
+          "heading": "[F], the center",
+          "paragraphs": [
+            "Sleep is the only subject left without its pair. One might expect it to be paired with waking up. The central theme of this sūrah is the Day of Judgment, when humanity will truly wake up to reality.",
+            "It is as if this pairing is left unsaid to suggest that, just as it is obvious that waking follows sleep, it should be obvious that resurrection follows death, the sleep of the grave."
+          ]
+        }
+      }
+    }
+  ]
+}

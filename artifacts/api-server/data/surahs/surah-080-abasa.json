@@ -1,0 +1,477 @@
+{
+  "surah": 80,
+  "name": "ʿAbasa",
+  "englishName": "He Frowned",
+  "arabicName": "عَبَسَ",
+  "ayahCount": 42,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 79,
+      "name": "an-Nāziʿāt"
+    },
+    "next": {
+      "surah": 81,
+      "name": "at-Takwīr"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": null,
+      "note": "Six sections that turn between C and C′.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Two categories of people",
+          "from": 1,
+          "to": 10,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Time for our records",
+          "from": 11,
+          "to": 16,
+          "innerStructure": "B"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Journey of the human being",
+          "from": 17,
+          "to": 23,
+          "innerStructure": "C"
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Journey of our sustenance",
+          "from": 24,
+          "to": 32,
+          "innerStructure": "C"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Time for our accounting",
+          "from": 33,
+          "to": 37
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Two categories of people",
+          "from": 38,
+          "to": 42
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins and ends with two categories of people. In [A], one group comes looking to be “purified,” while another will “not be purified,” seeing itself as “free of need.” The ending returns to these same two groups on the Day of Judgment: those who purified themselves are “rejoicing at good news,” while the disbelievers are covered in dust and darkness.",
+            "There is also a parallel in faces. The sūrah opens with the Messenger’s frown and the Companion’s blindness, and closes with faces that are “bright” and “laughing,” and others with “dust upon them.”"
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "[B] turns to how our deeds are recorded in this life: both the record and those who record it. Its twin describes the chaos of the Day we stand for accounting, when everyone is preoccupied with what is to come.",
+            "The pairing may suggest that we preoccupy ourselves with our record in this life, so we are not as preoccupied at our accounting in the next."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "Some orientalists, Montgomery Watt for example, claimed that [C′], the journey of our sustenance, has no place in this sūrah. Reflecting on its placement reveals an amazing parallel with the journey of the human being right before it.",
+            "Open the inner structure of C to see the two journeys matched line by line."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "mirror",
+              "label": "Mirror",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "from": 1,
+                  "to": 2
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "from": 3,
+                  "to": 4
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "from": 5,
+                  "to": 7
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "from": 8,
+                  "to": 10
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "ring",
+              "label": "Ring",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "from": 11,
+                  "to": 13
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "from": 14,
+                  "to": 14
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "from": 15,
+                  "to": 16
+                }
+              ]
+            },
+            {
+              "id": "parallels",
+              "label": "Parallels",
+              "shape": "parallel",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "B3",
+                  "pair": "B3",
+                  "from": 11,
+                  "to": 11
+                },
+                {
+                  "label": "B3′",
+                  "pair": "B3",
+                  "from": 12,
+                  "to": 12
+                },
+                {
+                  "label": "B4",
+                  "pair": "B4",
+                  "from": 13,
+                  "to": 13
+                },
+                {
+                  "label": "B4′",
+                  "pair": "B4",
+                  "from": 14,
+                  "to": 14
+                },
+                {
+                  "label": "B5",
+                  "pair": "B5",
+                  "from": 15,
+                  "to": 15
+                },
+                {
+                  "label": "B5′",
+                  "pair": "B5",
+                  "from": 16,
+                  "to": 16
+                }
+              ]
+            }
+          ]
+        },
+        "C": {
+          "appliesTo": [
+            "C",
+            "C′"
+          ],
+          "views": [
+            {
+              "id": "parallel",
+              "label": "Parallel",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "C1",
+                  "pair": "C1",
+                  "from": 17,
+                  "to": 18
+                },
+                {
+                  "label": "C2",
+                  "pair": "C2",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "C3",
+                  "pair": "C3",
+                  "from": 20,
+                  "to": 20
+                },
+                {
+                  "label": "C4",
+                  "pair": "C4",
+                  "from": 21,
+                  "to": 23
+                },
+                {
+                  "label": "C1′",
+                  "pair": "C1",
+                  "from": 24,
+                  "to": 24
+                },
+                {
+                  "label": "C2′",
+                  "pair": "C2",
+                  "from": 25,
+                  "to": 25
+                },
+                {
+                  "label": "C3′",
+                  "pair": "C3",
+                  "from": 26,
+                  "to": 31
+                },
+                {
+                  "label": "C4′",
+                  "pair": "C4",
+                  "from": 32,
+                  "to": 32
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "The outsides of this inner mirror address the blind man and the Messenger ﷺ turning away from him."
+          ]
+        },
+        "A2": {
+          "heading": "[A2] / [A2′]",
+          "paragraphs": [
+            "The center sets the two groups side by side. One came hoping to be “purified”; the other thought himself without need and “will not be purified.”"
+          ]
+        },
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "Both are described as karīm (honorable, noble). Our record and its recorders are both held in high esteem."
+          ]
+        },
+        "B2": {
+          "heading": "[B2], the center",
+          "paragraphs": [
+            "The center describes the two outer parts: the “exalted” records held in the highest level of Paradise, and the “purified” scribes who record our deeds."
+          ]
+        },
+        "B3": {
+          "heading": "[B3] / [B3′]",
+          "paragraphs": [
+            "The purpose of the reminder, stated and then answered.",
+            "These parallels were observed by Sharif Randhawa."
+          ]
+        },
+        "B4": {
+          "heading": "[B4] / [B4′]",
+          "paragraphs": [
+            "The medium: the honored sheets, and their description."
+          ]
+        },
+        "B5": {
+          "heading": "[B5] / [B5′]",
+          "paragraphs": [
+            "The scribes: the messenger-angels, and their description."
+          ]
+        },
+        "C1": {
+          "heading": "[C1] / [C1′]",
+          "paragraphs": [
+            "Both implore “mankind (al-insān)” to reflect on what is about to come. How were we created? Where does our food come from?"
+          ]
+        },
+        "C2": {
+          "heading": "[C2] / [C2′]",
+          "paragraphs": [
+            "The human being was made from a single drop, as our food is made from the many drops of water rained down from the heavens."
+          ]
+        },
+        "C3": {
+          "heading": "[C3] / [C3′]",
+          "paragraphs": [
+            "Allah “eased the way” out of the mother for the child, as seeds find their way up through the earth. And as each baby comes out unique, the same raindrops bring out a variety of plant life."
+          ]
+        },
+        "C4": {
+          "heading": "[C4] / [C4′]",
+          "paragraphs": [
+            "We die and return to the earth awaiting resurrection. The plants are eaten, their seeds return to the earth, and the cycle begins again.",
+            "When we see our food, we are being invited to reflect on our life and our resurrection."
+          ]
+        }
+      }
+    },
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "George Archer (2015), slightly modified",
+      "note": "Proposed by George Archer (2015), slightly modified",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The Messenger frowns and is distracted",
+          "from": 1,
+          "to": 10
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "This is a reminder for those who listen",
+          "from": 11,
+          "to": 16
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "May the human perish! How ungrateful of him!",
+          "from": 17,
+          "to": 17
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "From what did He create him?",
+          "from": 18,
+          "to": 18
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "From a drop! He created him, and determined him",
+          "from": 19,
+          "to": 19
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Then He made the way easy for him",
+          "from": 20,
+          "to": 20
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Then He caused him to die and buried him",
+          "from": 21,
+          "to": 21
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Then, when He pleases, He will raise him",
+          "from": 22,
+          "to": 22
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "By no means! He has not accomplished what He commanded him",
+          "from": 23,
+          "to": 23
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Water is sent down and food is provided",
+          "from": 24,
+          "to": 32
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The faces of the dead, the damned preoccupied",
+          "from": 33,
+          "to": 42
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "Both sections speak of people’s facial expressions and preoccupations."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The reminder sent down from the heavens is set against the nourishment provided by the descent of water."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "Both condemn the inaction and ingratitude of the human."
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "Creation contrasted with resurrection, the second creation."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "Birth versus death."
+          ]
+        },
+        "F": {
+          "heading": "[F], the center",
+          "paragraphs": [
+            "The sūrah circles around the call to an easy path."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

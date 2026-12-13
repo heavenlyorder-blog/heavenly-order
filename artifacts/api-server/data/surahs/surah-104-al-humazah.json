@@ -1,0 +1,75 @@
+{
+  "surah": 104,
+  "name": "al-Humazah",
+  "englishName": "The Slanderer",
+  "arabicName": "ٱلْهُمَزَة",
+  "ayahCount": 9,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 103,
+      "name": "al-ʿAṣr"
+    },
+    "next": {
+      "surah": 105,
+      "name": "al-Fīl"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": null,
+      "note": "Four sections that turn on wealth.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Condemnation of verbal attacks that hurt one’s heart",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Always counting wealth",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "He thinks his wealth will make him immortal",
+          "from": 3,
+          "to": 3
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Punishment is a fire that reaches the heart",
+          "from": 4,
+          "to": 9
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins by condemning two very hurtful verbal affronts: slandering and mocking. Though not a physical assault, these crimes cut deep into the mind and heart of the one attacked.",
+            "So it is fitting that the corresponding section describes the punishment for this crime, mentioning specifically that the fire rises over “the hearts” of the offenders. This is the only place in the Quran where this particular punishment is mentioned."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The center focuses on the test of wealth. Being wealthy is not a crime in itself. It becomes a major offense when one obsesses over wealth and believes it can replace the eternal abode of the Hereafter."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

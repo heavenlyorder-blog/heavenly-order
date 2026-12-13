@@ -1,0 +1,2030 @@
+{
+  "surah": 2,
+  "name": "al-Baqarah",
+  "englishName": "The Cow",
+  "arabicName": "ٱلْبَقَرَة",
+  "ayahCount": 286,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 1,
+      "name": "al-Fātiḥah"
+    },
+    "next": {
+      "surah": 3,
+      "name": "Āl ʿImrān"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "seven",
+      "label": "Seven parts",
+      "shape": "ring",
+      "credit": "Raymond Farrin, expanded by Nouman Ali Khan and Sharif Randhawa",
+      "note": "Proposed by Raymond Farrin, expanded by Nouman Ali Khan and Sharif Randhawa",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Believers vs disbelievers",
+          "from": 1,
+          "to": 39,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Criticism of the Israelites",
+          "from": 40,
+          "to": 121,
+          "innerStructure": "B"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Abraham’s legacy",
+          "from": 122,
+          "to": 141,
+          "innerStructure": "C"
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "The change of prayer direction to the Kaʿbah",
+          "from": 142,
+          "to": 152,
+          "innerStructure": "D"
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Restoring Abraham’s legacy",
+          "from": 153,
+          "to": 177,
+          "innerStructure": "C′"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Laws for the new Muslim nation",
+          "from": 178,
+          "to": 242,
+          "innerStructure": "B′"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The struggle of the believers against the disbelievers",
+          "from": 243,
+          "to": 286,
+          "innerStructure": "A′"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah opens and closes with the believers. The opening describes them as those who believe “in what was sent down to you and what was sent down before you” (4). The closing echoes this: “The Messenger has believed in what was sent down to him from his Master, and so have the believers” (285).",
+            "Both sections also turn to Allah’s power to give life and return it. Section [A] reminds mankind that they were lifeless and He gave them life, then He will cause them to die and bring them back (28). Section [A′] shows that same power in three short accounts of resurrection (258-260)."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Both sections deliver law to a community. In Section [B], Moses brings the covenant to the Children of Israel, and they repeatedly fail to keep it. In Section [B′], the Prophet brings law to the new Muslim community, and they are told to “enter into submission completely (*udkhulū fī al-silmi kāffah*)” (208).",
+            "The two sections share a list of who is owed kindness. The covenant with the Israelites includes good treatment of parents, relatives, orphans, and the needy (83). When the believers ask what to spend, the answer names the same people in the same order, adding the traveler (215)."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "Abraham is tested (*ibtalā*) and passes, and he and Ishmael build the Kaʿbah (124-127). In the matching section, the believers are told, “We will surely test you (*la-nabluwannakum*)” (155), and Ṣafā and Marwah, part of the pilgrimage to the House Abraham built, are named among the symbols of Allah (158).",
+            "Section [C] ends with Abraham’s descendants called back to his monotheism (130-133). Section [C′] warns against those who follow the ways of their fathers and set up rivals to Allah (165-170)."
+          ]
+        },
+        "D": {
+          "heading": "[D], the center",
+          "paragraphs": [
+            "The center is the change of prayer direction to the Kaʿbah and the naming of the Muslims as “a middle nation (*ummatan wasaṭan*)” (143). Āyah 143 is also the halfway point of the sūrah’s 286 āyāt.",
+            "Before it, the focus is the Children of Israel and Abraham’s legacy. After it, the sūrah addresses the new community that inherits that legacy."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "a1",
+              "label": "A1 · The believers",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1.1",
+                  "pair": "A1.1",
+                  "title": "Alif. Lām. Mīm. This is the scripture concerning which there is no doubt, a guidance for the God-conscious",
+                  "from": 1,
+                  "to": 2
+                },
+                {
+                  "label": "A1.2",
+                  "pair": "A1.2",
+                  "title": "those who believe in the unseen",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A1.3",
+                  "pair": "A1.3",
+                  "title": "and establish the prayer",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    4,
+                    5
+                  ],
+                  "enStartsAt": "establish prayer"
+                },
+                {
+                  "label": "A1.3′",
+                  "pair": "A1.3",
+                  "title": "and spend out of what We provided them",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    6,
+                    8
+                  ],
+                  "enStartsAt": "and spend out of what"
+                },
+                {
+                  "label": "A1.2′",
+                  "pair": "A1.2",
+                  "title": "those who believe in what was sent down to you and what was sent down before you, and in the afterlife, they are certain",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "A1.1′",
+                  "pair": "A1.1",
+                  "title": "It is they who are on guidance from their Master and they who are the successful",
+                  "from": 5,
+                  "to": 5
+                }
+              ]
+            },
+            {
+              "id": "a2",
+              "label": "A2 · The disbelievers",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A2.1",
+                  "pair": "A2.1",
+                  "title": "Whether you warn those who disbelieve or not, they will not believe; their hearts, vision, and hearing are sealed",
+                  "from": 6,
+                  "to": 7
+                },
+                {
+                  "label": "A2.2",
+                  "pair": "A2.2",
+                  "title": "Among the people are those who say, “We believe,” but do not really believe; they seek to deceive but only deceive themselves",
+                  "from": 8,
+                  "to": 10
+                },
+                {
+                  "label": "A2.3",
+                  "pair": "A2.3",
+                  "title": "When it is said to them, “Do not cause corruption,” they say, “We are only reformers,” but it is they who are the corrupters",
+                  "from": 11,
+                  "to": 12
+                },
+                {
+                  "label": "A2.3′",
+                  "pair": "A2.3",
+                  "title": "When it is said to them, “Believe,” they say, “Shall we believe as the fools believe?” But it is they who are the fools",
+                  "from": 13,
+                  "to": 13
+                },
+                {
+                  "label": "A2.2′",
+                  "pair": "A2.2",
+                  "title": "When they meet the believers they say, “We believe,” but to their devils they say, “We were only mocking”",
+                  "from": 14,
+                  "to": 16
+                },
+                {
+                  "label": "A2.1′",
+                  "pair": "A2.1",
+                  "title": "They are deaf, dumb, blind; they lit a fire but Allah took away its light",
+                  "from": 17,
+                  "to": 20
+                }
+              ]
+            },
+            {
+              "id": "a3",
+              "label": "A3 · Allah and creation, belief in the revelation, and resurrection",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A3.1",
+                  "pair": "A3.1",
+                  "title": "Mankind, worship your Master who created you and made the earth and sky for you; do not set up rivals to Him while you know",
+                  "from": 21,
+                  "to": 22
+                },
+                {
+                  "label": "A3.2",
+                  "pair": "A3.2",
+                  "title": "Disbelievers and revelation",
+                  "from": 23,
+                  "to": 24
+                },
+                {
+                  "label": "A3.3",
+                  "pair": "A3.3",
+                  "title": "Paradise for those who believe and perform good deeds",
+                  "from": 25,
+                  "to": 25
+                },
+                {
+                  "label": "A3.2′",
+                  "pair": "A3.2",
+                  "title": "Disbelievers and revelation",
+                  "from": 26,
+                  "to": 27
+                },
+                {
+                  "label": "A3.1′",
+                  "pair": "A3.1",
+                  "title": "He gave you life and will resurrect you; He created for you all that is on the earth and made seven skies; He knows all things",
+                  "from": 28,
+                  "to": 29
+                }
+              ]
+            },
+            {
+              "id": "a4",
+              "label": "A4 · Adam and the angels",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A4.1",
+                  "pair": "A4.1",
+                  "title": "Allah announces to the angels that He will create a vicegerent",
+                  "from": 30,
+                  "to": 30,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A4.2",
+                  "pair": "A4.2",
+                  "title": "The angels question; Allah responds, “I know what you do not know”",
+                  "from": 30,
+                  "to": 30,
+                  "words": [
+                    10,
+                    28
+                  ],
+                  "enStartsAt": "They said"
+                },
+                {
+                  "label": "A4.3",
+                  "pair": "A4.3",
+                  "title": "Allah teaches Adam all the names; the angels are told to inform of them if they can",
+                  "from": 31,
+                  "to": 31
+                },
+                {
+                  "label": "A4.4",
+                  "pair": "A4.4",
+                  "title": "The angels confess, “Exalted are You! We have no knowledge except what You taught us”",
+                  "from": 32,
+                  "to": 32
+                },
+                {
+                  "label": "A4.3′",
+                  "pair": "A4.3",
+                  "title": "Adam informs the angels of the names",
+                  "from": 33,
+                  "to": 33,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A4.2′",
+                  "pair": "A4.2",
+                  "title": "“Did I not tell you that I know the unseen of the heavens and the earth?”",
+                  "from": 33,
+                  "to": 33,
+                  "words": [
+                    8,
+                    22
+                  ],
+                  "enStartsAt": "He said, \"Did I not tell you"
+                },
+                {
+                  "label": "A4.1′",
+                  "pair": "A4.1",
+                  "title": "Allah commands the angels to bow down to Adam",
+                  "from": 34,
+                  "to": 34,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                }
+              ]
+            },
+            {
+              "id": "a5",
+              "label": "A5 · Adam and Satan",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A5.1",
+                  "pair": "A5.1",
+                  "title": "Satan refuses to bow down to Adam; Satan was one of the disbelievers",
+                  "from": 34,
+                  "to": 34,
+                  "words": [
+                    7,
+                    13
+                  ],
+                  "enStartsAt": "except for Iblees"
+                },
+                {
+                  "label": "A5.2",
+                  "pair": "A5.2",
+                  "title": "Adam and Eve are told to dwell in the Garden but not to approach a certain tree",
+                  "from": 35,
+                  "to": 35
+                },
+                {
+                  "label": "A5.3",
+                  "pair": "A5.3",
+                  "title": "Satan causes them to slip; they are all commanded to “go down”",
+                  "from": 36,
+                  "to": 36
+                },
+                {
+                  "label": "A5.4",
+                  "pair": "A5.4",
+                  "title": "“Adam received words from his Master and He accepted his repentance”",
+                  "from": 37,
+                  "to": 37
+                },
+                {
+                  "label": "A5.3′",
+                  "pair": "A5.3",
+                  "title": "They are all commanded to “go down”",
+                  "from": 38,
+                  "to": 38,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A5.2′",
+                  "pair": "A5.2",
+                  "title": "“Whoever follows My guidance, there will be no fear upon them nor will they grieve”",
+                  "from": 38,
+                  "to": 38,
+                  "words": [
+                    5,
+                    17
+                  ],
+                  "enStartsAt": "And when guidance comes"
+                },
+                {
+                  "label": "A5.1′",
+                  "pair": "A5.1",
+                  "title": "“Those who disbelieve and deny Our signs, they are the companions of the Fire”",
+                  "from": 39,
+                  "to": 39
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "b1",
+              "label": "B1 · Address to the Israelites",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "title": "Address to the Israelites: Believe and be faithful",
+                  "from": 40,
+                  "to": 46
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "title": "Address to the Israelites: Beware the Day of Judgment; Allah saved you from Pharaoh’s persecution",
+                  "from": 47,
+                  "to": 50
+                },
+                {
+                  "label": "B3",
+                  "pair": "B3",
+                  "title": "Address to the Israelites: You worshiped the golden calf, but Allah was willing to turn to you in forgiveness",
+                  "from": 51,
+                  "to": 54
+                },
+                {
+                  "label": "B4",
+                  "pair": "B4",
+                  "title": "Address to the Israelites: You repeatedly disbelieved and violated the covenant",
+                  "from": 55,
+                  "to": 73
+                },
+                {
+                  "label": "B5",
+                  "pair": "B5",
+                  "title": "Hearts are likened to stones",
+                  "from": 74,
+                  "to": 74
+                },
+                {
+                  "label": "B4′",
+                  "pair": "B4",
+                  "title": "Address to the believers: Do you hope the Israelites will believe when they repeatedly disbelieved and violated the covenant?",
+                  "from": 75,
+                  "to": 91
+                },
+                {
+                  "label": "B3′",
+                  "pair": "B3",
+                  "title": "Address to the Israelites: You disbelieved by worshiping the golden calf",
+                  "from": 92,
+                  "to": 93
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "title": "Address to the Messenger: The disbelieving Israelites covet this world and are merely delaying their punishment",
+                  "from": 94,
+                  "to": 96
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "title": "Address to the Messenger: Most of the Israelites disbelieve",
+                  "from": 97,
+                  "to": 103
+                }
+              ]
+            },
+            {
+              "id": "b6",
+              "label": "B6 · Faith versus disbelief in the messengers",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B6",
+                  "pair": "B6",
+                  "title": "Faith versus disbelief in the messengers and revelations",
+                  "from": 104,
+                  "to": 106,
+                  "endWord": 11
+                },
+                {
+                  "label": "B7",
+                  "pair": "B7",
+                  "title": "Allah owns and has power over all things",
+                  "from": 106,
+                  "to": 107,
+                  "startWord": 12,
+                  "enStartsAt": "Do you not know"
+                },
+                {
+                  "label": "B8",
+                  "pair": "B8",
+                  "title": "Exchange of faith for disbelief; People of the Scripture wish they could turn you from your faith; establish prayer and give alms",
+                  "from": 108,
+                  "to": 110
+                },
+                {
+                  "label": "B9",
+                  "pair": "B9",
+                  "title": "They say no one will enter Paradise except Jews or Christians",
+                  "from": 111,
+                  "to": 111
+                },
+                {
+                  "label": "B10",
+                  "pair": "B10",
+                  "title": "Rather, whoever submits to Allah will have their reward with Him",
+                  "from": 112,
+                  "to": 112
+                },
+                {
+                  "label": "B9′",
+                  "pair": "B9",
+                  "title": "The Jews and Christians accuse each other of having nothing to stand on; Allah will judge between them",
+                  "from": 113,
+                  "to": 113
+                },
+                {
+                  "label": "B8′",
+                  "pair": "B8",
+                  "title": "Who is more unjust than those who prevent Allah’s name from being mentioned in places of worship?",
+                  "from": 114,
+                  "to": 114
+                },
+                {
+                  "label": "B7′",
+                  "pair": "B7",
+                  "title": "Allah owns and has power over all things",
+                  "from": 115,
+                  "to": 117
+                },
+                {
+                  "label": "B6′",
+                  "pair": "B6",
+                  "title": "Faith versus disbelief in the messengers and revelations",
+                  "from": 118,
+                  "to": 121
+                }
+              ]
+            }
+          ]
+        },
+        "C": {
+          "appliesTo": [
+            "C"
+          ],
+          "views": [
+            {
+              "id": "c1",
+              "label": "C1 · Abraham and the Kaʿbah",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "C1",
+                  "pair": "C1",
+                  "title": "Remember My favor on you; Abraham’s Master tested him and he fulfilled the tests; Allah will make him a leader for mankind",
+                  "from": 122,
+                  "to": 124,
+                  "endWord": 11
+                },
+                {
+                  "label": "C2",
+                  "pair": "C2",
+                  "title": "Abraham asks about his descendants, but Allah states that His covenant will not cover the wrongdoers",
+                  "from": 124,
+                  "to": 124,
+                  "words": [
+                    12,
+                    19
+                  ],
+                  "enStartsAt": "[Abraham] said"
+                },
+                {
+                  "label": "C3",
+                  "pair": "C3",
+                  "title": "Allah makes the Kaʿbah a sanctuary and commands Abraham and Ishmael to purify it",
+                  "from": 125,
+                  "to": 125
+                },
+                {
+                  "label": "C4",
+                  "pair": "C4",
+                  "title": "Abraham asks Allah to make Makkah “a secure city” and to “provide fruits” for its believers; Allah will provide for both, but drive those who disbelieve into the Fire",
+                  "from": 126,
+                  "to": 126
+                },
+                {
+                  "label": "C3′",
+                  "pair": "C3",
+                  "title": "Abraham and Ishmael raise the foundations of the Kaʿbah",
+                  "from": 127,
+                  "to": 127
+                },
+                {
+                  "label": "C2′",
+                  "pair": "C2",
+                  "title": "Abraham and Ishmael ask Allah to raise among their descendants a messenger who will make them a submitting (*muslim*) nation",
+                  "from": 128,
+                  "to": 129
+                },
+                {
+                  "label": "C1′",
+                  "pair": "C1",
+                  "title": "Only a fool would turn away from the religion of Abraham; Jacob and his sons were on the way of submission to Allah",
+                  "from": 130,
+                  "to": 133
+                }
+              ]
+            },
+            {
+              "id": "c5",
+              "label": "C5 · The way of Abraham",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "C5",
+                  "pair": "C5",
+                  "title": "“That is a community that has passed on. It will have what it has earned, and you will have what you have earned”",
+                  "from": 134,
+                  "to": 134
+                },
+                {
+                  "label": "C6",
+                  "pair": "C6",
+                  "title": "They say, ‘Be Jews’ or ‘Be Christians.’ Say: We follow the religion of Abraham, plain monotheism",
+                  "from": 135,
+                  "to": 135
+                },
+                {
+                  "label": "C7",
+                  "pair": "C7",
+                  "title": "“Say: We believe in Allah and what was revealed to us and to Abraham, Ishmael, Isaac, Jacob and the tribes… And it is to Him that we submit”",
+                  "from": 136,
+                  "to": 136
+                },
+                {
+                  "label": "C8",
+                  "pair": "C8",
+                  "title": "If they believe in what you believe in, then they are guided, but if they turn away, then Allah is sufficient for you",
+                  "from": 137,
+                  "to": 137
+                },
+                {
+                  "label": "C7′",
+                  "pair": "C7",
+                  "title": "“Ours is the dye of Allah. And whose dye is better than Allah’s? And it is Him that we worship”",
+                  "from": 138,
+                  "to": 138
+                },
+                {
+                  "label": "C6′",
+                  "pair": "C6",
+                  "title": "Do you argue about Allah while He is our Master and yours? Do you say that Abraham, Ishmael, Isaac, Jacob and the tribes were Jews or Christians?",
+                  "from": 139,
+                  "to": 140
+                },
+                {
+                  "label": "C5′",
+                  "pair": "C5",
+                  "title": "“That is a community that has passed on. It will have what it has earned, and you will have what you have earned”",
+                  "from": 141,
+                  "to": 141
+                }
+              ]
+            }
+          ]
+        },
+        "D": {
+          "appliesTo": [
+            "D"
+          ],
+          "views": [
+            {
+              "id": "d1",
+              "label": "D1 · The change of prayer direction",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "D1",
+                  "pair": "D1",
+                  "title": "Allah guides whom He wills; the Messenger is a witness over you; the change in prayer direction is a test of faithfulness",
+                  "from": 142,
+                  "to": 143
+                },
+                {
+                  "label": "D2",
+                  "pair": "D2",
+                  "title": "Command to the Messenger: turn your face toward the Sacred Mosque; the People of the Book will never accept this direction",
+                  "from": 144,
+                  "to": 146
+                },
+                {
+                  "label": "D3",
+                  "pair": "D3",
+                  "title": "The truth is from your Master, so do not doubt; each community has its own direction, so race to do good",
+                  "from": 147,
+                  "to": 148
+                },
+                {
+                  "label": "D2′",
+                  "pair": "D2",
+                  "title": "Command to the Messenger and the Muslims: turn your faces toward the Sacred Mosque and do not fear the wrongdoers",
+                  "from": 149,
+                  "to": 150
+                },
+                {
+                  "label": "D1′",
+                  "pair": "D1",
+                  "title": "We have sent a messenger from among you, teaching you the Scripture and wisdom; remember Me and do not be ungrateful",
+                  "from": 151,
+                  "to": 152
+                }
+              ]
+            }
+          ]
+        },
+        "C′": {
+          "appliesTo": [
+            "C′"
+          ],
+          "views": [
+            {
+              "id": "c9",
+              "label": "C9 · Patience and monotheism",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "C9",
+                  "pair": "C9",
+                  "title": "Seek help through patience and prayer; Allah will test you with loss of lives and wealth, but give good news to the patient",
+                  "from": 153,
+                  "to": 157
+                },
+                {
+                  "label": "C10",
+                  "pair": "C10",
+                  "title": "Ṣafā and Marwah are among the symbols of Allah; those who conceal the Scripture and do not repent will be punished",
+                  "from": 158,
+                  "to": 162
+                },
+                {
+                  "label": "C11",
+                  "pair": "C11",
+                  "title": "Monotheism and faith, polytheism and disbelief",
+                  "from": 163,
+                  "to": 173
+                },
+                {
+                  "label": "C10′",
+                  "pair": "C10",
+                  "title": "Those who conceal the Scripture will be punished in the Fire",
+                  "from": 174,
+                  "to": 176
+                },
+                {
+                  "label": "C9′",
+                  "pair": "C9",
+                  "title": "Righteousness is in faith, spending on the needy, prayer and alms, keeping promises, and patience in poverty, hardship, and battle",
+                  "from": 177,
+                  "to": 177
+                }
+              ]
+            },
+            {
+              "id": "c11",
+              "label": "C11 · Monotheism and polytheism",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "Opening",
+                  "pair": null,
+                  "role": "opening",
+                  "title": "Monotheism and the signs of Allah",
+                  "from": 163,
+                  "to": 164
+                },
+                {
+                  "label": "C11.1",
+                  "pair": "C11.1",
+                  "title": "People follow their ancestors in worshiping rivals to Allah; they will be punished severely",
+                  "from": 165,
+                  "to": 167
+                },
+                {
+                  "label": "C11.2",
+                  "pair": "C11.2",
+                  "title": "Injunction: eat what is good and lawful from the earth",
+                  "from": 168,
+                  "to": 169
+                },
+                {
+                  "label": "C11.1′",
+                  "pair": "C11.1",
+                  "title": "Disbelievers say, “We follow the ways of our fathers,” but their fathers were not guided",
+                  "from": 170,
+                  "to": 171
+                },
+                {
+                  "label": "C11.2′",
+                  "pair": "C11.2",
+                  "title": "Injunction: eat of the good Allah has provided you; He has only forbidden carrion, pig, blood, and what is dedicated to other than Him",
+                  "from": 172,
+                  "to": 173
+                }
+              ]
+            },
+            {
+              "id": "164",
+              "label": "164 · The signs in āyah 164",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "164-A",
+                  "pair": "164-A",
+                  "title": "Indeed, in the creation of the heavens and the earth; the alternation of the night and the day",
+                  "from": 164,
+                  "to": 164,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "164-B",
+                  "pair": "164-B",
+                  "title": "the ships that sail the sea for the benefit of humanity",
+                  "from": 164,
+                  "to": 164,
+                  "words": [
+                    9,
+                    16
+                  ],
+                  "enStartsAt": "and the [great] ships"
+                },
+                {
+                  "label": "164-C",
+                  "pair": "164-C",
+                  "title": "the rain sent down by Allah from the sky",
+                  "from": 164,
+                  "to": 164,
+                  "words": [
+                    17,
+                    23
+                  ],
+                  "enStartsAt": "and what Allāh has sent down"
+                },
+                {
+                  "label": "164-D",
+                  "pair": "164-D",
+                  "title": "reviving the earth after its death; the scattering of all kinds of creatures throughout it",
+                  "from": 164,
+                  "to": 164,
+                  "words": [
+                    24,
+                    33
+                  ],
+                  "enStartsAt": "giving life thereby"
+                },
+                {
+                  "label": "164-C′",
+                  "pair": "164-C",
+                  "title": "the directing of the winds",
+                  "from": 164,
+                  "to": 164,
+                  "words": [
+                    34,
+                    35
+                  ],
+                  "enStartsAt": "and [His] directing of the winds"
+                },
+                {
+                  "label": "164-B′",
+                  "pair": "164-B",
+                  "title": "and the clouds held in place",
+                  "from": 164,
+                  "to": 164,
+                  "words": [
+                    36,
+                    37
+                  ],
+                  "enStartsAt": "and the clouds controlled"
+                },
+                {
+                  "label": "164-A′",
+                  "pair": "164-A",
+                  "title": "between the heaven and the earth, are signs for people who reason",
+                  "from": 164,
+                  "to": 164,
+                  "words": [
+                    38,
+                    43
+                  ],
+                  "enStartsAt": "between the heaven and earth"
+                }
+              ]
+            }
+          ]
+        },
+        "B′": {
+          "appliesTo": [
+            "B′"
+          ],
+          "views": [
+            {
+              "id": "b11",
+              "label": "B11 · Laws for the new nation",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B11",
+                  "pair": "B11",
+                  "title": "Legal retribution for murder; wills",
+                  "from": 178,
+                  "to": 182
+                },
+                {
+                  "label": "B12",
+                  "pair": "B12",
+                  "title": "Fasting and marital relations",
+                  "from": 183,
+                  "to": 187
+                },
+                {
+                  "label": "B13",
+                  "pair": "B13",
+                  "title": "Consuming others’ wealth unjustly",
+                  "from": 188,
+                  "to": 188
+                },
+                {
+                  "label": "B14",
+                  "pair": "B14",
+                  "title": "Answers to questions about superstitions",
+                  "from": 189,
+                  "to": 189
+                },
+                {
+                  "label": "B15",
+                  "pair": "B15",
+                  "title": "Fighting",
+                  "from": 190,
+                  "to": 194
+                },
+                {
+                  "label": "B16",
+                  "pair": "B16",
+                  "title": "Spending; pilgrimage, sacrifice, and seeking Allah’s bounty",
+                  "from": 195,
+                  "to": 203
+                },
+                {
+                  "label": "B17",
+                  "pair": "B17",
+                  "title": "Hypocrisy",
+                  "from": 204,
+                  "to": 206
+                },
+                {
+                  "label": "B18",
+                  "pair": "B18",
+                  "title": "Enter into Islam wholeheartedly",
+                  "from": 207,
+                  "to": 208
+                },
+                {
+                  "label": "B17′",
+                  "pair": "B17",
+                  "title": "Deviation and disbelief",
+                  "from": 209,
+                  "to": 214
+                },
+                {
+                  "label": "B16′",
+                  "pair": "B16",
+                  "title": "Spending",
+                  "from": 215,
+                  "to": 215
+                },
+                {
+                  "label": "B15′",
+                  "pair": "B15",
+                  "title": "Fighting",
+                  "from": 216,
+                  "to": 218
+                },
+                {
+                  "label": "B14′",
+                  "pair": "B14",
+                  "title": "Answers to questions about wine and gambling",
+                  "from": 219,
+                  "to": 219,
+                  "words": [
+                    1,
+                    14
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B13′",
+                  "pair": "B13",
+                  "title": "Spending; orphans",
+                  "from": 219,
+                  "to": 220,
+                  "startWord": 15,
+                  "enStartsAt": "And they ask you what they should spend"
+                },
+                {
+                  "label": "B12′",
+                  "pair": "B12",
+                  "title": "Marital relations",
+                  "from": 221,
+                  "to": 226
+                },
+                {
+                  "label": "B11′",
+                  "pair": "B11",
+                  "title": "Divorce and compensation; children; death and widows",
+                  "from": 227,
+                  "to": 242
+                }
+              ]
+            }
+          ]
+        },
+        "A′": {
+          "appliesTo": [
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "a6",
+              "label": "A6 · The struggle of the believers",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A6",
+                  "pair": "A6",
+                  "title": "To Allah is the return; aid against the disbelieving people; faith in all of Allah’s messengers",
+                  "from": 243,
+                  "to": 253
+                },
+                {
+                  "label": "A7",
+                  "pair": "A7",
+                  "title": "Spending for the sake of Allah; be conscious of a Day of no trade, friendship, or intercession",
+                  "from": 254,
+                  "to": 254
+                },
+                {
+                  "label": "A8",
+                  "pair": "A8",
+                  "title": "Allah’s attributes and unfaltering maintenance of the creation",
+                  "from": 255,
+                  "to": 255
+                },
+                {
+                  "label": "A9",
+                  "pair": "A9",
+                  "title": "Allah guides whom He wills; He helps the believers",
+                  "from": 256,
+                  "to": 257
+                },
+                {
+                  "label": "A8′",
+                  "pair": "A8",
+                  "title": "Resurrection, tied to Allah’s control over creation",
+                  "from": 258,
+                  "to": 260
+                },
+                {
+                  "label": "A7′",
+                  "pair": "A7",
+                  "title": "Spending properly; be conscious of a Day when every soul will receive what it has earned",
+                  "from": 261,
+                  "to": 283
+                },
+                {
+                  "label": "A6′",
+                  "pair": "A6",
+                  "title": "To Allah is the return; aid against the disbelieving people; faith in all messengers",
+                  "from": 284,
+                  "to": 286
+                }
+              ]
+            },
+            {
+              "id": "a6-1",
+              "label": "A6.1 · Saul and the Israelites",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A6.1",
+                  "pair": "A6.1",
+                  "title": "Allah saved the thousands who fled their homes in fear of death by causing them to die and reviving them; “Allah is full of bounty to people, but most people are ungrateful”",
+                  "from": 243,
+                  "to": 243
+                },
+                {
+                  "label": "A6.2",
+                  "pair": "A6.2",
+                  "title": "Encouragement to fight in Allah’s cause",
+                  "from": 244,
+                  "to": 245
+                },
+                {
+                  "label": "A6.3",
+                  "pair": "A6.3",
+                  "title": "The Israelite elites’ claim that they would fight was proven false",
+                  "from": 246,
+                  "to": 246
+                },
+                {
+                  "label": "A6.4",
+                  "pair": "A6.4",
+                  "title": "Allah makes Saul king",
+                  "from": 247,
+                  "to": 247,
+                  "words": [
+                    1,
+                    35
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A6.5",
+                  "pair": "A6.5",
+                  "title": "“Allah gives His kingdom to whom He wills. Allah is Extensive, Knowing”",
+                  "from": 247,
+                  "to": 247,
+                  "words": [
+                    36,
+                    43
+                  ],
+                  "enStartsAt": "And Allāh gives His sovereignty"
+                },
+                {
+                  "label": "A6.4′",
+                  "pair": "A6.4",
+                  "title": "A divine sign of Saul’s kingship, the return of the Ark of the Covenant",
+                  "from": 248,
+                  "to": 248
+                },
+                {
+                  "label": "A6.3′",
+                  "pair": "A6.3",
+                  "title": "Most of the Israelites fail Saul’s test of discipline and do not take part in the battle",
+                  "from": 249,
+                  "to": 249
+                },
+                {
+                  "label": "A6.2′",
+                  "pair": "A6.2",
+                  "title": "The believing soldiers pray for victory over the disbelieving people",
+                  "from": 250,
+                  "to": 250
+                },
+                {
+                  "label": "A6.1′",
+                  "pair": "A6.1",
+                  "title": "Allah gave them victory; “Allah is full of bounty to all peoples”",
+                  "from": 251,
+                  "to": 251
+                }
+              ]
+            },
+            {
+              "id": "a8-1",
+              "label": "A8.1 · Āyat al-Kursī",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A8.1",
+                  "pair": "A8.1",
+                  "title": "Allah, there is no deity except Him, the Ever-Living, the Sustainer of all existence",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A8.2",
+                  "pair": "A8.2",
+                  "title": "Neither drowsiness overtakes Him nor sleep",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    8,
+                    12
+                  ],
+                  "enStartsAt": "Neither drowsiness"
+                },
+                {
+                  "label": "A8.3",
+                  "pair": "A8.3",
+                  "title": "To Him belongs whatever is in the heavens and whatever is on the earth",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    13,
+                    19
+                  ],
+                  "enStartsAt": "To Him belongs"
+                },
+                {
+                  "label": "A8.4",
+                  "pair": "A8.4",
+                  "title": "Who is it that can intercede with Him except by His permission?",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    20,
+                    26
+                  ],
+                  "enStartsAt": "Who is it that can intercede"
+                },
+                {
+                  "label": "A8.5",
+                  "pair": "A8.5",
+                  "title": "He knows what is before them and what will be after them",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    27,
+                    32
+                  ],
+                  "enStartsAt": "He knows what is"
+                },
+                {
+                  "label": "A8.4′",
+                  "pair": "A8.4",
+                  "title": "and they encompass nothing of His knowledge except what He wills",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    33,
+                    40
+                  ],
+                  "enStartsAt": "and they encompass not"
+                },
+                {
+                  "label": "A8.3′",
+                  "pair": "A8.3",
+                  "title": "His Kursī extends over the heavens and the earth",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    41,
+                    44
+                  ],
+                  "enStartsAt": "His Kursī extends"
+                },
+                {
+                  "label": "A8.2′",
+                  "pair": "A8.2",
+                  "title": "and their preservation tires Him not",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    45,
+                    47
+                  ],
+                  "enStartsAt": "and their preservation"
+                },
+                {
+                  "label": "A8.1′",
+                  "pair": "A8.1",
+                  "title": "And He is the Exalted, the Greatest",
+                  "from": 255,
+                  "to": 255,
+                  "words": [
+                    48,
+                    50
+                  ],
+                  "enStartsAt": "And He is the Most High"
+                }
+              ]
+            },
+            {
+              "id": "a7-1",
+              "label": "A7.1 · Spending",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A7.1",
+                  "pair": "A7.1",
+                  "title": "Motivation for reward",
+                  "from": 261,
+                  "to": 262
+                },
+                {
+                  "label": "A7.2",
+                  "pair": "A7.2",
+                  "title": "How to give",
+                  "from": 263,
+                  "to": 263
+                },
+                {
+                  "label": "A7.3",
+                  "pair": "A7.3",
+                  "title": "Sincerity and having the right intention when giving",
+                  "from": 264,
+                  "to": 266
+                },
+                {
+                  "label": "A7.4",
+                  "pair": "A7.4",
+                  "title": "What to give",
+                  "from": 267,
+                  "to": 267
+                },
+                {
+                  "label": "A7.3′",
+                  "pair": "A7.3",
+                  "title": "Sincerity and having the right intention when giving",
+                  "from": 268,
+                  "to": 272
+                },
+                {
+                  "label": "A7.2′",
+                  "pair": "A7.2",
+                  "title": "Whom to give",
+                  "from": 273,
+                  "to": 273
+                },
+                {
+                  "label": "A7.1′",
+                  "pair": "A7.1",
+                  "title": "Motivation for reward",
+                  "from": 274,
+                  "to": 274
+                }
+              ]
+            },
+            {
+              "id": "a7-5",
+              "label": "A7.5 · Usury",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A7.5",
+                  "pair": "A7.5",
+                  "title": "Earning and justifying through the use of usury",
+                  "from": 275,
+                  "to": 275
+                },
+                {
+                  "label": "A7.6",
+                  "pair": "A7.6",
+                  "title": "Allah destroys usury and enhances charity",
+                  "from": 276,
+                  "to": 276
+                },
+                {
+                  "label": "A7.7",
+                  "pair": "A7.7",
+                  "title": "Believers protect their faith through prayer and charity",
+                  "from": 277,
+                  "to": 277
+                },
+                {
+                  "label": "A7.7′",
+                  "pair": "A7.7",
+                  "title": "Believers protect their faith by leaving usury",
+                  "from": 278,
+                  "to": 278
+                },
+                {
+                  "label": "A7.6′",
+                  "pair": "A7.6",
+                  "title": "Allah wages war against the one indulging in usury; Allah encourages charity",
+                  "from": 279,
+                  "to": 280
+                },
+                {
+                  "label": "A7.5′",
+                  "pair": "A7.5",
+                  "title": "We will all be compensated according to what we earned",
+                  "from": 281,
+                  "to": 281
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1.1": {
+          "heading": "[A1.1] / [A1.1′]",
+          "paragraphs": [
+            "The first structure in this sūrah begins and ends with guidance. The Quran is called *hudā* (guidance) for the God-conscious, and the believers are described as on *hudā* from their Master."
+          ]
+        },
+        "A1.2": {
+          "heading": "[A1.2] / [A1.2′]",
+          "paragraphs": [
+            "Both these sections highlight the virtue of faith. The God-conscious are those who *yuʾminūna* (believe) in the unseen and, as described in the complementary section, *yuʾminūna* in what was revealed to the Messenger, what was revealed to the previous prophets, and in the afterlife."
+          ]
+        },
+        "A1.3": {
+          "heading": "[A1.3] / [A1.3′]",
+          "paragraphs": [
+            "The center focuses on actions: establishing prayer and spending on good causes. Thus, the entire mirror structure summarizes what it means to be a believer. One must recognize guidance, believe in it, and then act according to it."
+          ]
+        },
+        "A2.1": {
+          "heading": "[A2.1] / [A2.1′]",
+          "paragraphs": [
+            "The sealing of the hearts, vision, and hearing is paired with them being described later on as deaf, dumb, and blind. Their disbelief has cost them all faculties for comprehension."
+          ]
+        },
+        "A2.2": {
+          "heading": "[A2.2] / [A2.2′]",
+          "paragraphs": [
+            "Allah describes people who say “*āmannā* (we believed),” but they do not truly believe. They try to deceive Allah and the believers, but they only succeed in deceiving themselves.",
+            "Supplementing this, they are quoted as saying to the believers, “*āmannā* (we believed),” in an attempt to deceive and mock them. However, Allah says that it is in fact they who are mocked, and their efforts will not benefit them."
+          ]
+        },
+        "A2.3": {
+          "heading": "[A2.3] / [A2.3′]",
+          "paragraphs": [
+            "Both sections share very similar wording. Both begin, “*wa idhā qīla la-hum* (and when it is said to them), ‘Do not cause corruption’ / ‘Believe,’ they say…” And both end, “*alā inna-hum hum* (but it is they, they are the) corrupters / fools.”"
+          ]
+        },
+        "A3.1": {
+          "heading": "[A3.1] / [A3.1′]",
+          "paragraphs": [
+            "This section begins by imploring mankind to worship our Master who “*khalaqa-kum* (created you).” Allah then lists the things He created, like the earth, sky, and our sustenance. The opening ends with Allah criticizing the disbelievers for setting up partners with Him “*wa antum taʿlamūn* (while you know).”",
+            "Similarly, the section ends with Allah appealing to His ability to create, and recreate (resurrect) us. He says that He “*khalaqa la-kum* (created for you)” all that is on the earth, and that He made “seven skies.” Finally, it ends with Allah describing Himself as completely “*ʿalīm* (knowing).”"
+          ]
+        },
+        "A3.2": {
+          "heading": "[A3.2] / [A3.2′]",
+          "paragraphs": [
+            "Both parts deal with the disbelievers and their inability to engage with the Quran. When they are challenged to produce a single sūrah to rival the Quran, they fail. And when they cannot meet the Quran’s challenge, they resort to questioning its contents and mocking the examples therein. They cannot compete with Allah’s Word on any level."
+          ]
+        },
+        "A3.3": {
+          "heading": "[A3.3], the center",
+          "paragraphs": [
+            "The ring centers on the believers and their heavenly reward for belief and good actions."
+          ]
+        },
+        "A4.1": {
+          "heading": "[A4.1] / [A4.1′]",
+          "paragraphs": [
+            "The creation of mankind as a vicegerent is linked to his status being recognized by the other creations."
+          ]
+        },
+        "A4.2": {
+          "heading": "[A4.2] / [A4.2′]",
+          "paragraphs": [
+            "Both instances highlight Allah’s knowledge of things no one else is privy to."
+          ]
+        },
+        "A4.3": {
+          "heading": "[A4.3] / [A4.3′]",
+          "paragraphs": [
+            "Adam learns the names of all things and then informs the angels of those names."
+          ]
+        },
+        "A4.4": {
+          "heading": "[A4.4], the center",
+          "paragraphs": [
+            "The angels confess their lack of knowledge and highlight Allah’s complete knowledge and wisdom."
+          ]
+        },
+        "A5.1": {
+          "heading": "[A5.1] / [A5.1′]",
+          "paragraphs": [
+            "Satan’s disobedience and being labeled as one of the “disbelievers (*kāfirīn*)” is paired with those who “disbelieve (*kafarū*)” and are consequently thrown into the Fire."
+          ]
+        },
+        "A5.2": {
+          "heading": "[A5.2] / [A5.2′]",
+          "paragraphs": [
+            "Allah gives Adam and Eve guidance for their life in the Garden. Allah then assures us that we can return to His Garden if we follow His guidance in this life.",
+            "Allah also mentions that those who follow His path will have “no fear upon them nor will they grieve,” which is the state of the inhabitants of the Garden previously mentioned."
+          ]
+        },
+        "A5.3": {
+          "heading": "[A5.3] / [A5.3′]",
+          "paragraphs": [
+            "Both sections highlight mankind and Satan being told to “go down” to Earth because of their transgressions."
+          ]
+        },
+        "A5.4": {
+          "heading": "[A5.4], the center",
+          "paragraphs": [
+            "The ring centers on Allah’s forgiveness. We may occasionally disobey Allah, as was highlighted in the outer sections, but He will accept our repentance so long as we take accountability and commit to coming back to Him."
+          ]
+        },
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "The section begins with an address to the Israelites to believe and fulfill their pact with Allah to be firm in their faith. However, by the end of this entire structure, Allah makes it clear that the Israelites will not believe. They have failed their pact and have denied the Messenger, even though he “has come to them, confirming their own Scriptures.”"
+          ]
+        },
+        "B2": {
+          "heading": "[B2] / [B2′]",
+          "paragraphs": [
+            "Allah reminds the Israelites to fear the Day of Judgment, and that He will not save them from the consequences of their own deeds as He saved them from Pharaoh’s persecution. On the other side, Allah mentions the Israelites’ death, but emphasizes that they fear death because of what they have done. They cling to life because they know the consequences if they were to be judged."
+          ]
+        },
+        "B3": {
+          "heading": "[B3] / [B3′]",
+          "paragraphs": [
+            "The first half shows Allah’s mercy as He mentions the Israelites’ sin of worshiping the calf, but continuously stresses His forgiveness and the possibility of repentance.",
+            "In the second half, Allah again brings up their worship of the calf, but declares that “the love of the calf was rooted in their hearts because of their disbelief.” In other words, they have given up trying to seek repentance for their crimes."
+          ]
+        },
+        "B4": {
+          "heading": "[B4] / [B4′]",
+          "paragraphs": [
+            "The earlier section deals largely with the Israelites of Moses’ time, their repeated acts of disobedience, and their violation of their covenant with Allah. Likewise, the later section focuses on the Israelites of the Messenger’s time. They are accused of very similar crimes as their ancestors. They disobey, commit acts of disbelief, and violate their covenant."
+          ]
+        },
+        "B5": {
+          "heading": "[B5], the center",
+          "paragraphs": [
+            "The center aptly describes the hard hearts of those who have been transgressing in the surrounding text. Though the hearts are hard, not everyone is the same. There are still those who can turn back to Allah and restore life to their spiritual heart."
+          ]
+        },
+        "B6": {
+          "heading": "[B6] / [B6′]",
+          "paragraphs": [
+            "Both sections of the outer ring focus on doubt, mockery, and stubbornness. Instead of believing in the revelation, disbelievers ask nonsensical questions, mock instructions, or refuse to change from their religion to Islam."
+          ]
+        },
+        "B7": {
+          "heading": "[B7] / [B7′]",
+          "paragraphs": [
+            "There is a heavy emphasis in both sections on Allah’s complete control of the heavens and the earth, as well as His oneness."
+          ]
+        },
+        "B8": {
+          "heading": "[B8] / [B8′]",
+          "paragraphs": [
+            "There is a contrast between the messengers being disrespected and the mosques being disrespected. Both are physical representations of Allah’s authority on earth, and yet both are denied their due rights."
+          ]
+        },
+        "B9": {
+          "heading": "[B9] / [B9′]",
+          "paragraphs": [
+            "Both sections deal with the claims of the Christians and the Jews. In the first instance they assert that only people of their faith will attain salvation. In the other, they turn on each other and claim that neither has authority to speak. Neither is correct in their assessment, and it is Allah who will judge between them with justice."
+          ]
+        },
+        "B10": {
+          "heading": "[B10], the center",
+          "paragraphs": [
+            "After all the mockery, disbelief, and false claims on either side of the center, the ring’s central pivot rests on the true believers. Those who submit themselves to Allah and do good will have their reward with their Master, they will have nothing to fear, and they will not grieve."
+          ]
+        },
+        "C1": {
+          "heading": "[C1] / [C1′]",
+          "paragraphs": [
+            "The ring begins with Allah imploring the Israelites to remember His favor upon them. They were blessed by being one of the earliest communities upon guidance. The final part of the ring then says that only a fool would turn away from the way of Abraham, as if to say that turning away from Islam is like turning away from Allah’s favor.",
+            "Allah also mentions Abraham’s leadership qualities in the beginning. The conclusion similarly highlights his legacy by recording how Abraham was able to teach and transfer his religion to many generations after himself."
+          ]
+        },
+        "C2": {
+          "heading": "[C2] / [C2′]",
+          "paragraphs": [
+            "Abraham is concerned for his future descendants and asks Allah if His covenant will encompass them all. Allah responds with a qualified yes in [C2], but Abraham’s prayer for a messenger to come from his progeny in [C2′] is answered with the coming of the Prophet Muḥammad. Both sections are concerned with Abraham’s future generations."
+          ]
+        },
+        "C3": {
+          "heading": "[C3] / [C3′]",
+          "paragraphs": [
+            "Both parts highlight the responsibility of Abraham and Ishmael to build and purify the Kaʿbah."
+          ]
+        },
+        "C4": {
+          "heading": "[C4], the center",
+          "paragraphs": [
+            "At the heart of this passage is Abraham’s prayer for the safety and security of Makkah. This is fitting, as the next section, [D], focuses on the change in prayer direction from Jerusalem, a city ravaged by war and famine throughout the ages, to Makkah, a town that has been Divinely declared a sanctuary."
+          ]
+        },
+        "C5": {
+          "heading": "[C5] / [C5′]",
+          "paragraphs": [
+            "Allah begins and ends this ring with the exact same message: we will all be held to account for what we did, not what others did."
+          ]
+        },
+        "C6": {
+          "heading": "[C6] / [C6′]",
+          "paragraphs": [
+            "The first section mentions the call of the People of the Book to follow their respective religions, but Allah reframes their request and tells them to follow the way of Abraham. The connected section again mentions Abraham, but goes a step further to imply that not even his family were Jews or Christians."
+          ]
+        },
+        "C7": {
+          "heading": "[C7] / [C7′]",
+          "paragraphs": [
+            "Both sections command us to declare our submission to Allah and His message. In the earlier section we are told to say, “And it is to Him that we submit (*wa-naḥnu la-hu muslimūn*),” while the latter tells us to say, “And it is Him that we worship (*wa-naḥnu la-hu ʿābidūn*).”"
+          ]
+        },
+        "C8": {
+          "heading": "[C8], the center",
+          "paragraphs": [
+            "This ring centers on what may be considered the core message of the section. The People of the Book have two options: submit to Allah as all the previous prophets did, including Abraham and his lineage, or turn away from the message and face the consequences of that decision, as mentioned in the outer ring."
+          ]
+        },
+        "D1": {
+          "heading": "[D1] / [D1′]",
+          "paragraphs": [
+            "Both sections describe what Allah has made of the Muslim community, and both open the same way. “And thus We have made you (*wa kadhālika jaʿalnākum*) a middle nation” (143) is matched by “Just as We have sent among you (*kamā arsalnā fīkum*) a messenger from among you” (151).",
+            "In the first, the Messenger is a witness over the community. In the second, he recites Allah’s āyāt to them, purifies them, and teaches them the Scripture and wisdom. That description answers Abraham’s prayer in Section [C] almost word for word (129)."
+          ]
+        },
+        "D2": {
+          "heading": "[D2] / [D2′]",
+          "paragraphs": [
+            "The command repeats nearly word for word: “So turn your face toward the Sacred Mosque, and wherever you are, turn your faces toward it” (144, 150). The first section says the People of the Scripture will not follow this direction whatever sign they are shown (145). The second gives its purpose: “so that the people will have no argument against you” (150)."
+          ]
+        },
+        "D3": {
+          "heading": "[D3], the center",
+          "paragraphs": [
+            "At the center, the change is affirmed as “the truth from your Master” (147). Each community has a direction it turns to, so the believers are told to race to do good (*fastabiqū al-khayrāt*), because Allah will bring them all together (148). The focus moves from the direction one faces to the good one does."
+          ]
+        },
+        "C9": {
+          "heading": "[C9] / [C9′]",
+          "paragraphs": [
+            "Both sections exhort the believers to patience in hardship. The first promises a test of fear, hunger, and loss of wealth, lives, and fruits, and gives good news to the patient (*al-ṣābirīn*) (155). The second praises those who give their wealth despite loving it and who are patient (*al-ṣābirīn*) in poverty, hardship, and battle (177).",
+            "Each ends with a matching description: “it is they who are the rightly guided” (157) and “it is they who are the God-conscious” (177)."
+          ]
+        },
+        "C10": {
+          "heading": "[C10] / [C10′]",
+          "paragraphs": [
+            "Both sections condemn those who conceal what Allah sent down, and both open with the same words: “Indeed, those who conceal (*inna alladhīna yaktumūna*)” (159, 174).",
+            "In the first, their punishment will not be lightened (162). In the second, Allah will not speak to them on the Day of Resurrection, and they will have a painful punishment (174). Only the first leaves a door open, for those who repent and make clear what they hid (160)."
+          ]
+        },
+        "C11": {
+          "heading": "[C11], the center",
+          "paragraphs": [
+            "The center declares, “Your god is one God; there is no deity except Him” (163). It sets this against those who take rivals (*andād*) to Allah and follow their fathers without guidance (165-171), and it turns to what is good and lawful to eat (168-173). The call to perseverance and the warnings around it rest on this plain monotheism."
+          ]
+        },
+        "B11": {
+          "heading": "[B11] / [B11′]",
+          "paragraphs": [
+            "The ring opens and closes with rights at life’s turning points: retribution for murder and wills before death (178-182), and divorce, widowhood, and provision after death (227-242).",
+            "Both use the same phrase. A bequest is “a duty upon the God-conscious (*ḥaqqan ʿalā al-muttaqīn*)” (180), and provision for divorced women is likewise “a duty upon the God-conscious” (241). The *waṣiyyah* (bequest) of 180 returns in the bequest for widows (240)."
+          ]
+        },
+        "B12": {
+          "heading": "[B12] / [B12′]",
+          "paragraphs": [
+            "Both sections regulate marital relations. During the fasting month, spouses are described as garments for one another (187). The matching section addresses whom to marry, relations during menstruation, and oaths of abstention (221-226).",
+            "Both close their rulings with a similar refrain: Allah makes His āyāt clear to the people “that they may be God-conscious” (187) and “that they may remember” (221)."
+          ]
+        },
+        "B13": {
+          "heading": "[B13] / [B13′]",
+          "paragraphs": [
+            "Both concern the handling of wealth. The first forbids consuming one another’s wealth unjustly (188). The second tells the believers to spend what is beyond their needs and to manage the property of orphans for their good (219b-220)."
+          ]
+        },
+        "B14": {
+          "heading": "[B14] / [B14′]",
+          "paragraphs": [
+            "Both begin with a question put to the Prophet: “They ask you (*yasʾalūnaka*)” about the new moons (189) and about wine and gambling (219a). In each, a common practice is weighed and corrected. Entering houses from the back is not righteousness (189), and the harm of wine and gambling outweighs their benefit (219a)."
+          ]
+        },
+        "B15": {
+          "heading": "[B15] / [B15′]",
+          "paragraphs": [
+            "Both deal with fighting and the sacred months. “Persecution is worse than killing (*al-fitnatu ashaddu min al-qatl*)” (191) is matched by “persecution is greater than killing (*al-fitnatu akbaru min al-qatl*)” (217).",
+            "The first permits fighting those who fight you, without transgressing (190). The second states that fighting has been prescribed, though it is disliked (216)."
+          ]
+        },
+        "B16": {
+          "heading": "[B16] / [B16′]",
+          "paragraphs": [
+            "Both call the believers to spend. “Spend in the way of Allah” (195) opens the first section, which goes on to the pilgrimage and its offerings (196-203). The second answers what to spend and on whom: parents, relatives, orphans, the needy, and the traveler (215)."
+          ]
+        },
+        "B17": {
+          "heading": "[B17] / [B17′]",
+          "paragraphs": [
+            "Both describe people who turn from the truth. The first is the one whose speech impresses but who spreads corruption, seized by pride (*al-ʿizzah*) in sin (204-206). The second warns those who slip after clear proofs have come that Allah is *ʿazīz* (Almighty) (209), and recalls those who were given signs and changed them (211).",
+            "False pride is set against the might that belongs to Allah alone."
+          ]
+        },
+        "B18": {
+          "heading": "[B18], the center",
+          "paragraphs": [
+            "At the center, a person sells himself seeking Allah’s pleasure (207), and the believers are told to “enter into submission completely (*udkhulū fī al-silmi kāffah*)” (208). The laws on either side are the details of that complete submission."
+          ]
+        },
+        "A6": {
+          "heading": "[A6] / [A6′]",
+          "paragraphs": [
+            "The ring opens and closes with the same prayer. The believing soldiers ask, “Grant us victory over the disbelieving people (*fanṣurnā ʿalā al-qawmi al-kāfirīn*)” (250), and the sūrah’s final words repeat it exactly (286).",
+            "Both sections speak of the messengers: “Those messengers, We favored some over others” (253), yet the believers “make no distinction between any of His messengers” (285). Both also point to the return to Allah: “to Him you will be returned” (245) and “to You is the final destination” (285)."
+          ]
+        },
+        "A7": {
+          "heading": "[A7] / [A7′]",
+          "paragraphs": [
+            "Both urge spending before a coming Day. The first describes a Day with no trade (*bayʿ*), no friendship, and no intercession (254). The second returns to trade: “Allah has permitted trade (*al-bayʿ*) and forbidden usury” (275). It closes with the warning, “Be conscious of a Day in which you will be returned to Allah” (281)."
+          ]
+        },
+        "A8": {
+          "heading": "[A8] / [A8′]",
+          "paragraphs": [
+            "Āyat al-Kursī describes Allah as *al-Ḥayy* (the Living) and *al-Qayyūm* (the Sustainer), overtaken by neither drowsiness nor sleep (255).",
+            "The matching section shows that life at work. Abraham’s Master “gives life and causes death” (258), a man is made to die for a hundred years and is raised thinking he stayed a day or part of a day (259), and Abraham is shown how the dead are brought to life (260)."
+          ]
+        },
+        "A9": {
+          "heading": "[A9], the center",
+          "paragraphs": [
+            "At the center, there is no compulsion in religion, and whoever rejects false gods and believes in Allah has grasped the firmest handhold (256). “Allah is the ally of those who believe; He brings them out of darkness into light” (257).",
+            "This is the assurance the whole section turns on: however few the believers are, Allah is their protector and can give them victory."
+          ]
+        },
+        "C11.1": {
+          "heading": "[C11.1] / [C11.1′]",
+          "paragraphs": [
+            "Both sections describe people who follow others in place of Allah. The word *ittabaʿa* (to follow) runs through both. On the Day of Judgment, “those who were followed disown those who followed” (166). And when told to follow what Allah sent down, the disbelievers answer, “Rather, we will follow what we found our fathers upon” (170)."
+          ]
+        },
+        "C11.2": {
+          "heading": "[C11.2] / [C11.2′]",
+          "paragraphs": [
+            "Both are commands to eat what is good. “O mankind, eat of what is on the earth, lawful and good (*ḥalālan ṭayyiban*)” (168) is matched by “O you who believe, eat of the good things (*ṭayyibāt*) We have provided you” (172).",
+            "The first is addressed to all people and warns against following Satan. The second is addressed to the believers and asks them to be grateful."
+          ]
+        },
+        "164-A": {
+          "heading": "[164-A] / [164-A′]",
+          "paragraphs": [
+            "The āyah begins and ends with the heavens and the earth: “the creation of the heavens and the earth” and “between the heaven and the earth.”"
+          ]
+        },
+        "164-B": {
+          "heading": "[164-B] / [164-B′]",
+          "paragraphs": [
+            "Both are things carried along by Allah’s command: ships that run through the sea, and clouds held in place (*musakhkhar*) across the sky."
+          ]
+        },
+        "164-C": {
+          "heading": "[164-C] / [164-C′]",
+          "paragraphs": [
+            "Both come down from or move through the sky to serve the earth: the rain Allah sends down, and the winds He directs."
+          ]
+        },
+        "164-D": {
+          "heading": "[164-D], the center",
+          "paragraphs": [
+            "At the center, the dead earth is brought to life and filled with creatures. The sign at the heart of the āyah is life from death, a theme the sūrah returns to again and again."
+          ]
+        },
+        "A6.1": {
+          "heading": "[A6.1] / [A6.1′]",
+          "paragraphs": [
+            "The ring opens and closes with Allah’s bounty. “Allah is full of bounty to the people (*la-dhū faḍlin ʿalā al-nās*)” (243) is matched by “Allah is full of bounty to all peoples (*dhū faḍlin ʿalā al-ʿālamīn*)” (251).",
+            "In the first, people flee death and Allah brings them back to life. In the last, a small army is given victory."
+          ]
+        },
+        "A6.2": {
+          "heading": "[A6.2] / [A6.2′]",
+          "paragraphs": [
+            "The command to fight in the way of Allah (244) is answered by the soldiers who actually fight, praying for patience and victory over the disbelieving people (250)."
+          ]
+        },
+        "A6.3": {
+          "heading": "[A6.3] / [A6.3′]",
+          "paragraphs": [
+            "Both sections end with the same words. When fighting is prescribed, the Israelites turn away “except a few of them (*illā qalīlan minhum*)” (246). At the river, they all drink “except a few of them (*illā qalīlan minhum*)” (249)."
+          ]
+        },
+        "A6.4": {
+          "heading": "[A6.4] / [A6.4′]",
+          "paragraphs": [
+            "Allah appoints Saul as king, and the people object that he has no wealth (247). The matching section gives the sign of his kingship (*āyata mulkihi*): the return of the Ark (248)."
+          ]
+        },
+        "A6.5": {
+          "heading": "[A6.5], the center",
+          "paragraphs": [
+            "At the center: “Allah gives His kingdom to whom He wills” (247). Kingship, like victory, does not depend on wealth or numbers. The center reinforces the message of the larger ring."
+          ]
+        },
+        "A8.1": {
+          "heading": "[A8.1] / [A8.1′]",
+          "paragraphs": [
+            "Allah begins with two of His names, *al-Ḥayy* (the Living) and *al-Qayyūm* (the Sustainer), and ends with two of His names, *al-ʿAliyy* (the Exalted) and *al-ʿAẓīm* (the Great)."
+          ]
+        },
+        "A8.2": {
+          "heading": "[A8.2] / [A8.2′]",
+          "paragraphs": [
+            "Both point to Allah’s lack of need for rest. He does not sleep, nor does He even tire. Together the two statements cover every kind of tiredness."
+          ]
+        },
+        "A8.3": {
+          "heading": "[A8.3] / [A8.3′]",
+          "paragraphs": [
+            "Allah owns everything in the heavens and on the earth. One might then ask about His control over these domains, since ownership does not always mean control. The matching sentence answers that His control over both is as extensive as His ownership is absolute."
+          ]
+        },
+        "A8.4": {
+          "heading": "[A8.4] / [A8.4′]",
+          "paragraphs": [
+            "Both refer to Allah as the One who grants permission. We need His permission to intercede for others and for others to intercede for us. Likewise, we need His permission to gain knowledge of any kind."
+          ]
+        },
+        "A8.5": {
+          "heading": "[A8.5], the center",
+          "paragraphs": [
+            "At the center, Allah tells us that He knows what is coming and what has already happened. This suits a ring structure, as if to say that what is coming in the passage mirrors what has already occurred."
+          ]
+        },
+        "A7.1": {
+          "heading": "[A7.1] / [A7.1′]",
+          "paragraphs": [
+            "Both sections end with the same promise: “They will have their reward with their Master, and there will be no fear upon them, nor will they grieve” (262, 274)."
+          ]
+        },
+        "A7.2": {
+          "heading": "[A7.2] / [A7.2′]",
+          "paragraphs": [
+            "Both protect the dignity of the one who receives. A kind word is better than charity followed by hurt (263), and the poor who do not beg persistently are to be recognized by their signs (273)."
+          ]
+        },
+        "A7.3": {
+          "heading": "[A7.3] / [A7.3′]",
+          "paragraphs": [
+            "Both separate spending for show from spending for Allah. Those who spend “seeking Allah’s pleasure (*ibtighāʾa marḍāti Allāh*)” (265) are matched by “you do not spend except seeking Allah’s face (*ibtighāʾa wajhi Allāh*)” (272)."
+          ]
+        },
+        "A7.4": {
+          "heading": "[A7.4], the center",
+          "paragraphs": [
+            "At the center: give from the good things you have earned, and do not seek out the worthless to give (267). Allah is Free of need, Praiseworthy."
+          ]
+        },
+        "A7.5": {
+          "heading": "[A7.5] / [A7.5′]",
+          "paragraphs": [
+            "Both turn on what a person earns. Those who consume usury justify it as trade (275), and every soul will be paid in full for what it has earned (281)."
+          ]
+        },
+        "A7.6": {
+          "heading": "[A7.6] / [A7.6′]",
+          "paragraphs": [
+            "“Allah destroys usury and makes charity grow” (276) is matched by war from Allah against those who keep usury, and the reminder that giving the debt away as charity is better (279-280)."
+          ]
+        },
+        "A7.7": {
+          "heading": "[A7.7] / [A7.7′]",
+          "paragraphs": [
+            "Both address the believers. Those who believe, pray, and give charity have their reward (277), and those who believe are told to give up what remains of usury “if you are believers” (278)."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nine",
+      "label": "Nine parts",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan and Sharif Randhawa",
+      "note": "Proposed by Nouman Ali Khan and Sharif Randhawa",
+      "sections": [
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "The heart: believers, disbelievers and hypocrites; enslave yourselves to Allah",
+          "from": 1,
+          "to": 29
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "The story of Adam: seeking beyond the bounds will destroy",
+          "from": 30,
+          "to": 39
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "The Israelites kept failing their laws and tests",
+          "from": 40,
+          "to": 123
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Abraham passed all the tests and was made a leader of all nations",
+          "from": 124,
+          "to": 141
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "The Kaʿbah: a new, balanced nation; change of prayer direction",
+          "from": 142,
+          "to": 152
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Believers will be tested, just as their father Abraham was",
+          "from": 153,
+          "to": 177
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "The laws given to the Muslims: do not disregard them",
+          "from": 178,
+          "to": 260
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Allah’s guidance on greed and money: Satan promises poverty; spending, usury, loans, and trade",
+          "from": 261,
+          "to": 283
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Prayer of the believers: secure faith in our hearts",
+          "from": 284,
+          "to": 286
+        }
+      ],
+      "connections": {
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "The sūrah begins and ends with the heart. The opening divides people by what is in their hearts: belief, a seal over the heart (7), and a disease in the heart (10).",
+            "The closing reminds that Allah will call us to account for what is within ourselves, whether we show it or hide it (284), and ends with the believers’ prayer for pardon, mercy, and help (286)."
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "Adam is given the whole Garden but told not to approach one tree, and Satan causes him to slip (36). The matching section warns against reaching past what is lawful: Satan “promises you poverty” (268), and those who consume usury rise “like one whom Satan has struck into madness” (275).",
+            "In both, Satan leads people past the bounds Allah set, and in both the way back is repentance (37, 279)."
+          ]
+        },
+        "G": {
+          "heading": "[G] / [G′]",
+          "paragraphs": [
+            "The Children of Israel receive laws and repeatedly fail to keep them (40-123). The Muslims receive their own laws and are warned not to disregard them (178-260). The second section even retells an Israelite failure: most of Saul’s army drinks from the river they were told to leave (249)."
+          ]
+        },
+        "H": {
+          "heading": "[H] / [H′]",
+          "paragraphs": [
+            "Abraham is tested and passes, and is made a leader for mankind (124). The believers are told they will be tested the same way, with fear, hunger, and loss, and are given good news if they are patient (155)."
+          ]
+        },
+        "I": {
+          "heading": "[I], the center",
+          "paragraphs": [
+            "The center is the Kaʿbah. The change of prayer direction establishes the Muslims as a balanced nation and the heirs of Abraham’s legacy (142-152)."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

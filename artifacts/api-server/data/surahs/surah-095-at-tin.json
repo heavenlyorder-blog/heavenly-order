@@ -1,0 +1,90 @@
+{
+  "surah": 95,
+  "name": "at-Tīn",
+  "englishName": "The Fig",
+  "arabicName": "ٱلتِّين",
+  "ayahCount": 8,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 94,
+      "name": "ash-Sharḥ"
+    },
+    "next": {
+      "surah": 96,
+      "name": "al-ʿAlaq"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan",
+      "note": "Proposed by Nouman Ali Khan",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Legacy of revelation",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Legacy of the believers",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Humanity’s failing",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Legacy of the believers",
+          "from": 6,
+          "to": 6
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Legacy of revelation",
+          "from": 7,
+          "to": 8
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "There are two widely accepted interpretations of the opening oaths. The first is that they refer to the prophets: Noah (the land of figs), Jesus or Abraham (the land of olives), Moses (Mount Sinai), and Muhammad or Abraham (Makkah). Commentators such as Ibn Kathīr link them to the places where the Prophets of Firm Resolve (*Ulū al-ʿAzm*) were sent.",
+            "The second is that they refer to the lands where revelation was sent down: Jerusalem (figs and olives), Mount Sinai, and Makkah (the secure city). Together, the oaths can be seen as referring to the Message and the Messenger.",
+            "At the other end of the sūrah, Allah questions those who would deny revelation. As the Messenger is told more explicitly elsewhere in the Quran, this is not the first time a prophet has been rejected by his people. The disbelievers of his time, and of ours, are essentially being asked: are you denying the history of revelation that came before? Are you denying Allah and the judgment to come?"
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "After the reference to the prophets, Allah says, as the proof of the oaths, “We have certainly created man in the best of stature.” These messengers of history encourage believers to aspire to the greatness we were created for.",
+            "The paired section says as much, when Allah gives us the formula for striving toward that same greatness: belief and righteous deeds."
+          ]
+        },
+        "C": {
+          "heading": "[C], the center",
+          "paragraphs": [
+            "Where the outer sections highlight humanity’s ability to reach great heights, the center reminds us that we have been brought low by our lack of belief and good deeds."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

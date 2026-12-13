@@ -1,0 +1,69 @@
+{
+  "surah": 91,
+  "name": "ash-Shams",
+  "englishName": "The Sun",
+  "arabicName": "ٱلشَّمْس",
+  "ayahCount": 15,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 90,
+      "name": "al-Balad"
+    },
+    "next": {
+      "surah": 92,
+      "name": "al-Layl"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Three sections, with the soul at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The perfect harmony of creation",
+          "from": 1,
+          "to": 6
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The soul can choose between purification and corruption",
+          "from": 7,
+          "to": 10
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The disobedience and subsequent destruction of Thamūd",
+          "from": 11,
+          "to": 15
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The opening oaths invoke Allah’s grand creation, each part subject, and always obedient, to His will. Despite the alternation of night and day and the differences between the sky and the earth, all are in perfect harmony with one another.",
+            "Contrast this with the tribe of Thamūd. They too were given a command from Allah, but they disobeyed and were destroyed for their actions. They tried to impose their own order on things, and it only led to chaos. Had they obeyed, like the creation around them, they would have been saved."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The soul is special in that it is given a choice between good and evil. We can reflect the harmony and obedience of creation and become purified, or rebel against our better nature and end up corrupted, as past nations did.",
+            "The choice is ours, and the precedent has been shown in the outer ring."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

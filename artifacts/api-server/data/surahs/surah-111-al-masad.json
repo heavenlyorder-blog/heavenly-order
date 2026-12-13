@@ -1,0 +1,89 @@
+{
+  "surah": 111,
+  "name": "al-Masad",
+  "englishName": "The Palm-Fiber",
+  "arabicName": "ٱلْمَسَد",
+  "ayahCount": 5,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 110,
+      "name": "an-Naṣr"
+    },
+    "next": {
+      "surah": 112,
+      "name": "al-Ikhlāṣ"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Five sections, with the flame at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Condemnation of Abu Lahab; reference to his hands",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Wealth and actions will not help him",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Ironic use of his name to condemn Abu Lahab to the Fire",
+          "from": 3,
+          "to": 3
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Wealth and actions will not help his wife",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Condemnation of his wife; reference to her neck",
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with the immediate condemnation of the Messenger’s uncle, Abu Lahab. At the opposite end lie the condemnation and punishment of his disbelieving wife. For Abu Lahab, Allah mentions his “hands,” and for his wife, her “neck.”"
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "In [B], Allah tells us that the wealth and deeds of Abu Lahab will not protect him from the Fire. In [B′], his wife is told the same.",
+            "“The carrier of firewood” holds more than one meaning, describing both her livelihood and her actions. It tells of her work carrying firewood for people, and it refers to how she would drop wood and kindling in the Messenger’s way to obstruct him. Taken together, neither her wealth nor her deeds will benefit her."
+          ]
+        },
+        "C": {
+          "heading": "[C], the center",
+          "paragraphs": [
+            "The center contains the main thesis of the sūrah. Abu Lahab and his wife have been condemned to the Fire for their insolence toward the Messenger.",
+            "Abu Lahab was the uncle’s nickname, meaning “father of the flame,” a reference to his handsomeness and reddish complexion. In an ironic use of the word, Allah uses the same word, *lahab* (flame), to describe the Fire he is destined to enter."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

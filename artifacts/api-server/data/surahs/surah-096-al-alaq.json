@@ -1,0 +1,154 @@
+{
+  "surah": 96,
+  "name": "al-ʿAlaq",
+  "englishName": "The Clot",
+  "arabicName": "ٱلْعَلَق",
+  "ayahCount": 19,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 95,
+      "name": "at-Tīn"
+    },
+    "next": {
+      "surah": 97,
+      "name": "al-Qadr"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": "Nouman Ali Khan, building on Fakhr ad-Dīn ar-Rāzī and Ibn ʿĀshūr",
+      "note": "Proposed by Nouman Ali Khan, building on Fakhr ad-Dīn ar-Rāzī and Ibn ʿĀshūr",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Connect with the Quran to know Allah",
+          "from": 1,
+          "to": 5,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Criminals are arrogant, boastful, and believe they have no need for Allah",
+          "from": 6,
+          "to": 17
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Allah will take care of them, so ignore them",
+          "from": 18,
+          "to": 19,
+          "endWord": 3
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Bow down to Allah and come closer to Him",
+          "from": 19,
+          "to": 19,
+          "words": [
+            4,
+            5
+          ],
+          "enStartsAt": "But"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah, and the Messenger’s mission, began with the five āyāt of [A]. Revelation opened with a command to form a connection with the Quran and develop a relationship with it for our benefit.",
+            "The sūrah concludes as the Messenger is told to perform *sajdah* (bow down) and so draw closer to Allah. The ending gives the goal of reciting the Quran: to develop a relationship with Allah, our Creator, especially through our daily prayers."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The center focuses on the behavior and attitude of the criminals and disbelievers. They are arrogant and boastful, and believe they have no need for Allah or His revelation.",
+            "In response, the Messenger is given a simple solution: ignore them. Allah will take care of them, so the Messenger need not trouble himself with their antics."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "rhythm",
+              "label": "Rhythm",
+              "shape": "ring",
+              "credit": "Neal Robinson",
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "12 counts",
+                  "from": 1,
+                  "to": 1
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "10 counts",
+                  "from": 2,
+                  "to": 2
+                },
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "title": "8 counts",
+                  "from": 3,
+                  "to": 3
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "title": "10 counts",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "12 counts",
+                  "from": 5,
+                  "to": 5
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "The first five āyāt, the first revelation, form a ring in their rhythm, counted by syllables. A long vowel (marked with a line over the letter) counts as two, and a short syllable as one. This is best appreciated in the Arabic.",
+            "The first and last lines each have twelve counts: *Iq-raʾ bis-mi rab-bi-kal la-dhī kha-laq* and *ʿAl-la-mal in-sā-na mā lam yaʿ-lam*."
+          ]
+        },
+        "A2": {
+          "heading": "[A2] / [A2′]",
+          "paragraphs": [
+            "Ten counts each: *Kha-la-qal in-sā-na min ʿa-laq* and *Al-la-dhī ʿal-la-ma bil qa-lam*."
+          ]
+        },
+        "A3": {
+          "heading": "[A3], the center",
+          "paragraphs": [
+            "The shortest line, eight counts, sits at the center: *Iq-raʾ wa-rab-bu-kal ak-ram*."
+          ]
+        }
+      }
+    }
+  ]
+}

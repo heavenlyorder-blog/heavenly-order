@@ -1,0 +1,260 @@
+{
+  "surah": 79,
+  "name": "an-Nāziʿāt",
+  "englishName": "Those Who Drag Forth",
+  "arabicName": "ٱلنَّازِعَات",
+  "ayahCount": 46,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 78,
+      "name": "an-Nabaʾ"
+    },
+    "next": {
+      "surah": 80,
+      "name": "ʿAbasa"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": "Nouman Ali Khan (2017), with modifications",
+      "note": "Adapted, with modifications, from Nouman Ali Khan (2017)",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Judgment Day",
+          "from": 1,
+          "to": 14,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Lessons from history",
+          "from": 15,
+          "to": 26
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Lessons from our current world",
+          "from": 27,
+          "to": 33
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Judgment Day",
+          "from": 34,
+          "to": 46,
+          "innerStructure": "A"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with a set of oaths and descriptions whose meaning is somewhat contested in *tafsīr* (scholarly interpretation). Many believe they describe angels coming down and extracting souls for judgment. Others read them as a raid made by marauders on horseback.",
+            "In either case, the language clearly alludes to the onset of Judgment Day. The scene will be so harrowing that onlookers are left *khāshiʿah* (humbled; afraid). Toward the end of the sūrah, after describing more of the Day, Allah tells the Messenger, “You are only a warner for those who *yakhshā-hā* (fear it).”",
+            "Looked at more closely, [A] and [A′] divide their subject matter in parallel. Open the inner structure to see how."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Allah juxtaposes the story of Pharaoh, a man with a grand empire and power who blasphemously claimed, “I am your Master, most high,” with His own works and signs, showing the works of the former to be nothing in comparison.",
+            "Pharaoh’s story gives us a lesson from history. [B′] describes the creation around us and gives us a practical way to reflect on the signs of Allah right now, unlike Pharaoh, who was shown “the greatest sign” but still rejected faith.",
+            "In this way, the center of the sūrah gives us a lesson from history, which we can apply to the present, to prepare us for the future described in the outer sections.",
+            "These connections build on the work of Ibn ʿĀshūr in al-Taḥrīr wa al-Tanwīr."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A",
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "parallel",
+              "label": "Parallel",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "Description of Judgment Day",
+                  "from": 1,
+                  "to": 9
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "Those skeptical about the Hour",
+                  "from": 10,
+                  "to": 14
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "Description of Judgment Day",
+                  "from": 34,
+                  "to": 41
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "title": "Questioning the Hour",
+                  "from": 42,
+                  "to": 46
+                }
+              ]
+            },
+            {
+              "id": "mirror",
+              "label": "Mirror in A′",
+              "shape": "mirror",
+              "credit": "Ibrahim Khan",
+              "parts": [
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "title": "Description of Judgment Day",
+                  "from": 34,
+                  "to": 36
+                },
+                {
+                  "label": "A4",
+                  "pair": "A4",
+                  "title": "Those who transgressed",
+                  "from": 37,
+                  "to": 39
+                },
+                {
+                  "label": "A4′",
+                  "pair": "A4",
+                  "title": "Those who restrained themselves",
+                  "from": 40,
+                  "to": 41
+                },
+                {
+                  "label": "A3′",
+                  "pair": "A3",
+                  "title": "Warning of Judgment Day",
+                  "from": 42,
+                  "to": 46
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "Both describe the Day of Judgment."
+          ]
+        },
+        "A2": {
+          "heading": "[A2] / [A2′]",
+          "paragraphs": [
+            "In the beginning of the sūrah, the disbelievers skeptically ask, “Will we really be returned to our former state of life? Even after we are decayed bones?” In the same vein, they are quoted again toward the end, asking, “When is [the Hour’s] arrival?”"
+          ]
+        },
+        "A3": {
+          "heading": "[A3] / [A3′]",
+          "paragraphs": [
+            "[A3] describes the coming of Judgment Day, and [A3′] warns of it."
+          ]
+        },
+        "A4": {
+          "heading": "[A4] / [A4′]",
+          "paragraphs": [
+            "Those who transgressed, whose refuge is Hellfire, and those who restrained themselves, whose refuge is Paradise."
+          ]
+        }
+      }
+    }
+  ],
+  "coherence": {
+    "title": "Integrative coherence",
+    "credit": "Nouman Ali Khan (2017)",
+    "intro": "Though this is a relatively short sūrah, it shows a deep sense of integrative coherence. Words and roots return across it, tying its parts together.",
+    "items": [
+      {
+        "ayat": [
+          1,
+          17
+        ],
+        "text": "The sūrah begins with an oath by the angels that violently extract (*gharqā*) the condemned souls. The word shares a root with drowning (*gharaqa*), which may be a subtle reference to the demise of Pharaoh, mentioned a few āyāt later."
+      },
+      {
+        "ayat": [
+          5,
+          22
+        ],
+        "text": "The angels are described as “carrying out (*al-mudabbirāti*) the command.” From the same root, Pharaoh, after seeing Moses’ signs, “turned (*adbara*) and strived.” The One who sends the angels to carry out His command is incomparable to one who has all the worldly power but cannot push back the plans of Allah."
+      },
+      {
+        "ayat": [
+          13,
+          45
+        ],
+        "text": "The resurrection will be “only (*inna-mā*) a single shout.” Just as someone who sees a raid shouts and sounds the alarm, the Messenger is “only (*inna-mā*) a warner.” Both come after Allah quotes the questions of the disbelievers."
+      },
+      {
+        "ayat": [
+          29,
+          46
+        ],
+        "text": "Allah created the sky and “dimmed its night and brought forth its daylight (*aghṭasha layla-hā wa-akhraja ḍuḥā-hā*).” On the Day of Judgment, it will be as if people stayed in the world no more than “one evening or its morning (*ʿashīyatan aw ḍuḥā-hā*).”"
+      },
+      {
+        "ayat": [
+          20,
+          34
+        ],
+        "text": "Pharaoh denied “the greatest sign (*al-āyat al-kubrā*),” and Allah describes Judgment Day as “the Greatest Calamity (*aṭ-ṭāmat al-kubrā*).” Denying Allah’s signs is tied to the Day becoming a calamity."
+      },
+      {
+        "ayat": [
+          22,
+          35,
+          42
+        ],
+        "text": "On Judgment Day, all will remember what they “strived (*saʿā*)” for. Pharaoh turned away from Moses and “strived (*yasʿā*).” All of this is connected to the “Hour (*as-sāʿah*)” that is coming."
+      },
+      {
+        "ayat": [
+          17,
+          37
+        ],
+        "text": "Moses was told to go to Pharaoh because he had “rebelled (*ṭaghā*).” The word returns when Allah warns that whoever “rebelled (*ṭaghā*)” will be in Hell. In other words, do not be like Pharaoh, who rebelled."
+      },
+      {
+        "ayat": [
+          32,
+          42
+        ],
+        "text": "Allah “established (*arsā*)” the mountains on the earth. Later the disbelievers ask, “When will the Hour be established (*mursāhā*)?” How can one question the Hour when the mountains are a physical sign of what Allah can establish?"
+      },
+      {
+        "ayat": [
+          9,
+          19,
+          26,
+          45
+        ],
+        "text": "Fear and humility recur throughout. Sight will be “humbled (*khāshiʿah*)” on Judgment Day. Moses tried to guide Pharaoh so that he would “fear (*takhshā*)” his Master. The story is a lesson for whoever “fears (*yakhshā*).” And the Messenger is only a warner for those who “fear (*yakhshā-hā*)” the Hour."
+      }
+    ]
+  }
+}

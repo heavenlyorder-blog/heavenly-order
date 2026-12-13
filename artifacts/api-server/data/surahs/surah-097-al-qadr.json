@@ -1,0 +1,104 @@
+{
+  "surah": 97,
+  "name": "al-Qadr",
+  "englishName": "The Decree",
+  "arabicName": "ٱلْقَدْر",
+  "ayahCount": 5,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 96,
+      "name": "al-ʿAlaq"
+    },
+    "next": {
+      "surah": 98,
+      "name": "al-Bayyinah"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "parallel",
+      "label": "Parallel",
+      "shape": "parallel",
+      "credit": null,
+      "note": "Six sections in two parallel halves.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The Quran came down on that Night",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Knowledge held exclusively by Allah",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Virtue of the Night",
+          "from": 3,
+          "to": 3
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Angels come down every year on that Night",
+          "from": 4,
+          "to": 4,
+          "words": [
+            1,
+            4
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Decrees held exclusively by Allah",
+          "from": 4,
+          "to": 4,
+          "words": [
+            5,
+            9
+          ],
+          "enStartsAt": "by permission"
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Virtue of the Night",
+          "from": 5,
+          "to": 5
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with the sending down (*anzalnā*) of the revelation on the Night of Decree during the lifetime of the Messenger. Similarly, the second half begins with the yearly descent (*tanazzalu*) of the angels on that same night."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Both are gated by Allah’s permission and knowledge. The only way we can know about the Night of Decree is that Allah allows us to be told of it. In the same way, every matter (*amr*) Allah decrees for the year is known only to Him and sent down by His permission."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "Both halves conclude with virtues of this great night. It is better than a thousand months, and it is tranquil and peaceful until the emergence of dawn."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "surah": 110,
+  "name": "an-Naṣr",
+  "englishName": "The Great Help",
+  "arabicName": "ٱلنَّصْر",
+  "ayahCount": 3,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 109,
+      "name": "al-Kāfirūn"
+    },
+    "next": {
+      "surah": 111,
+      "name": "al-Masad"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Three sections, with the spread of the religion at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Allah’s victory and conquest came to you",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "People enter the religion",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Praise Allah and turn back to Him",
+          "from": 3,
+          "to": 3
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The beginning reminds the Messenger of the help and victory Allah gave him, which correlates with the ending, urging him to turn back to Allah in worship.",
+            "Pairing a gift from Allah with a command to worship is a recurring motif throughout the Quran, most famously in the flow of Sūrat al-Kawthar. The message is clear: we show gratitude to Allah by increasing in our worship and obedience of Him."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "At the center is the final piece of this formula. When Muslims show gratitude through worship and obedience, Allah allows the religion to spread as a result.",
+            "The flow of the sūrah suggests that when we see Islam spreading, we should again express gratitude through worship, creating a positive cycle of aid, victory, and devotion to Allah. This is most easily seen in the rapid spread of Islam in the first few generations after the Messenger’s death."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "surah": 109,
+  "name": "al-Kāfirūn",
+  "englishName": "The Disbelievers",
+  "arabicName": "ٱلْكَافِرُون",
+  "ayahCount": 6,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 108,
+      "name": "al-Kawthar"
+    },
+    "next": {
+      "surah": 110,
+      "name": "an-Naṣr"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": null,
+      "note": "Four sections, with two declarations at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "from": 1,
+          "to": 1,
+          "title": "“Disbelievers!”"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "from": 2,
+          "to": 3,
+          "title": "You and I do not worship the same thing",
+          "innerStructure": "B"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "from": 4,
+          "to": 5,
+          "title": "You and I do not worship the same thing",
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "from": 6,
+          "to": 6,
+          "title": "“You have your religion, and I have mine”"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins by addressing the “disbelievers” and ends with the conclusion of that address: “you have your religion, and I have mine.” The two groups are clearly separated. Believers and disbelievers are not to be grouped together."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The center has two declarations. Each begins with the Messenger saying something about himself, followed by something about the disbelievers."
+          ]
+        }
+      },
+      "innerStructures": {
+        "B": {
+          "appliesTo": [
+            "B",
+            "B′"
+          ],
+          "views": [
+            {
+              "id": "mirrors",
+              "label": "Mirrors",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    1,
+                    2
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    3,
+                    4
+                  ],
+                  "enStartsAt": "what you worship"
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    4,
+                    5
+                  ],
+                  "enStartsAt": "of what I worship"
+                },
+                {
+                  "label": "B3",
+                  "pair": "B3",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B4",
+                  "pair": "B4",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    4,
+                    5
+                  ],
+                  "enStartsAt": "of what you worship"
+                },
+                {
+                  "label": "B4′",
+                  "pair": "B4",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B3′",
+                  "pair": "B3",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    4,
+                    5
+                  ],
+                  "enStartsAt": "of what I worship"
+                }
+              ]
+            },
+            {
+              "id": "parallel",
+              "label": "Parallel",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "Negation",
+                  "pair": "Neg",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    1,
+                    2
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Affirmation",
+                  "pair": "Aff",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    3,
+                    4
+                  ],
+                  "enStartsAt": "what you worship"
+                },
+                {
+                  "label": "Negation",
+                  "pair": "Neg",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Affirmation",
+                  "pair": "Aff",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    4,
+                    5
+                  ],
+                  "enStartsAt": "of what I worship"
+                },
+                {
+                  "label": "Negation",
+                  "pair": "Neg",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Affirmation",
+                  "pair": "Aff",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    4,
+                    5
+                  ],
+                  "enStartsAt": "of what you worship"
+                },
+                {
+                  "label": "Negation",
+                  "pair": "Neg",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Affirmation",
+                  "pair": "Aff",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    4,
+                    5
+                  ],
+                  "enStartsAt": "of what I worship"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "In the first declaration, the Messenger’s position (“I…”) opens and closes it, sandwiching the position of the disbelievers."
+          ]
+        },
+        "B2": {
+          "heading": "[B2] / [B2′]",
+          "paragraphs": [
+            "At the center of the first declaration is the position of the disbelievers (“you all…”)."
+          ]
+        },
+        "B3": {
+          "heading": "[B3] / [B3′]",
+          "paragraphs": [
+            "The second declaration follows the same pattern. The Messenger’s position (“I…”) opens and closes it."
+          ]
+        },
+        "B4": {
+          "heading": "[B4] / [B4′]",
+          "paragraphs": [
+            "Again, the position of the disbelievers (“you all…”) sits at the center."
+          ]
+        },
+        "Neg": {
+          "heading": "Negations",
+          "paragraphs": [
+            "Read another way, the center alternates between negation and affirmation. Each statement begins with a negation (*lā*)."
+          ]
+        },
+        "Aff": {
+          "heading": "Affirmations",
+          "paragraphs": [
+            "Each statement then concludes with an affirmation, and the pattern repeats across all four declarations."
+          ]
+        }
+      }
+    }
+  ]
+}

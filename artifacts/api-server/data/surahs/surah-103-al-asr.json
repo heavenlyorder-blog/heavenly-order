@@ -1,0 +1,116 @@
+{
+  "surah": 103,
+  "name": "al-ʿAṣr",
+  "englishName": "Time Running Out",
+  "arabicName": "ٱلْعَصْر",
+  "ayahCount": 3,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 102,
+      "name": "at-Takāthur"
+    },
+    "next": {
+      "surah": 104,
+      "name": "al-Humazah"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": null,
+      "note": "Six sections, with belief and deeds at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Oath stressing urgency",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Doubtful of their state of loss",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Belief",
+          "from": 3,
+          "to": 3,
+          "words": [
+            1,
+            3
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Good deeds",
+          "from": 3,
+          "to": 3,
+          "words": [
+            4,
+            5
+          ],
+          "enStartsAt": "and done righteous deeds"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Advising others to truth",
+          "from": 3,
+          "to": 3,
+          "words": [
+            6,
+            7
+          ],
+          "enStartsAt": "and advised each other to truth"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Enjoining others to have patience",
+          "from": 3,
+          "to": 3,
+          "words": [
+            8,
+            9
+          ],
+          "enStartsAt": "and advised each other to patience"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "Allah begins with an oath that inspires the believers with a sense of urgency. Time is running out! We do not have long to do good works and internalize faith.",
+            "This is paired with the believers enjoining one another to the trait most associated with time: patience and perseverance (*ṣabr*)."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "A speaker emphasizes a statement when the audience may not believe it. So it is fitting that the second āyah, which is emphasized grammatically on several levels (more easily seen in the Arabic), is paired with advising one another to the truth.",
+            "If there was ever a reason to emphasize a point, it would be the ultimate Truth."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "At the center lie two key attributes of the believers: belief and righteous deeds. The two are paired throughout the Quran to emphasize their relationship. Good deeds will not benefit us without proper belief."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

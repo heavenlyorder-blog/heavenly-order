@@ -1,0 +1,256 @@
+{
+  "surah": 98,
+  "name": "al-Bayyinah",
+  "englishName": "The Clear Proof",
+  "arabicName": "ٱلْبَيِّنَة",
+  "ayahCount": 8,
+  "revelation": "Disputed (Makkan or Madinan)",
+  "neighbors": {
+    "previous": {
+      "surah": 97,
+      "name": "al-Qadr"
+    },
+    "next": {
+      "surah": 99,
+      "name": "az-Zalzalah"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan, building on Ibn ʿĀshūr and ʿAbd Allāh Maḥmūd Shiḥātah",
+      "note": "Proposed by Nouman Ali Khan, building on Ibn ʿĀshūr and ʿAbd Allāh Maḥmūd Shiḥātah",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "That which came to separate believers and disbelievers",
+          "from": 1,
+          "to": 4,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Only commanded to worship Allah",
+          "from": 5,
+          "to": 5,
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Outcomes for people on either side of the division",
+          "from": 6,
+          "to": 8,
+          "innerStructure": "A"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins by describing the *bayyinah* (clear proof) that came to separate people into believers and disbelievers. The ending declares the outcome for people on either side of that division.",
+            "Those who disbelieved in the face of clear evidence are called “the worst of creatures” (*sharr al-bariyyah*), while those who chose to believe and act on that belief are called “the best of creatures” (*khayr al-bariyyah*)."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The center focuses on the essentials of the clear proof. What does it mean to follow the clear evidence and the *dīn* (religion) of Allah?",
+            "The message is consistent with that of all the previous messengers, messengers the disbelievers would have known before the coming of the Prophet Muhammad."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A",
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "ring-a",
+              "label": "Ring in A",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "No separation until the clear evidence came",
+                  "from": 1,
+                  "to": 1
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "Description of the clear evidence",
+                  "from": 2,
+                  "to": 3
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "No division until the clear evidence came",
+                  "from": 4,
+                  "to": 4
+                }
+              ]
+            },
+            {
+              "id": "mirror-a2",
+              "label": "Mirror in A′",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "title": "Recompense of the disbelievers",
+                  "from": 6,
+                  "to": 6,
+                  "words": [
+                    1,
+                    12
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A4",
+                  "pair": "A4",
+                  "title": "Worst",
+                  "from": 6,
+                  "to": 6,
+                  "words": [
+                    13,
+                    16
+                  ],
+                  "enStartsAt": "Those are"
+                },
+                {
+                  "label": "A4′",
+                  "pair": "A4",
+                  "title": "Best",
+                  "from": 7,
+                  "to": 7
+                },
+                {
+                  "label": "A3′",
+                  "pair": "A3",
+                  "title": "Recompense of the believers",
+                  "from": 8,
+                  "to": 8
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "mirror",
+              "label": "Mirror",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "title": "Follow the correct religion",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "title": "Worship",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    10,
+                    11
+                  ],
+                  "enStartsAt": "and to establish prayer"
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "title": "Worship",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    12,
+                    13
+                  ],
+                  "enStartsAt": "and to give zakah"
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "title": "The correct religion",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    14,
+                    16
+                  ],
+                  "enStartsAt": "And that is"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "Neither group separated, nor divided, until the clear evidence came."
+          ]
+        },
+        "A2": {
+          "heading": "[A2], the center",
+          "paragraphs": [
+            "At the center is the description of the clear evidence: a Messenger from Allah, reciting purified scriptures."
+          ]
+        },
+        "A3": {
+          "heading": "[A3] / [A3′]",
+          "paragraphs": [
+            "The recompense of the disbelievers, and then the recompense of the believers."
+          ]
+        },
+        "A4": {
+          "heading": "[A4] / [A4′]",
+          "paragraphs": [
+            "The worst of creatures and the best of creatures, side by side at the center."
+          ]
+        },
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "The command to follow the correct religion, sincere to Allah, is closed by “and that is the correct religion.”"
+          ]
+        },
+        "B2": {
+          "heading": "[B2] / [B2′]",
+          "paragraphs": [
+            "Prayer and zakat, the acts of worship at the heart of the command."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "surah": 108,
+  "name": "al-Kawthar",
+  "englishName": "The Abundance",
+  "arabicName": "ٱلْكَوْثَر",
+  "ayahCount": 3,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 107,
+      "name": "al-Māʿūn"
+    },
+    "next": {
+      "surah": 109,
+      "name": "al-Kāfirūn"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": "Nouman Ali Khan and Sharif Randhawa",
+      "note": "Proposed by Nouman Ali Khan and Sharif Randhawa in Divine Speech",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "from": 1,
+          "to": 1,
+          "title": "The Abundance given"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "from": 2,
+          "to": 2,
+          "title": "So pray to your Master",
+          "words": [
+            1,
+            2
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "from": 2,
+          "to": 2,
+          "title": "And sacrifice",
+          "words": [
+            3,
+            3
+          ],
+          "enStartsAt": "and sacrifice"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "from": 3,
+          "to": 3,
+          "title": "The enemy is the one cut off"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The first āyah tells the Messenger of a never-ending reward, abundant and beyond all his needs. The final āyah gives the exact opposite news to the disbelieving enemy: they are “cut off” from all good, in this life and the next."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The sūrah centers on two actions that express gratitude: prayer and sacrifice. A recurring theme in the Quran is Allah’s direction to worship and to give as signs of our thankfulness to Him."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

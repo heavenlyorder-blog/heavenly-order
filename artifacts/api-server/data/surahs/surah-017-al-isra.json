@@ -1,0 +1,1272 @@
+{
+  "surah": 17,
+  "name": "al-Isrāʾ",
+  "englishName": "The Night Journey",
+  "arabicName": "ٱلْإِسْرَاء",
+  "ayahCount": 111,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 16,
+      "name": "an-Naḥl"
+    },
+    "next": {
+      "surah": 18,
+      "name": "al-Kahf"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "twelve",
+      "label": "Twelve parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": "",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Praise, messengers, and revelation",
+          "from": 1,
+          "to": 3,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "History of the Israelites",
+          "from": 4,
+          "to": 7,
+          "innerStructure": "B"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Quran and judgment",
+          "from": 8,
+          "to": 11,
+          "innerStructure": "C"
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Allah’s favor and consequences",
+          "from": 12,
+          "to": 21,
+          "innerStructure": "D"
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Avoid the actions of Satan",
+          "from": 22,
+          "to": 40,
+          "innerStructure": "E"
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Praise of Allah and denial of what is to come",
+          "from": 41,
+          "to": 47,
+          "endWord": 8,
+          "innerStructure": "F"
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Praise of Allah and denial of what is to come",
+          "from": 47,
+          "to": 53,
+          "startWord": 9,
+          "enStartsAt": "and [of] when they are in private",
+          "endWord": 6,
+          "innerStructure": "F′"
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Satan is our clear enemy",
+          "from": 53,
+          "to": 65,
+          "startWord": 7,
+          "enStartsAt": "Indeed, Satan induces",
+          "innerStructure": "E′"
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Allah’s favor and consequences",
+          "from": 66,
+          "to": 70,
+          "innerStructure": "D′"
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Quran and judgment",
+          "from": 71,
+          "to": 99,
+          "innerStructure": "C′"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "History of the Israelites",
+          "from": 100,
+          "to": 104,
+          "innerStructure": "B′"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Praise, Messenger, and Quran",
+          "from": 105,
+          "to": 111,
+          "innerStructure": "A′"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The beginning and end of the sūrah both refer to the praise of Allah, His messengers, and the special revelation He gave each of them. It opens with *subḥāna* (glorification) and closes with *al-ḥamdu lillāh… wa-kabbirhu takbīrā* (praise and magnification)."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The first time the history of the Israelites is mentioned, Allah recalls two times when they were overwhelmed by outside forces after becoming corrupt from within. In contrast, the conclusion recalls their earlier history, when Moses overcame the tyrannical Pharaoh.",
+            "Both sections also share the phrase “*fa-idhā jāʾa waʿdu al-ākhirah* (when the final promise comes),” both in relation to the Children of Israel."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "Both sections place great emphasis on the role and status of the Quran and link it to how Allah guides us and will pass judgment."
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "Both sections speak of the *faḍl* (favor) of Allah and remind us that our actions have consequences. The first half notes the destruction of nations, and the second warns of our own potential destruction."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "The first section lists commands which, if ignored, take one far from Allah’s pleasure. Linked with it is the section describing Satan as our clear enemy, since he is the one who will try to convince us to reject Allah’s commandments."
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "The center of the sūrah reflects how it began and ended. Allah is praised by all and everything, even in the Afterlife, and the only ones not praising Him are those who reject the Quran and deny the life to come."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "a1",
+              "label": "A1 · The journey and the Book",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "Allah took His slave on a miraculous journey",
+                  "from": 1,
+                  "to": 1,
+                  "words": [
+                    1,
+                    11
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "The All-Hearing, All-Seeing shows His miraculous signs",
+                  "from": 1,
+                  "to": 1,
+                  "words": [
+                    12,
+                    21
+                  ],
+                  "enStartsAt": "whose surroundings We have blessed"
+                },
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "title": "We gave Moses the Book",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A3′",
+                  "pair": "A3",
+                  "title": "We made the Book a guide",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    4,
+                    7
+                  ],
+                  "enStartsAt": "and made it a guidance"
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "title": "Entrust no one except Allah",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    8,
+                    12
+                  ],
+                  "enStartsAt": "that you not take"
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "Allah carried His slave on a miraculous journey",
+                  "from": 3,
+                  "to": 3
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "b1",
+              "label": "B1 · Two corruptions",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "title": "The Children of Israel will become corrupt and haughty",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "title": "The first promise will destroy them",
+                  "from": 5,
+                  "to": 5
+                },
+                {
+                  "label": "B3",
+                  "pair": "B3",
+                  "title": "You will make a comeback",
+                  "from": 6,
+                  "to": 6
+                },
+                {
+                  "label": "B3′",
+                  "pair": "B3",
+                  "title": "If you do good, it is for your own benefit",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "title": "If you do evil, it is only against yourselves",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    5,
+                    7
+                  ],
+                  "enStartsAt": "and if you do evil"
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "title": "Enemies will destroy what they had conquered the first time",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    8,
+                    23
+                  ],
+                  "enStartsAt": "Then when the final [i.e., second] promise"
+                }
+              ]
+            }
+          ]
+        },
+        "C": {
+          "appliesTo": [
+            "C"
+          ],
+          "views": [
+            {
+              "id": "c1",
+              "label": "C1 · The Quran guides",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "C1",
+                  "pair": "C1",
+                  "title": "Allah’s mercy and returning to sin",
+                  "from": 8,
+                  "to": 8,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "C2",
+                  "pair": "C2",
+                  "title": "Hell was made a prison for disbelievers",
+                  "from": 8,
+                  "to": 8,
+                  "words": [
+                    8,
+                    11
+                  ],
+                  "enStartsAt": "And We have made Hell"
+                },
+                {
+                  "label": "C3",
+                  "pair": "C3",
+                  "title": "The role of the Quran: guiding to what is most upright",
+                  "from": 9,
+                  "to": 9,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "C3′",
+                  "pair": "C3",
+                  "title": "The role of the Quran: good news of a great reward",
+                  "from": 9,
+                  "to": 9,
+                  "words": [
+                    8,
+                    16
+                  ],
+                  "enStartsAt": "and gives good tidings"
+                },
+                {
+                  "label": "C2′",
+                  "pair": "C2",
+                  "title": "Painful punishment is prepared for those who deny the afterlife",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "C1′",
+                  "pair": "C1",
+                  "title": "Mankind prays for evil as he prays for good",
+                  "from": 11,
+                  "to": 11
+                }
+              ]
+            }
+          ]
+        },
+        "D": {
+          "appliesTo": [
+            "D"
+          ],
+          "views": [
+            {
+              "id": "d1",
+              "label": "D1 · Favor and accounting",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "D1",
+                  "pair": "D1",
+                  "title": "Favor of this life",
+                  "from": 12,
+                  "to": 12
+                },
+                {
+                  "label": "D2",
+                  "pair": "D2",
+                  "title": "Accounting in the next life",
+                  "from": 13,
+                  "to": 14
+                },
+                {
+                  "label": "D3",
+                  "pair": "D3",
+                  "title": "Guidance is for one’s own benefit",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "D4",
+                  "pair": "D4",
+                  "title": "Misguidance is to one’s own detriment",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    6,
+                    10
+                  ],
+                  "enStartsAt": "And whoever errs"
+                },
+                {
+                  "label": "D5",
+                  "pair": "D5",
+                  "title": "Allah does not destroy unjustly",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    11,
+                    21
+                  ],
+                  "enStartsAt": "And no bearer of burdens"
+                },
+                {
+                  "label": "D5′",
+                  "pair": "D5",
+                  "title": "How Allah destroys towns",
+                  "from": 16,
+                  "to": 17
+                },
+                {
+                  "label": "D4′",
+                  "pair": "D4",
+                  "title": "Those who only want the immediate",
+                  "from": 18,
+                  "to": 18
+                },
+                {
+                  "label": "D3′",
+                  "pair": "D3",
+                  "title": "Those who want the afterlife",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "D2′",
+                  "pair": "D2",
+                  "title": "Bounty for all in this life",
+                  "from": 20,
+                  "to": 20
+                },
+                {
+                  "label": "D1′",
+                  "pair": "D1",
+                  "title": "Favor in the next life",
+                  "from": 21,
+                  "to": 21
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "appliesTo": [
+            "E"
+          ],
+          "views": [
+            {
+              "id": "e1",
+              "label": "E1 · Commands and prohibitions",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "E1",
+                  "pair": "E1",
+                  "title": "Do not associate partners with Allah",
+                  "from": 22,
+                  "to": 23,
+                  "endWord": 6
+                },
+                {
+                  "label": "E2",
+                  "pair": "E2",
+                  "title": "Honor parents",
+                  "from": 23,
+                  "to": 25,
+                  "startWord": 7,
+                  "enStartsAt": "and to parents"
+                },
+                {
+                  "label": "E3",
+                  "pair": "E3",
+                  "title": "Give charity and do not waste",
+                  "from": 26,
+                  "to": 30
+                },
+                {
+                  "label": "E4",
+                  "pair": "E4",
+                  "title": "Do not kill children",
+                  "from": 31,
+                  "to": 31
+                },
+                {
+                  "label": "E5",
+                  "pair": "E5",
+                  "title": "Do not approach unlawful sexual acts",
+                  "from": 32,
+                  "to": 32
+                },
+                {
+                  "label": "E4′",
+                  "pair": "E4",
+                  "title": "Do not kill unjustly",
+                  "from": 33,
+                  "to": 33
+                },
+                {
+                  "label": "E3′",
+                  "pair": "E3",
+                  "title": "Take care of the orphan’s wealth and be just in business",
+                  "from": 34,
+                  "to": 35
+                },
+                {
+                  "label": "E2′",
+                  "pair": "E2",
+                  "title": "Do not speak without knowledge nor be arrogant",
+                  "from": 36,
+                  "to": 38
+                },
+                {
+                  "label": "E1′",
+                  "pair": "E1",
+                  "title": "Do not associate partners with Allah",
+                  "from": 39,
+                  "to": 40
+                }
+              ]
+            }
+          ]
+        },
+        "F": {
+          "appliesTo": [
+            "F"
+          ],
+          "views": [
+            {
+              "id": "f1",
+              "label": "F1 · Exalted is He",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "F1",
+                  "pair": "F1",
+                  "title": "The Quran is for reflection, but they turn away",
+                  "from": 41,
+                  "to": 41
+                },
+                {
+                  "label": "F2",
+                  "pair": "F2",
+                  "title": "Allah is Exalted, beyond what they ascribe to Him",
+                  "from": 42,
+                  "to": 43
+                },
+                {
+                  "label": "F2′",
+                  "pair": "F2",
+                  "title": "Everything exalts Him",
+                  "from": 44,
+                  "to": 44
+                },
+                {
+                  "label": "F1′",
+                  "pair": "F1",
+                  "title": "Their hearts are sealed; when Allah is mentioned, they turn away",
+                  "from": 45,
+                  "to": 47,
+                  "endWord": 8
+                }
+              ]
+            }
+          ]
+        },
+        "F′": {
+          "appliesTo": [
+            "F′"
+          ],
+          "views": [
+            {
+              "id": "f3",
+              "label": "F3 · Who will restore us?",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "F3",
+                  "pair": "F3",
+                  "title": "Insults of the disbelievers in this life",
+                  "from": 47,
+                  "to": 48,
+                  "startWord": 9,
+                  "enStartsAt": "and [of] when they are in private"
+                },
+                {
+                  "label": "F4",
+                  "pair": "F4",
+                  "title": "Question and answer on the nature of resurrection",
+                  "from": 49,
+                  "to": 51,
+                  "endWord": 6
+                },
+                {
+                  "label": "F5",
+                  "pair": "F5",
+                  "title": "Question and answer on the One who will resurrect",
+                  "from": 51,
+                  "to": 51,
+                  "words": [
+                    7,
+                    14
+                  ],
+                  "enStartsAt": "And they will say"
+                },
+                {
+                  "label": "F4′",
+                  "pair": "F4",
+                  "title": "Question and answer on the timing of resurrection",
+                  "from": 51,
+                  "to": 51,
+                  "words": [
+                    15,
+                    25
+                  ],
+                  "enStartsAt": "Then they will nod"
+                },
+                {
+                  "label": "F3′",
+                  "pair": "F3",
+                  "title": "Praise of Allah in the Afterlife",
+                  "from": 52,
+                  "to": 53,
+                  "endWord": 6
+                }
+              ]
+            }
+          ]
+        },
+        "E′": {
+          "appliesTo": [
+            "E′"
+          ],
+          "views": [
+            {
+              "id": "e6",
+              "label": "E6 · Satan the enemy",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "E6",
+                  "pair": "E6",
+                  "title": "Satan is an enemy; you are not their guardian",
+                  "from": 53,
+                  "to": 54,
+                  "startWord": 7,
+                  "enStartsAt": "Indeed, Satan induces"
+                },
+                {
+                  "label": "E7",
+                  "pair": "E7",
+                  "title": "Some prophets are favored over others; David was given the Psalms",
+                  "from": 55,
+                  "to": 55
+                },
+                {
+                  "label": "E8",
+                  "pair": "E8",
+                  "title": "Calling on other than Allah",
+                  "from": 56,
+                  "to": 57
+                },
+                {
+                  "label": "E7′",
+                  "pair": "E7",
+                  "title": "Rejecting signs and destruction; the Messenger was given a vision",
+                  "from": 58,
+                  "to": 60
+                },
+                {
+                  "label": "E6′",
+                  "pair": "E6",
+                  "title": "Satan rejects humans and speaks ill; Allah is enough as Guardian",
+                  "from": 61,
+                  "to": 65
+                }
+              ]
+            }
+          ]
+        },
+        "D′": {
+          "appliesTo": [
+            "D′"
+          ],
+          "views": [
+            {
+              "id": "d6",
+              "label": "D6 · Land and sea",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "D6",
+                  "pair": "D6",
+                  "title": "Allah drives the ships; He saves us from the sea to the land",
+                  "from": 66,
+                  "to": 67
+                },
+                {
+                  "label": "D7",
+                  "pair": "D7",
+                  "title": "Punishment on land",
+                  "from": 68,
+                  "to": 68
+                },
+                {
+                  "label": "D7′",
+                  "pair": "D7",
+                  "title": "Punishment at sea",
+                  "from": 69,
+                  "to": 69
+                },
+                {
+                  "label": "D6′",
+                  "pair": "D6",
+                  "title": "Allah carried mankind on land and sea",
+                  "from": 70,
+                  "to": 70
+                }
+              ]
+            }
+          ]
+        },
+        "C′": {
+          "appliesTo": [
+            "C′"
+          ],
+          "views": [
+            {
+              "id": "c4",
+              "label": "C4 · Healing and loss",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "C4",
+                  "pair": "C4",
+                  "title": "Accounting on Judgment Day; blind and misguided",
+                  "from": 71,
+                  "to": 72
+                },
+                {
+                  "label": "C5",
+                  "pair": "C5",
+                  "title": "Almost compromising on the message; messengers get driven out",
+                  "from": 73,
+                  "to": 77
+                },
+                {
+                  "label": "C6",
+                  "pair": "C6",
+                  "title": "Establish prayer, recite the Quran, pray in the night",
+                  "from": 78,
+                  "to": 79
+                },
+                {
+                  "label": "C7",
+                  "pair": "C7",
+                  "title": "Prayer for safe passage; truth overcomes falsehood",
+                  "from": 80,
+                  "to": 81
+                },
+                {
+                  "label": "C8",
+                  "pair": "C8",
+                  "title": "The Quran is healing and mercy for the believers",
+                  "from": 82,
+                  "to": 82,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "C8′",
+                  "pair": "C8",
+                  "title": "The wrongdoers are only increased in loss; disbelievers do not benefit whether good or bad comes to them",
+                  "from": 82,
+                  "to": 83,
+                  "startWord": 9,
+                  "enStartsAt": "but it does not increase"
+                },
+                {
+                  "label": "C7′",
+                  "pair": "C7",
+                  "title": "Everyone acts in his own way; Allah knows who is best guided",
+                  "from": 84,
+                  "to": 84
+                },
+                {
+                  "label": "C6′",
+                  "pair": "C6",
+                  "title": "The soul; Allah could take away the Quran; the Quran is a unique gift",
+                  "from": 85,
+                  "to": 89
+                },
+                {
+                  "label": "C5′",
+                  "pair": "C5",
+                  "title": "“We won’t believe until…”; you are only a human messenger",
+                  "from": 90,
+                  "to": 96
+                },
+                {
+                  "label": "C4′",
+                  "pair": "C4",
+                  "title": "Allah controls guidance; He will gather us for Judgment Day blind, mute, and deaf",
+                  "from": 97,
+                  "to": 99
+                }
+              ]
+            }
+          ]
+        },
+        "B′": {
+          "appliesTo": [
+            "B′"
+          ],
+          "views": [
+            {
+              "id": "b4",
+              "label": "B4 · Moses and Pharaoh",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B4",
+                  "pair": "B4",
+                  "title": "If the disbelievers held Allah’s infinite mercy, they would withhold it",
+                  "from": 100,
+                  "to": 100
+                },
+                {
+                  "label": "B5",
+                  "pair": "B5",
+                  "title": "Moses received nine signs; ask the Children of Israel what happened",
+                  "from": 101,
+                  "to": 101,
+                  "words": [
+                    1,
+                    11
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B6",
+                  "pair": "B6",
+                  "title": "What Pharaoh thought of Moses",
+                  "from": 101,
+                  "to": 101,
+                  "words": [
+                    12,
+                    18
+                  ],
+                  "enStartsAt": "and Pharaoh said to him"
+                },
+                {
+                  "label": "B7",
+                  "pair": "B7",
+                  "title": "The Master of the heavens and the earth sent evidence",
+                  "from": 102,
+                  "to": 102,
+                  "words": [
+                    1,
+                    11
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B6′",
+                  "pair": "B6",
+                  "title": "What Moses thought of Pharaoh",
+                  "from": 102,
+                  "to": 102,
+                  "words": [
+                    12,
+                    15
+                  ],
+                  "enStartsAt": "and indeed I think, O Pharaoh"
+                },
+                {
+                  "label": "B5′",
+                  "pair": "B5",
+                  "title": "Pharaoh wanted to expel them; what happened to the Children of Israel",
+                  "from": 103,
+                  "to": 104,
+                  "endWord": 7
+                },
+                {
+                  "label": "B4′",
+                  "pair": "B4",
+                  "title": "The promise of the Afterlife",
+                  "from": 104,
+                  "to": 104,
+                  "words": [
+                    8,
+                    14
+                  ],
+                  "enStartsAt": "and when there comes the promise"
+                }
+              ]
+            }
+          ]
+        },
+        "A′": {
+          "appliesTo": [
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "a4",
+              "label": "A4 · Teaching and praise",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A4",
+                  "pair": "A4",
+                  "title": "The Messenger is to teach the Quran gradually",
+                  "from": 105,
+                  "to": 106
+                },
+                {
+                  "label": "A5",
+                  "pair": "A5",
+                  "title": "Those with knowledge fall on their faces in submission",
+                  "from": 107,
+                  "to": 107
+                },
+                {
+                  "label": "A6",
+                  "pair": "A6",
+                  "title": "The promise of Allah will always come to pass",
+                  "from": 108,
+                  "to": 108
+                },
+                {
+                  "label": "A5′",
+                  "pair": "A5",
+                  "title": "They fall on their faces weeping, increased in humility",
+                  "from": 109,
+                  "to": 109
+                },
+                {
+                  "label": "A4′",
+                  "pair": "A4",
+                  "title": "The Messenger is to pray in a balanced way",
+                  "from": 110,
+                  "to": 111
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "Just as Allah took His *ʿabd* (servant), the Messenger Muḥammad, on a miraculous journey over land and sky, He likewise carried His *ʿabd*, Prophet Nūḥ, on a miraculous journey over the water."
+          ]
+        },
+        "A2": {
+          "heading": "[A2] / [A2′]",
+          "paragraphs": [
+            "The One who shows us His miraculous signs, and is “All-Hearing” and “All-Seeing,” is the only One worthy of being entrusted with all our affairs."
+          ]
+        },
+        "A3": {
+          "heading": "[A3] / [A3′]",
+          "paragraphs": [
+            "It is by virtue of being given “the Book” that Moses is worthy and able to act as a guide for the Children of Israel."
+          ]
+        },
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "The passage begins with the period when the Israelites became corrupt and reached a state of extreme “*ʿuluwwan* (haughtiness).” At the end, they face the consequences of their actions, and what they had conquered (*ʿalaw*) is destroyed."
+          ]
+        },
+        "B2": {
+          "heading": "[B2] / [B2′]",
+          "paragraphs": [
+            "Allah tells of His first promise, in which the Israelites are conquered by a strong, opposing force. The connected passage gives a brief reason: “If you do evil, it is only against yourselves.”"
+          ]
+        },
+        "B3": {
+          "heading": "[B3] / [B3′]",
+          "paragraphs": [
+            "Opposite the previous pair, the center describes the comeback victory of the Israelites. A possible explanation for this victory comes in the connected section: “If you do good, it is only to your benefit.”"
+          ]
+        },
+        "C1": {
+          "heading": "[C1] / [C1′]",
+          "paragraphs": [
+            "The outsides share a theme: something good paired with something bad. The beginning sets Allah’s mercy beside His threat of punishment. The ending mentions how we can pray for bad things as we pray for good."
+          ]
+        },
+        "C2": {
+          "heading": "[C2] / [C2′]",
+          "paragraphs": [
+            "Both mention the punishment of Hell, one explicitly and one implicitly. The first half notes the prison-bed of the Fire, while the second simply states that Allah has prepared “a painful punishment,” with no details."
+          ]
+        },
+        "C3": {
+          "heading": "[C3] / [C3′]",
+          "paragraphs": [
+            "This passage centers on two roles of the Quran. The first is guiding us to what is most upright. The second is giving the believers who do good deeds the good news of a “great reward.”"
+          ]
+        },
+        "D1": {
+          "heading": "[D1] / [D1′]",
+          "paragraphs": [
+            "Both ends of the passage mention the “favor” (*faḍl*, *faḍḍalnā*, *tafḍīlā*) of Allah. The first focuses on the favors of this life, and the last reminds us that the Afterlife is “greater in favor.”"
+          ]
+        },
+        "D2": {
+          "heading": "[D2] / [D2′]",
+          "paragraphs": [
+            "The accounting we will all face on Judgment Day is measured against the bounty Allah extended to us all. We were given, though we did nothing to earn it, and in return we are judged by how we used those gifts."
+          ]
+        },
+        "D3": {
+          "heading": "[D3] / [D3′]",
+          "paragraphs": [
+            "Allah tells us that guidance is only for our own benefit, not His. How do we achieve it? The connected section shows that guidance means wanting and striving for the Afterlife. Without guidance, we will not seek the right results, and our efforts will be wasted."
+          ]
+        },
+        "D4": {
+          "heading": "[D4] / [D4′]",
+          "paragraphs": [
+            "Just as guidance is for our own benefit, misguidance is to our own detriment. This is complemented by the attitude of the misguided: they only want the immediate, this world. As a result, they will have nothing to show in the Afterlife."
+          ]
+        },
+        "D5": {
+          "heading": "[D5] / [D5′]",
+          "paragraphs": [
+            "The center begins with Allah’s rule that “no bearer of burdens will bear the burden of another. And never would We punish until We sent a messenger.” The other half of the center gives Allah’s criteria for justly destroying towns."
+          ]
+        },
+        "E1": {
+          "heading": "[E1] / [E1′]",
+          "paragraphs": [
+            "Both sections say, “*lā tajʿal maʿa Allāhi ilāhan ākhar* (do not make with Allah another deity),” or else one takes on two attributes. In the first half they are “censured and forsaken.” In the ending they are “blamed and banished.”"
+          ]
+        },
+        "E2": {
+          "heading": "[E2] / [E2′]",
+          "paragraphs": [
+            "Allah instructs us to honor our parents and to be gentle and merciful with them. The linked āyāt give a further sense of what that kindness means: do not speak without knowledge, and do not be arrogant. These are among the traits parents most appreciate not having to deal with in their children."
+          ]
+        },
+        "E3": {
+          "heading": "[E3] / [E3′]",
+          "paragraphs": [
+            "Both sections deal with money. The first tells us not to waste our wealth and to be measured in giving charity. The second commands us to care for the wealth of the orphans in our charge and to deal justly in business."
+          ]
+        },
+        "E4": {
+          "heading": "[E4] / [E4′]",
+          "paragraphs": [
+            "Allah warns us not to kill our children for fear of poverty, reminding us that it is He who provides. In the same vein, the matching āyah forbids killing anyone unjustly. The children some think of killing are innocent souls, and the killers will be held accountable."
+          ]
+        },
+        "E5": {
+          "heading": "[E5], the center",
+          "paragraphs": [
+            "The passage centers on the prohibition of even approaching unlawful sexual acts. One who can keep this difficult command can presumably keep the commands and prohibitions in the outer rings."
+          ]
+        },
+        "F1": {
+          "heading": "[F1] / [F1′]",
+          "paragraphs": [
+            "The Quran is sent so that mankind may “*yadhdhakkarū* (reflect),” yet it increases some only “*nufūrā* (in aversion).” The mirror ends with the same relationship: their hearts are sealed, and “when *dhakarta* (you mention) your Master alone in the Quran, they turn back *nufūrā* (in aversion).”"
+          ]
+        },
+        "F2": {
+          "heading": "[F2] / [F2′]",
+          "paragraphs": [
+            "Allah gives an example of His greatness and ends with “*Subḥāna-hu* (Exalted is He)! He is far above what they say!” In the mirrored āyah, everything in the heavens and the earth “*tusabbiḥu* (exalts)” Him."
+          ]
+        },
+        "F3": {
+          "heading": "[F3] / [F3′]",
+          "paragraphs": [
+            "The disbelievers waste their lives throwing insults at the Messenger and the believers, yet they will be resurrected praising Allah. The believers live by a different standard and are told to “say that which is best.”"
+          ]
+        },
+        "F4": {
+          "heading": "[F4] / [F4′]",
+          "paragraphs": [
+            "The disbelievers mockingly ask, “When we are bones and crumbled particles, will we really be resurrected as a new creation?” and Allah answers. In the mirrored section they ask, “When is that?” and again Allah answers what they thought was an impossible question."
+          ]
+        },
+        "F5": {
+          "heading": "[F5], the center",
+          "paragraphs": [
+            "At the center is the most important question with the most significant answer. They ask, “Who will restore us?” The One who created us the first time will resurrect us. As the outer rings show, He will do so how He wants and when He wants."
+          ]
+        },
+        "E6": {
+          "heading": "[E6] / [E6′]",
+          "paragraphs": [
+            "The opening and ending stress two points: Satan is our clear enemy, and we have only one Guardian. The beginning is brief about Satan’s hostility, while the ending details his exchange with Allah and shows he has opposed us since our creation.",
+            "Allah also assures the Messenger that he is not the “*wakīl* (guardian)” of the disbelievers, and ends the passage, “And your Master is sufficient as *Wakīl* (Guardian).”"
+          ]
+        },
+        "E7": {
+          "heading": "[E7] / [E7′]",
+          "paragraphs": [
+            "Allah favored some messengers over others, and the miracles and scriptures He gave are one sign of that favor. David was given the Psalms, and later Allah mentions the she-camel given to Ṣāliḥ and the vision shown to the Messenger. Paired with these miraculous signs is their rejection by the disbelievers."
+          ]
+        },
+        "E8": {
+          "heading": "[E8], the center",
+          "paragraphs": [
+            "The center stresses the crime of calling on others besides Allah. People falsely think those they invoke hold special favor with Him. The ring speaks of prophets being favored, but as the outermost pair shows, no one can replace Allah as the one true *Wakīl*."
+          ]
+        },
+        "D6": {
+          "heading": "[D6] / [D6′]",
+          "paragraphs": [
+            "The beginning and end both mention Allah’s control over mankind on land and sea. He “drives the ships for you through the sea so that you may seek *faḍli-hi* (His bounty).” The other end speaks of how He honored mankind, “carried them on land and sea… and *faḍḍalnā-hum* (preferred them) over much of what We have created, *tafḍīlā* (with definite preference).”"
+          ]
+        },
+        "D7": {
+          "heading": "[D7] / [D7′]",
+          "paragraphs": [
+            "Allah twice asks whether we “feel secure (*amintum*),” on land and at sea, and gives specific examples of the punishments He can send in each."
+          ]
+        },
+        "C4": {
+          "heading": "[C4] / [C4′]",
+          "paragraphs": [
+            "Allah first describes our accounting, which is tied to the guidance mentioned later. Those who rejected guidance were “*aʿmā* (blind)” in this life, so they will be blind and further astray in the Hereafter.",
+            "The end completes the image: “We will gather them on the Day of Resurrection on their faces, *ʿumyan* (blind), dumb, and deaf.” Blindness and deafness illustrate what it means to be “astray in the Hereafter.”"
+          ]
+        },
+        "C5": {
+          "heading": "[C5] / [C5′]",
+          "paragraphs": [
+            "Allah warns the Messenger against compromising on the message, then describes in [C5′] the people he would have compromised for: those who mockingly say only a very specific miracle stands between them and faith.",
+            "Both sections also stress the humanness of prophets. The Messenger is reassured that other messengers were driven out too, and he answers the disbelievers: “Allah is sufficient as Witness between me and you.”"
+          ]
+        },
+        "C6": {
+          "heading": "[C6] / [C6′]",
+          "paragraphs": [
+            "Allah says He has given us only a little knowledge of “it.” Commentators say “it” may mean the soul, the Angel Jibrīl, or the Quran. If it is the soul, the connection is that though we do not grasp its essence, Allah tells us what feeds it: the prayer in [C6]. If it is the Quran, both sections praise it and urge us to recite it often."
+          ]
+        },
+        "C7": {
+          "heading": "[C7] / [C7′]",
+          "paragraphs": [
+            "The first section is about travel and choosing between two paths. The related section reminds us that everyone chooses his own path, and it is Allah who knows who is guided and who has gone astray."
+          ]
+        },
+        "C8": {
+          "heading": "[C8] / [C8′]",
+          "paragraphs": [
+            "The center contrasts the healing and mercy the believers receive from the Quran with the loss and distress of the disbelievers, whatever their circumstances."
+          ]
+        },
+        "B4": {
+          "heading": "[B4] / [B4′]",
+          "paragraphs": [
+            "The disbelievers are so stingy that if they held Allah’s infinite mercy, they would still withhold it. The end of the passage mentions the Day when Allah will dispense the most mercy: the Day of Judgment."
+          ]
+        },
+        "B5": {
+          "heading": "[B5] / [B5′]",
+          "paragraphs": [
+            "Moses receives nine signs to convince Pharaoh, and we are told to ask the Children of Israel what happened. The mirrored section tells of Pharaoh’s reaction to the signs and answers what happened to the Children of Israel."
+          ]
+        },
+        "B6": {
+          "heading": "[B6] / [B6′]",
+          "paragraphs": [
+            "Pharaoh tells Moses, “*Innī la-aẓunnu-ka yā* (Indeed, I think you, O) Moses, affected by magic,” and Moses answers, “*Wa innī la-aẓunnu-ka yā* (And indeed, I think you, O) Pharaoh, destroyed.”"
+          ]
+        },
+        "B7": {
+          "heading": "[B7], the center",
+          "paragraphs": [
+            "The center sums up the outer sections in Moses’ words to Pharaoh: “You have already known that none has sent down these signs except the Master of the heavens and the earth as evidence.” Allah sent signs for the Children of Israel to warn Pharaoh, but he challenged Moses and lost."
+          ]
+        },
+        "A4": {
+          "heading": "[A4] / [A4′]",
+          "paragraphs": [
+            "The Quran was sent down over a long period so that the Messenger could recite and teach it gradually. It was meant to be learned in a measured way. At the end of the sūrah, he is told to pray in a balanced manner, “not too loud, or too quietly, but between that,” and to praise the One who has no son and no partner.",
+            "The balance in teaching the Quran is matched by the balance in praising the One who sent it down."
+          ]
+        },
+        "A5": {
+          "heading": "[A5] / [A5′]",
+          "paragraphs": [
+            "Both sections describe those with knowledge “falling upon their faces (*yakhirrūna lil-adhqān*, literally, upon their chins),” first in submission, then weeping."
+          ]
+        },
+        "A6": {
+          "heading": "[A6], the center",
+          "paragraphs": [
+            "At the center is what those who learn the Quran correctly, praise Allah properly, and humble themselves before Him say: “Exalted is our Master! Indeed, the promise of our Master has been fulfilled.”"
+          ]
+        }
+      }
+    }
+  ]
+}

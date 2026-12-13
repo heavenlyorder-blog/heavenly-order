@@ -1,0 +1,98 @@
+{
+  "surah": 101,
+  "name": "al-Qāriʿah",
+  "englishName": "The Crashing Blow",
+  "arabicName": "ٱلْقَارِعَة",
+  "ayahCount": 11,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 100,
+      "name": "al-ʿĀdiyāt"
+    },
+    "next": {
+      "surah": 102,
+      "name": "at-Takāthur"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": "Michel Cuypers (2011)",
+      "note": "Proposed by Michel Cuypers (2011)",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Reference to Judgment Day",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "What will convey to you what the Crashing Blow is?",
+          "from": 2,
+          "to": 3
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "What has real weight in this life becomes weightless in the next",
+          "from": 4,
+          "to": 5
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "What has no weight in this life has real weight in the next",
+          "from": 6,
+          "to": 9
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "What will convey to you what the Abyss is?",
+          "from": 10,
+          "to": 10
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Reference to a possible consequence of Judgment Day",
+          "from": 11,
+          "to": 11
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The opening word, *al-Qāriʿah*, is intentionally ambiguous, with several possible meanings, including “the Crashing Blow,” “the Calamity,” and “the Crushing.” At the other end of the sūrah is “a Blazing Fire (*nārun ḥāmiyah*).”",
+            "The beginning refers to Judgment Day, and the end to a possible consequence of that judgment. Both refer to divine justice, and they are also linked by their rhyme (*qāriʿah* / *ḥāmiyah*)."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Both sections ask, “What will convey to you what X is (*wa-mā adrā-ka mā* X)?” The first asks about “the Crashing Blow,” the second about “the Abyss.”",
+            "Both questions are followed by very brief descriptions, as if to allude to our inability to grasp the full reality of these cosmic events."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "The center contains two parallels. [C] is set up as “on a Day people / will be like / scattered moths,” answered by “and the mountains / will be like / tufts of carded wool.” [C′] runs “the one whose good deeds / are heavy on the scales / will be in a pleasant life,” answered by “the one whose good deeds / are light on the scales / his home will be the Abyss.”",
+            "[C] describes Judgment Day in all its chaos. People scatter like moths, and the most stable objects in this life, the mountains, blow away as if made of wool. [C′] describes our accounting succinctly.",
+            "There is also an inversion of norms between the two. Things that usually carry real weight, people and mountains, are easily moved on Judgment Day. Our deeds, which have no physical weight in this life, will tip the scales of judgment and determine our final abode."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

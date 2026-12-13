@@ -1,0 +1,93 @@
+{
+  "surah": 89,
+  "name": "al-Fajr",
+  "englishName": "Dawn",
+  "arabicName": "ٱلْفَجْر",
+  "ayahCount": 30,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 88,
+      "name": "al-Ghāshiyah"
+    },
+    "next": {
+      "surah": 90,
+      "name": "al-Balad"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan, building on Fakhr ad-Dīn ar-Rāzī and Ibn ʿĀshūr",
+      "note": "Proposed by Nouman Ali Khan, building on Fakhr ad-Dīn ar-Rāzī and Ibn ʿĀshūr",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The soul struggling to attain tranquility by the rituals of Ḥajj",
+          "from": 1,
+          "to": 5
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The failure of great historic nations and their punishment",
+          "from": 6,
+          "to": 14
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "The soul has not attained tranquility",
+          "from": 15,
+          "to": 16
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The failure of current generations and the consequences",
+          "from": 17,
+          "to": 26
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The soul that has attained tranquility when meeting with Allah",
+          "from": 27,
+          "to": 30
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "There are varying opinions on the opening oaths, but one compelling view holds that the first five āyāt refer to the rituals of Ḥajj, the annual pilgrimage to Makkah, required once in a lifetime. Ḥajj is meant to humble the soul as it does its best to attain tranquility and the acceptance of Allah.",
+            "Through its rituals, one rehearses the Day of Judgment in miniature. Male pilgrims are wrapped in white cloths that recall burial shrouds, the crowds are immense, and all are responding to the call of Allah to come to Makkah. Once Ḥajj is complete, if Allah accepts it, the soul is sinless, content with Allah, and completely pleased with Him.",
+            "Complementing this, the end of the sūrah speaks of the tranquil soul in the Afterlife, responding to the call of Allah to return to Him: “Tranquil soul, return to your Master, well-pleased and pleasing.” Allah also says, “Enter among My servants.” When is one in a greater gathering of servants than at Ḥajj? And the soul whose sins were forgiven is told, “Enter My Paradise.”",
+            "The opening teaches us how to draw close to Allah in this life, so that we can attain His closeness in the next, as described in the closing."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Both sections highlight the failures of nations, past and present, and how they were destroyed for their wrongdoing.",
+            "The first group exploited their superior power to overwhelm all around them, and so were dealt a worldly punishment. The latter group preyed on the weak and vulnerable, and for them it is the punishment of the Afterlife that is described."
+          ]
+        },
+        "C": {
+          "heading": "[C], the center",
+          "paragraphs": [
+            "The center is about the soul struggling as it fails to recognize the different tests of life. People are tested in their happiness when there is abundance, and in their perceived humiliation when their provision is restricted.",
+            "It is up to them whether they take the route of the pilgrim, who humbles himself and goes to Allah willingly, or the route of the oppressors, who bankrupt themselves in the Afterlife.",
+            "Taken as a whole, the sūrah alternates between the individual and the nation: individual, nation, individual, nation, individual. If individuals do not control their souls, societies head toward destruction."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

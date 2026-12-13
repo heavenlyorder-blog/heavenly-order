@@ -1,0 +1,75 @@
+{
+  "surah": 107,
+  "name": "al-Māʿūn",
+  "englishName": "Small Kindnesses",
+  "arabicName": "ٱلْمَاعُون",
+  "ayahCount": 7,
+  "revelation": "Madinan, by some accounts",
+  "neighbors": {
+    "previous": {
+      "surah": 106,
+      "name": "Quraysh"
+    },
+    "next": {
+      "surah": 108,
+      "name": "al-Kawthar"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "parallel",
+      "label": "Parallel",
+      "shape": "parallel",
+      "credit": "Nouman Ali Khan, building on ar-Rāzī, Ibn ʿĀshūr, and al-Biqāʿī",
+      "note": "Proposed by Nouman Ali Khan, building on Fakhr ad-Dīn ar-Rāzī, Ibn ʿĀshūr, and al-Biqāʿī",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "One crime against Allah",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Two crimes against society",
+          "from": 2,
+          "to": 3
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Two crimes against Allah",
+          "from": 4,
+          "to": 6
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "One crime against society",
+          "from": 7,
+          "to": 7
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "Both describe crimes against Allah, in an inverted ratio. The first half mentions one: denying the Recompense. The second half mentions two: heedlessness in prayer, and showing off in it.",
+            "The first half also refers to the wrongdoer in the singular, as if singling out the leader of the society. The second half is in the plural, as if referring to the followers of that corrupt leader."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Both describe crimes against society, again in an inverted ratio. The first half mentions two: pushing away the orphan, and not urging the feeding of the poor. The second half mentions one: refusing even the smallest acts of kindness."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

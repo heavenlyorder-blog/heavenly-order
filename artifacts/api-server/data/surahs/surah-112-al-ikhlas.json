@@ -1,0 +1,192 @@
+{
+  "surah": 112,
+  "name": "al-Ikhlāṣ",
+  "englishName": "Sincerity",
+  "arabicName": "ٱلْإِخْلَاص",
+  "ayahCount": 4,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 111,
+      "name": "al-Masad"
+    },
+    "next": {
+      "surah": 113,
+      "name": "al-Falaq"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "six",
+      "label": "Six parts",
+      "shape": "ring",
+      "credit": null,
+      "note": "Six sections, turning between the two halves of āyah 3.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Allah is uniquely One",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Needed by all, needing none",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "He does not give birth",
+          "from": 3,
+          "to": 3,
+          "words": [
+            1,
+            2
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Nor was He given birth to",
+          "from": 3,
+          "to": 3,
+          "words": [
+            3,
+            4
+          ],
+          "enStartsAt": "nor is born"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Equal to Him has never been",
+          "from": 4,
+          "to": 4,
+          "words": [
+            1,
+            4
+          ],
+          "enStartsAt": null
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Any one",
+          "from": 4,
+          "to": 4,
+          "words": [
+            5,
+            5
+          ],
+          "enStartsAt": null
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with the central call of Islam: Allah is “One,” unique in His singularity. This contrasts with the lowercase “one” at the end of the sūrah, who is simply one of many lesser beings."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Following the declaration of monotheism, Allah tells us that He is needed by all, while needing no one. Unlike Him, all of creation, with its deficiencies and needs, can never be His equal."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "The sūrah centers on an important theological point: Allah never has, and never will, take part in any kind of reproduction.",
+            "This furthers the points of the outer sections, since it makes Him unique among all living creatures, beyond comparison. He requires no parent, nor any heir to come after Him."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    },
+    {
+      "id": "five",
+      "label": "Five parts",
+      "shape": "ring",
+      "credit": "Omer Abid",
+      "note": "Proposed by Omer Abid",
+      "sections": [
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Allah is uniquely One",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Allah, the Eternal",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "He does not give birth",
+          "from": 3,
+          "to": 3,
+          "words": [
+            1,
+            2
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Nor was He given birth to",
+          "from": 3,
+          "to": 3,
+          "words": [
+            3,
+            4
+          ],
+          "enStartsAt": "nor is born"
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Equal to Him has never been any one",
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "connections": {
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "The sūrah begins by declaring Allah’s complete oneness and uniqueness. One might ask, “Are there others like Him, equally unique in their own right?” Allah answers in the negative with the last āyah."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "The second āyah speaks of Allah being eternal into the future. One might ask, “What about the past? Our souls also live on forever from the moment of our creation.” Allah answers with the second half of the third āyah: He has no beginning, and so is eternal in the past as well.",
+            "Notice that *aṣ-Ṣamad* is rendered here as “the Eternal,” and in the other reading as “needed by all, needing none.” Scholars often give several meanings for a single word, and such differences are usually complementary rather than contradictory. Perhaps Quranic structure is the same, and the depth of Allah’s words allows more than one way to organize them, each giving a different perspective on the text."
+          ]
+        },
+        "F": {
+          "heading": "[F], the center",
+          "paragraphs": [
+            "The center is a succinct summary of both outer sections. Unlike all His creation, Allah needs neither a creator nor anything to succeed Him, as we do. This makes Him unique from all that is created and emphasizes His eternal being."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

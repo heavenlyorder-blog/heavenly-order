@@ -1,0 +1,117 @@
+{
+  "surah": 90,
+  "name": "al-Balad",
+  "englishName": "The City",
+  "arabicName": "ٱلْبَلَد",
+  "ayahCount": 20,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 89,
+      "name": "al-Fajr"
+    },
+    "next": {
+      "surah": 91,
+      "name": "ash-Shams"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan, building on Ibn ʿĀshūr and Fakhr ad-Dīn ar-Rāzī",
+      "note": "Proposed by Nouman Ali Khan, building on Ibn ʿĀshūr and Fakhr ad-Dīn ar-Rāzī",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The current state",
+          "from": 1,
+          "to": 7
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The call to change one’s state",
+          "from": 8,
+          "to": 16
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The future state",
+          "from": 17,
+          "to": 20
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The opening highlights the current state of the Messenger’s audience. The Messenger bears their crimes because his people ignore the sanctity of Makkah. He is persecuted despite living on sacred land, though we are reminded that all humans were created into hardship. The section ends with the disbelievers thinking they will not be held accountable, spending their wealth as they please and thinking no one sees them.",
+            "With that in mind, the sūrah closes with our possible future state. Those who follow the Messenger’s way will be people of the right hand, in eternal bliss, with no more hardship, ever.",
+            "There is also a subtle link between Makkah and the two things the believers advise one another to: perseverance and compassion. Those who visit Makkah know that *ṣabr* (patience, perseverance) is needed to navigate its crowds, logistics, and rituals. And those leaving Makkah leave with a renewed sense of *raḥmah* (love and compassion) for their fellow believers, having just met Muslims from all over the world.",
+            "And in connection to the opening, the punishment of a fire “closed in” suits those who thought “no one has seen him” commit his crimes. They thought they would get away with their deeds because no one could witness them in this life, and now they will be placed forever in an enclosed place where no one will see them again."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The center is a plea to the human being to change his state of affairs. We must use our God-given faculties for good. It is a difficult path, but its result is ease in our future.",
+            "Instead of wasting our wealth like those in the opening, we can spend it on the poor and needy to secure our future. Instead of using our eyes and mouths against the message of Islam, we can help those around us and enjoy the everlasting reward of Paradise."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    },
+    {
+      "id": "shifted",
+      "label": "Shifted ring",
+      "shape": "ring",
+      "credit": "Sharif Randhawa, building on Amīn Aḥsan Iṣlāḥī and Sayyid Quṭb",
+      "note": "Proposed by Sharif Randhawa, building on Amīn Aḥsan Iṣlāḥī and Sayyid Quṭb",
+      "sections": [
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Man in hardship and arrogance",
+          "from": 1,
+          "to": 7
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Those who traverse the difficult pass",
+          "from": 8,
+          "to": 18
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "People of disbelief and the Fire",
+          "from": 19,
+          "to": 20
+        }
+      ],
+      "connections": {
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "The sūrah opens with man in hardship and arrogance, thinking no one will overcome him and no one has seen him. It closes with the people of disbelief, and the Fire closed in over them."
+          ]
+        },
+        "D": {
+          "heading": "[D], the center",
+          "paragraphs": [
+            "With the āyāt divided slightly differently, the center becomes those who traverse the difficult pass: who free the slave and feed the hungry, then believe and advise one another to perseverance and compassion. Those are the companions of the right."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

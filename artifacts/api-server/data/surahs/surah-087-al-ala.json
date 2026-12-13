@@ -1,0 +1,254 @@
+{
+  "surah": 87,
+  "name": "al-Aʿlā",
+  "englishName": "The Highest",
+  "arabicName": "ٱلْأَعْلَىٰ",
+  "ayahCount": 19,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 86,
+      "name": "aṭ-Ṭāriq"
+    },
+    "next": {
+      "surah": 88,
+      "name": "al-Ghāshiyah"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Raymond K. Farrin (2020)",
+      "note": "Proposed by Raymond K. Farrin (2020)",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Command to praise the Creator",
+          "from": 1,
+          "to": 5,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Assurance that Allah will teach to recite",
+          "from": 6,
+          "to": 8,
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Command to admonish people",
+          "from": 9,
+          "to": 19,
+          "innerStructure": "A"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The Messenger is first commanded to declare the perfection of Allah, which means to declare Him “the Highest,” exalted beyond any flaw or shortcoming. Contrast this with the ending, which commands the Messenger to admonish his people for their flaws of character, while praising the one who “mentions the name of his Master and prays.”",
+            "There is also a subtle connection between Allah as the One who “brings out the pasture and then makes it black stubble” and the accusation of preferring the worldly life while “the Hereafter is better and more enduring.” The former alludes to life and death, and the latter speaks of this life and the next."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The center of the sūrah reassures the Messenger, early in his mission, that the Quran will not be difficult for him to remember, even though it comes down in parts and out of its final order."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A",
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "mirror-a",
+              "label": "Mirror in A",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "from": 1,
+                  "to": 2
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    1,
+                    2
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    3,
+                    3
+                  ],
+                  "enStartsAt": "and [then] guided"
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "from": 4,
+                  "to": 5
+                }
+              ]
+            },
+            {
+              "id": "ring-a2",
+              "label": "Ring in A′",
+              "shape": "ring",
+              "credit": "Raymond K. Farrin",
+              "parts": [
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "from": 9,
+                  "to": 9
+                },
+                {
+                  "label": "A4",
+                  "pair": "A4",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "A5",
+                  "pair": "A5",
+                  "from": 11,
+                  "to": 13
+                },
+                {
+                  "label": "A4′",
+                  "pair": "A4",
+                  "from": 14,
+                  "to": 15
+                },
+                {
+                  "label": "A3′",
+                  "pair": "A3",
+                  "from": 16,
+                  "to": 19
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "mirror",
+              "label": "Mirror",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "from": 6,
+                  "to": 7,
+                  "endWord": 4
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    5,
+                    7
+                  ],
+                  "enStartsAt": "Indeed, He knows"
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    8,
+                    9
+                  ],
+                  "enStartsAt": "and what is hidden"
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "from": 8,
+                  "to": 8
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "The One who created and proportioned us is equally capable of creating the food we eat.",
+            "Taken more metaphorically, the life and death of the pasture is a sign for us to reflect on our own mortality. Allah mentions only our creation in the first part, so our death is referenced at the end of this section."
+          ]
+        },
+        "A2": {
+          "heading": "[A2] / [A2′]",
+          "paragraphs": [
+            "Our decree is intimately tied to our guidance. Allah guides whom He wills, though, as we learn elsewhere in the Quran, He also guides whoever wants to be guided."
+          ]
+        },
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "The Messenger was worried that he would forget the revelation coming to him, especially because it was not being recorded in writing in the very early years of the mission. Allah assures him that he will not forget any portion of it, and that He will ease him toward ease."
+          ]
+        },
+        "B2": {
+          "heading": "[B2] / [B2′]",
+          "paragraphs": [
+            "A simple contrast between the apparent and the hidden."
+          ]
+        },
+        "A3": {
+          "heading": "[A3] / [A3′]",
+          "paragraphs": [
+            "The Messenger is commanded to remind his people. A reminder implies that they have heard this message before, which is why the sūrah ends with a reference to the revelations of Abraham and Moses, the two prophets from whom all the People of the Book can agree to draw guidance and inspiration."
+          ]
+        },
+        "A4": {
+          "heading": "[A4] / [A4′]",
+          "paragraphs": [
+            "We are told that “the God-fearing will take heed,” and the matching section details who the God-fearing are: the pure of heart, who recall the name of their Master and pray."
+          ]
+        },
+        "A5": {
+          "heading": "[A5], the center",
+          "paragraphs": [
+            "The center of this section describes those who did not benefit from the reminder, and so were not God-fearing. They are “unfortunate,” they “will burn in the Great Fire,” and they will taste neither life nor death for eternity."
+          ]
+        }
+      }
+    }
+  ]
+}

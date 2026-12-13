@@ -1,0 +1,122 @@
+{
+  "surah": 82,
+  "name": "al-Infiṭār",
+  "englishName": "The Cleaving",
+  "arabicName": "ٱلِانْفِطَار",
+  "ayahCount": 19,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 81,
+      "name": "at-Takwīr"
+    },
+    "next": {
+      "surah": 83,
+      "name": "al-Muṭaffifīn"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan",
+      "note": "Proposed by Nouman Ali Khan",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Beginning of Judgment Day",
+          "from": 1,
+          "to": 5
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Tragedy of humans being heedless of Judgment Day",
+          "from": 6,
+          "to": 12,
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "End of Judgment Day",
+          "from": 13,
+          "to": 19
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "Together, these two sections summarize the beginning and end of Judgment Day. The introduction describes the cataclysmic scenes that usher in the Day, as the graves are overturned and their inhabitants recall what they did while alive to prepare for it. In other words, every soul already has an idea of where it is headed.",
+            "The sūrah ends by describing the conclusion of the Day of Recompense, as souls are placed into their final destinations based on their beliefs and actions in this life. No soul can help another. The One causing the events to unfold at the beginning and end of the sūrah is Allah alone. He will pass the final verdict, and the human who came out of the grave knowing his destination will enter it without contestation."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "At the center of the sūrah is the insubordinate and ungrateful attitude of humans as they deny the Accounting.",
+            "[B] forms its own small ring. Open the inner structure to see it."
+          ]
+        }
+      },
+      "innerStructures": {
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "ring",
+              "label": "Ring",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "title": "Allah, our Noble Master",
+                  "from": 6,
+                  "to": 8
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "title": "Humans deny Judgment Day",
+                  "from": 9,
+                  "to": 9
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "title": "The noble angels",
+                  "from": 10,
+                  "to": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "The graciousness and nobility of Allah (*al-Karīm*) complement the mention of the noble (*kirāman*) angelic scribes who record our deeds.",
+            "The angels keep an official ledger, so that the human being comes out of the grave, as [A] says, “knowing what he put forth and kept back.”",
+            "This connection builds on the work of al-Ālūsī in Rūḥ al-Maʿānī."
+          ]
+        },
+        "B2": {
+          "heading": "[B2], the center",
+          "paragraphs": [
+            "Humans deny Judgment Day. At the center of both rings is the insubordinate and ungrateful attitude of humans as they deny the Accounting."
+          ]
+        }
+      }
+    }
+  ]
+}

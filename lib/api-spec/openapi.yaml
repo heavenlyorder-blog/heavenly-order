@@ -1,0 +1,561 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification for Heavenly Order
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: surahs
+    description: Surah structure and live Quran Foundation content
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+  /surahs:
+    get:
+      operationId: listSurahs
+      tags: [surahs]
+      summary: List available surahs
+      description: Returns metadata for all surahs that have a structure file ready
+      responses:
+        "200":
+          description: Available surahs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/SurahSummary"
+  /share/{surahNumber}.png:
+    get:
+      operationId: getSurahShareImage
+      tags: [surahs]
+      summary: Render a share image for one surah reading
+      description: Returns a 1080×1350 PNG generated from the selected surah structure reading. The optional reading query parameter selects a reading and defaults to the first reading.
+      parameters:
+        - name: surahNumber
+          in: path
+          required: true
+          description: Surah number (1-114)
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 114
+      responses:
+        "200":
+          description: Share image PNG
+          content:
+            image/png:
+              schema:
+                type: string
+                format: binary
+        "400":
+          description: Invalid surah number
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "404":
+          description: Surah or reading not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Image could not be rendered
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+  /surahs/{surahNumber}:
+    get:
+      operationId: getSurah
+      tags: [surahs]
+      summary: Get surah structure and live Quran Foundation verses
+      description: Loads the surah structure JSON from the server and fetches live Arabic text and Sahih International translation from the Quran Foundation API
+      parameters:
+        - name: surahNumber
+          in: path
+          required: true
+          description: Surah number (1-114)
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 114
+      responses:
+        "200":
+          description: Surah structure with live verses
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SurahDetail"
+        "404":
+          description: Surah not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "502":
+          description: Upstream Quran Foundation API error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+  /surahs/{surahNumber}/audio/{reciterId}:
+    get:
+      operationId: getSurahAudio
+      tags: [surahs]
+      summary: Get live chapter recitation audio URL and verse timestamps
+      description: Fetches streamable recitation audio and per-ayah millisecond timestamps live from Quran Foundation
+      parameters:
+        - name: surahNumber
+          in: path
+          required: true
+          description: Surah number (1-114)
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 114
+        - name: reciterId
+          in: path
+          required: true
+          description: Quran Foundation reciter ID (defaults to 6, Mahmoud Khalil Al-Husary Murattal)
+          schema:
+            type: integer
+            minimum: 1
+      responses:
+        "200":
+          description: Chapter audio URL and ayah timestamps
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SurahAudioResponse"
+        "400":
+          description: Invalid surah or reciter
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "502":
+          description: Upstream Quran Foundation API error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+      required:
+        - error
+    SurahSummary:
+      type: object
+      properties:
+        surah:
+          type: integer
+        name:
+          type: string
+        englishName:
+          type: string
+        arabicName:
+          type: string
+        ayahCount:
+          type: integer
+        revelation:
+          type: string
+      required:
+        - surah
+        - name
+        - englishName
+        - arabicName
+        - ayahCount
+        - revelation
+    SurahNeighbor:
+      type: object
+      properties:
+        surah:
+          type: integer
+        name:
+          type: string
+      required:
+        - surah
+        - name
+    SurahNeighbors:
+      type: object
+      properties:
+        previous:
+          oneOf:
+            - $ref: "#/components/schemas/SurahNeighbor"
+            - type: "null"
+        next:
+          oneOf:
+            - $ref: "#/components/schemas/SurahNeighbor"
+            - type: "null"
+      required:
+        - previous
+        - next
+    SurahSection:
+      type: object
+      properties:
+        label:
+          type: string
+        pair:
+          type: ["string", "null"]
+        role:
+          type: string
+          enum:
+            - opening
+        title:
+          type: string
+        from:
+          type: integer
+        to:
+          type: integer
+        words:
+          type: array
+          items:
+            type: integer
+        startWord:
+          type: integer
+        endWord:
+          type: integer
+        enStartsAt:
+          type: ["string", "null"]
+        innerStructure:
+          type: ["string", "null"]
+      required:
+        - label
+        - pair
+        - title
+        - from
+        - to
+    ConnectionNote:
+      type: object
+      properties:
+        heading:
+          type: string
+        paragraphs:
+          type: array
+          items:
+            type: string
+      required:
+        - heading
+        - paragraphs
+    InnerStructurePart:
+      type: object
+      properties:
+        label:
+          type: string
+        pair:
+          type: ["string", "null"]
+        role:
+          type: string
+          enum:
+            - opening
+        title:
+          type: string
+        from:
+          type: integer
+        to:
+          type: integer
+        words:
+          type: array
+          items:
+            type: integer
+        startWord:
+          type: integer
+        endWord:
+          type: integer
+        enStartsAt:
+          type: ["string", "null"]
+      required:
+        - label
+        - pair
+        - from
+        - to
+    InnerStructureView:
+      type: object
+      properties:
+        id:
+          type: string
+        label:
+          type: string
+        shape:
+          type: string
+        credit:
+          type: ["string", "null"]
+        parts:
+          type: array
+          items:
+            $ref: "#/components/schemas/InnerStructurePart"
+      required:
+        - id
+        - label
+        - shape
+        - credit
+        - parts
+    InnerStructureGroup:
+      type: object
+      properties:
+        appliesTo:
+          type: array
+          items:
+            type: string
+        views:
+          type: array
+          items:
+            $ref: "#/components/schemas/InnerStructureView"
+      required:
+        - appliesTo
+        - views
+    SurahReading:
+      type: object
+      properties:
+        id:
+          type: string
+        label:
+          type: string
+        shape:
+          type: string
+        credit:
+          type: ["string", "null"]
+        note:
+          type: string
+        sections:
+          type: array
+          items:
+            $ref: "#/components/schemas/SurahSection"
+        connections:
+          type: object
+          additionalProperties:
+            $ref: "#/components/schemas/ConnectionNote"
+        innerStructures:
+          type: object
+          additionalProperties:
+            $ref: "#/components/schemas/InnerStructureGroup"
+        innerConnections:
+          type: object
+          additionalProperties:
+            $ref: "#/components/schemas/ConnectionNote"
+      required:
+        - id
+        - label
+        - shape
+        - credit
+        - note
+        - sections
+        - connections
+        - innerStructures
+        - innerConnections
+    AyahWord:
+      type: object
+      properties:
+        position:
+          type: integer
+        text:
+          type: string
+      required:
+        - position
+        - text
+    AyahText:
+      type: object
+      properties:
+        number:
+          type: integer
+        verseKey:
+          type: string
+        arabic:
+          type: string
+        arabicEndMarker:
+          type: string
+        translation:
+          type: string
+        words:
+          type: array
+          items:
+            $ref: "#/components/schemas/AyahWord"
+      required:
+        - number
+        - verseKey
+        - arabic
+        - arabicEndMarker
+        - translation
+    SurahAttribution:
+      type: object
+      properties:
+        provider:
+          type: string
+        providerUrl:
+          type: string
+        translationName:
+          type: string
+        fetchedAt:
+          type: string
+      required:
+        - provider
+        - providerUrl
+        - translationName
+        - fetchedAt
+    SurahPreface:
+      type: object
+      properties:
+        ayah:
+          type: integer
+        label:
+          type: string
+        note:
+          type: string
+      required:
+        - ayah
+        - note
+    SurahCoherenceItem:
+      type: object
+      properties:
+        ayat:
+          type: array
+          items:
+            type: integer
+        text:
+          type: string
+      required:
+        - ayat
+        - text
+    SurahCoherence:
+      type: object
+      properties:
+        title:
+          type: string
+        credit:
+          type: ["string", "null"]
+        intro:
+          type: ["string", "null"]
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/SurahCoherenceItem"
+      required:
+        - title
+        - items
+    SurahDetail:
+      type: object
+      properties:
+        surah:
+          type: integer
+        name:
+          type: string
+        englishName:
+          type: string
+        arabicName:
+          type: string
+        ayahCount:
+          type: integer
+        revelation:
+          type: string
+        preface:
+          oneOf:
+            - $ref: "#/components/schemas/SurahPreface"
+            - type: "null"
+        coherence:
+          oneOf:
+            - $ref: "#/components/schemas/SurahCoherence"
+            - type: "null"
+        neighbors:
+          $ref: "#/components/schemas/SurahNeighbors"
+        readings:
+          type: array
+          items:
+            $ref: "#/components/schemas/SurahReading"
+        ayahs:
+          type: array
+          items:
+            $ref: "#/components/schemas/AyahText"
+        attribution:
+          $ref: "#/components/schemas/SurahAttribution"
+      required:
+        - surah
+        - name
+        - englishName
+        - arabicName
+        - ayahCount
+        - revelation
+        - neighbors
+        - readings
+        - ayahs
+        - attribution
+    ReciterInfo:
+      type: object
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        style:
+          type: string
+      required:
+        - id
+        - name
+        - style
+    AyahTimestamp:
+      type: object
+      properties:
+        ayahNumber:
+          type: integer
+        verseKey:
+          type: string
+        startMs:
+          type: integer
+        endMs:
+          type: integer
+      required:
+        - ayahNumber
+        - verseKey
+        - startMs
+        - endMs
+    SurahAudioResponse:
+      type: object
+      properties:
+        surah:
+          type: integer
+        reciter:
+          $ref: "#/components/schemas/ReciterInfo"
+        reciters:
+          type: array
+          items:
+            $ref: "#/components/schemas/ReciterInfo"
+        audioUrl:
+          type: string
+        timestamps:
+          type: array
+          items:
+            $ref: "#/components/schemas/AyahTimestamp"
+      required:
+        - surah
+        - reciter
+        - reciters
+        - audioUrl
+        - timestamps

@@ -1,0 +1,69 @@
+{
+  "surah": 94,
+  "name": "ash-Sharḥ",
+  "englishName": "The Relief",
+  "arabicName": "ٱلشَّرْح",
+  "ayahCount": 8,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 93,
+      "name": "aḍ-Ḍuḥā"
+    },
+    "next": {
+      "surah": 95,
+      "name": "at-Tīn"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Three sections, with present relief at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Past relief",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Present relief",
+          "from": 5,
+          "to": 6
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Future relief",
+          "from": 7,
+          "to": 8
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "Allah takes care of both the Messenger’s past and future worries. He removed his anxiety and elevated his reputation. The latter section urges the Messenger to turn toward Allah in worship, which is his relief from the endeavors to come.",
+            "Here we see the recurring motif of worship paired with gratitude. Allah’s favors upon us should lead to more worship of Him, as our way of giving thanks."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The center focuses on the distresses of the present. In the original Arabic, the grammar points the listener to the ease, not the difficulty. It also implies that for every one hardship there are two eases. The sūrah itself shows this, with the ease of the past and the future surrounding the mention of hardship in the middle.",
+            "Five features of the Arabic direct attention to the ease. The subject (*mubtadaʾ*) of the sentence is *yusran* (ease), not *al-ʿusr* (the hardship). The word tied to “certainly” (*ism inna*) is also *yusran*. The āyah says *maʿa* (with) rather than *baʿda* (after). “Ease” is indefinite (*nakirah*) while “difficulty” is definite (*maʿrifah*). And the repetition of the whole statement in two āyāt emphasizes the ease further."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

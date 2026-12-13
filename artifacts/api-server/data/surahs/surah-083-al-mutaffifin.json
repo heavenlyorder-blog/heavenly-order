@@ -1,0 +1,134 @@
+{
+  "surah": 83,
+  "name": "al-Muṭaffifīn",
+  "englishName": "Those Who Give Less Than Due",
+  "arabicName": "ٱلْمُطَفِّفِين",
+  "ayahCount": 36,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 82,
+      "name": "al-Infiṭār"
+    },
+    "next": {
+      "surah": 84,
+      "name": "al-Inshiqāq"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": null,
+      "note": "Four sections that turn between B and B′.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Criminals arrogantly believe they can get away with their crimes",
+          "from": 1,
+          "to": 6
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Criminals in the next life",
+          "from": 7,
+          "to": 17
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Believers in the next life",
+          "from": 18,
+          "to": 28
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Arrogant criminals are humiliated",
+          "from": 29,
+          "to": 36
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah opens by describing the crime of those who always demand their fair share, but cheat an almost indiscernible amount in their own favor. They do so because they are arrogant and do not believe anyone will discover their crime. Even if it were discovered, the amount is so petty that no one would want to spend the time or effort to recover it.",
+            "This is reflected in the ending, where these same criminals look at the believers and laugh at them. Their arrogance has convinced them that they have the upper hand over the honest Muslims.",
+            "Ultimately, though, the ending alludes to their humiliation in the next life. The believers will be reclining, enjoying the rewards of Paradise, as they look down and laugh at those who used to laugh at them."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Both center points begin the same way: “No! Indeed, the record of the wicked / righteous is in *sijjīn* / *ʿilliyyūn*. And what can make you know what is *sijjīn* / *ʿilliyyūn*? It is a register inscribed.”",
+            "While the criminals are “partitioned” off from Allah, the record of the righteous is witnessed by those “brought near [to Allah],” and the righteous themselves drink from a spring that “those near [to Allah] drink.”",
+            "The wicked will “burn in Hellfire,” in stark contrast to the believers, who are “in pleasure, on adorned couches, observing,” drinking from unique springs instead of burning.",
+            "The criminals have a stain on their hearts, the ultimate sign of their denial. The believers will have in their faces “the radiance of pleasure,” reflecting their salvation and victory."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    },
+    {
+      "id": "parallel",
+      "label": "Parallel",
+      "shape": "parallel",
+      "credit": "Amīn Aḥsan Iṣlāḥī",
+      "note": "Proposed by Amīn Aḥsan Iṣlāḥī in Tadabbur-i-Qurʾān",
+      "sections": [
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Criminals and deniers of Judgment Day",
+          "from": 1,
+          "to": 17
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Blessings of Paradise",
+          "from": 18,
+          "to": 28
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Criminals laughing at the believers’ expense",
+          "from": 29,
+          "to": 33
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Believers in Paradise witness the criminals being punished",
+          "from": 34,
+          "to": 36
+        }
+      ],
+      "connections": {
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "There is a parallel between the criminals thinking they will not be held accountable and the description of their arrogance as shown in how they deride the believers. They laugh at and mock the Muslims, going so far as to call them lost people.",
+            "This is how criminals who think they will get away with their crimes act toward those calling for justice."
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "These sections describe the opposite group, the people of Paradise. They will be in pleasure, “*ʿalā al-arāʾiki yanẓurūn* (on adorned couches, observing).”",
+            "In the matching section, Allah describes them in the same position (*ʿalā al-arāʾiki yanẓurūn*) as they look down at the criminals who used to mock them, now being punished."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

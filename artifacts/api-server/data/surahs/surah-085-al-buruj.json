@@ -1,0 +1,249 @@
+{
+  "surah": 85,
+  "name": "al-Burūj",
+  "englishName": "The Celestial Fortresses",
+  "arabicName": "ٱلْبُرُوج",
+  "ayahCount": 22,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 84,
+      "name": "al-Inshiqāq"
+    },
+    "next": {
+      "surah": 86,
+      "name": "aṭ-Ṭāriq"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": "Neal Robinson, with modifications by Nouman Ali Khan and Sharif Randhawa",
+      "note": "Proposed by Neal Robinson in Discovering the Qurʾān, with slight modifications by Nouman Ali Khan and Sharif Randhawa in Divine Speech",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Celestial fortresses",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The Promised Day",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "The witness and the witnessed",
+          "from": 3,
+          "to": 3
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Companions of the Trench",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "News of the deeds of one group of disbelievers",
+          "from": 5,
+          "to": 6
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "They knew what they were doing",
+          "from": 7,
+          "to": 7
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "The Almighty, the Praiseworthy",
+          "from": 8,
+          "to": 8
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Allah owns all the heavens and the earth",
+          "from": 9,
+          "to": 9,
+          "words": [
+            1,
+            5
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Allah as the witness",
+          "from": 9,
+          "to": 9,
+          "words": [
+            6,
+            10
+          ],
+          "enStartsAt": "And Allāh"
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "Destiny of disbelievers",
+          "from": 10,
+          "to": 10
+        },
+        {
+          "label": "J′",
+          "pair": "J",
+          "title": "Destiny of believers",
+          "from": 11,
+          "to": 11
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "The grip of your Master is severe",
+          "from": 12,
+          "to": 12
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "He is the Originator and the Repeater of creation",
+          "from": 13,
+          "to": 13
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "The Forgiving, the Loving, Possessor of the Majestic Throne",
+          "from": 14,
+          "to": 15
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Doer of what He wills",
+          "from": 16,
+          "to": 16
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Has the news of another group of disbelievers reached you?",
+          "from": 17,
+          "to": 18
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Those who disbelieve are in denial",
+          "from": 19,
+          "to": 19
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "The witness becomes the witnessed",
+          "from": 20,
+          "to": 20
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Where the Promise is repeatedly made",
+          "from": 21,
+          "to": 21
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "A guarded heavenly tablet",
+          "from": 22,
+          "to": 22
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "Allah begins by swearing by the heaven containing celestial fortresses. He ends the sūrah by mentioning *lawḥ al-maḥfūẓ*, the “Guarded Tablet,” which is with Allah and records everything that will occur from the beginning of creation to the end of time.",
+            "In other words, the sūrah begins with celestial (heavenly) fortresses, which are used for guarding, and ends with a Guarded Tablet that resides in the heavens."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Allah swears by the “Promised Day,” the Day of Judgment, a Day promised throughout the Quran. The corresponding āyah mentions the very Quran in which it is promised."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "Allah swears by “the witness and the witnessed,” an oath that assures the believers, and warns the disbelievers, that their plight has been witnessed.",
+            "The corresponding āyah says that Allah is encompassing the disbelievers from behind. While the disbeliever is a witness to his own crimes, Allah is in turn witnessing him, whether he realizes it or not. The witness has become the witnessed."
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "The Companions of the Trench were a people in history who dug a trench in which to burn the believers alive. Allah curses them, and later says that they were in denial. In denial of what? That they will be held accountable for their crimes, as every wrongdoer in history is wont to be."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "First, Allah tells us the news of these disbelievers’ deeds. Later, He asks whether the news of another group of disbelievers has reached us."
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "Allah links these āyāt through a shared verb. The disbelievers are witnesses to what they do (*yafʿalūna*), and this is later compared with His own doing (*faʿʿāl*).",
+            "For the doing of Allah, the Arabic uses the intensive form, showing that the actions of the disbelievers cannot be compared with what Allah is capable of doing."
+          ]
+        },
+        "G": {
+          "heading": "[G] / [G′]",
+          "paragraphs": [
+            "These āyāt are connected through their descriptions of Allah. He describes Himself as “the Almighty, the Praiseworthy (*al-Ḥamīd*),” and later as “the Forgiving, the Loving, the Possessor of the Majestic Throne (*al-Majīd*).” Notice how the two sections also end alike in sound.",
+            "This rendering of *al-Majīd* follows the recitation of Hamza, al-Kisāʾi, and Khalaf, in which it describes the Throne. Most canonical reciters read it as an attribute of Allah: “the Possessor of the Throne, the Majestic.” As aṭ-Ṭabarī said, both are well-known recitations, and whichever one a reciter follows, he is correct."
+          ]
+        },
+        "H": {
+          "heading": "[H] / [H′]",
+          "paragraphs": [
+            "Allah mentions His amazing creation of the heavens and the earth, and later tells us that He is the “Originator” of such greatness, and the “Repeater” of such feats if He pleases."
+          ]
+        },
+        "I": {
+          "heading": "[I] / [I′]",
+          "paragraphs": [
+            "The theme of being a witness (*shahīd*) returns here, with Allah warning those who think they can get away with their actions that His grip is “severe” (*shadīd*). Again, notice the close link in sound between the two.",
+            "Both show Allah’s comprehensive control over us through His complete knowledge and His insurmountable power."
+          ]
+        },
+        "J": {
+          "heading": "[J] / [J′]",
+          "paragraphs": [
+            "The center of the sūrah emphasizes Allah’s justice as it will be fully realized in the afterlife, contrasting the destiny of the disbelievers with that of the believers."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

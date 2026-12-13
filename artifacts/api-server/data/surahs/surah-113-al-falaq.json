@@ -1,0 +1,68 @@
+{
+  "surah": 113,
+  "name": "al-Falaq",
+  "englishName": "Daybreak",
+  "arabicName": "ٱلْفَلَق",
+  "ayahCount": 5,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 112,
+      "name": "al-Ikhlāṣ"
+    },
+    "next": {
+      "surah": 114,
+      "name": "an-Nās"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Three sections: light, light and dark, darkness.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Light",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Light and dark",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Darkness",
+          "from": 3,
+          "to": 5
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The opening prayer, to “seek refuge in the Master of daybreak,” contrasts with the three darknesses described at the end of the sūrah. Daybreak is not just light in general, but light that comes to remove darkness.",
+            "We ask the Master of this light to protect us from the evil of the outer darkness, the dark arts, and the inner darkness of the heart."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The central request, refuge “from the evil of that which He created,” includes all evil, whether found in the light or in the dark."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

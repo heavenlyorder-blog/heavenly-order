@@ -1,0 +1,90 @@
+{
+  "surah": 102,
+  "name": "at-Takāthur",
+  "englishName": "Competing for More",
+  "arabicName": "ٱلتَّكَاثُر",
+  "ayahCount": 8,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 101,
+      "name": "al-Qāriʿah"
+    },
+    "next": {
+      "surah": 103,
+      "name": "al-ʿAṣr"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan, building on Ibn al-Qayyim and Ibn ʿĀshūr",
+      "note": "Proposed by Nouman Ali Khan, building on Ibn al-Qayyim and Ibn ʿĀshūr",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Competing for more in this life",
+          "from": 1,
+          "to": 2
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "You will know! You will know!",
+          "from": 3,
+          "to": 4
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "No! If only you knew with knowledge of certainty",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "You will see! You will see!",
+          "from": 6,
+          "to": 7
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Asked about the blessings we were given",
+          "from": 8,
+          "to": 8
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The distractions that kept us preoccupied in this life may come back to haunt us in the next. We will be questioned about all the worldly pleasures and blessings that kept us from our main purpose."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The two mentions of knowing are linked to the two mentions of seeing. Throughout the Quran, and even today, disbelievers claim they will not believe until they see Allah or some miracle before them.",
+            "They will finally see reality on the Day of Judgment, but by then it will be too late to repent."
+          ]
+        },
+        "C": {
+          "heading": "[C], the center",
+          "paragraphs": [
+            "The center is arguably the focal point of the sūrah. The Quran mentions three levels of certainty.",
+            "*ʿIlm al-yaqīn* is to know by recognizing signs: you are told that fire burns. *ʿAyn al-yaqīn* is to see it firsthand: you see fire burning. *Ḥaqq al-yaqīn* is its reality, to experience it: you touch fire, and it burns you.",
+            "The sūrah touches on all three. In [C], Allah expresses His displeasure that the disbelievers will not accept the first kind of knowledge. On either side of this āyah is the declaration that they will soon know, through experience, that the Judgment is real, and that they will without a doubt witness the Fire."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

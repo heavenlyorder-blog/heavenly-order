@@ -1,0 +1,190 @@
+{
+  "surah": 92,
+  "name": "al-Layl",
+  "englishName": "The Night",
+  "arabicName": "ٱللَّيْل",
+  "ayahCount": 21,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 91,
+      "name": "ash-Shams"
+    },
+    "next": {
+      "surah": 93,
+      "name": "aḍ-Ḍuḥā"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Seven sections, with guidance at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Efforts are diverse",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Actions and reward of the God-conscious",
+          "from": 5,
+          "to": 7
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Actions and consequences of one who denies",
+          "from": 8,
+          "to": 11
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Allah controls guidance, the Hereafter, and this life",
+          "from": 12,
+          "to": 13
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Actions and consequences of one who denies",
+          "from": 14,
+          "to": 16
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Actions and reward of the God-conscious",
+          "from": 17,
+          "to": 18
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Intentions are unified",
+          "from": 19,
+          "to": 21
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "After a series of oaths, the opening culminates in “No doubt, your efforts are diverse.” Some of us strive for Allah through charity, others through prayer, fasting, or volunteering. What matters is not so much the choice of effort, so long as it is based on guidance, but that we know why we are striving in the first place.",
+            "The end of the sūrah reminds us of our unified intention. We do good only seeking Allah’s pleasure, and in doing so, we are promised that we will be satisfied."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Allah describes those who will be rewarded with ease as those who “give” in charity, “fear (*ittaqā*)” Allah, and believe in His promise of good. Similarly, the linked section describes the one who will avoid punishment as “the righteous (*al-atqā*),” who “gives from his wealth to purify himself.”"
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "In contrast, this pair focuses on those who act against guidance, and shows the consequences of their actions. They are stingy, ungrateful, and deny (*kadhdhaba*) all the good Allah has granted them, and for that they will be eased toward hardship.",
+            "Later, evoking the same attributes, Allah warns that whoever denies (*kadhdhaba*) and turns away from Him will be in a blazing Fire."
+          ]
+        },
+        "D": {
+          "heading": "[D], the center",
+          "paragraphs": [
+            "The center makes a very important theological point. While we are allowed to choose our actions, it is ultimately Allah who controls our guidance and our lives, both this life and the next.",
+            "He gives His guidance to those who sincerely strive toward it, and withholds it from those who reject it themselves."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    },
+    {
+      "id": "opening",
+      "label": "Opening and ring",
+      "shape": "ring",
+      "credit": "Sharif Randhawa",
+      "note": "Proposed by Sharif Randhawa",
+      "sections": [
+        {
+          "label": "Opening",
+          "pair": null,
+          "role": "opening",
+          "title": "Efforts are diverse",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "The righteous, in action and reward",
+          "from": 5,
+          "to": 7
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "The wicked, in deed and consequence",
+          "from": 8,
+          "to": 11
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Allah controls guidance and where we end up",
+          "from": 12,
+          "to": 13
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "The wicked, in deed and consequence",
+          "from": 14,
+          "to": 16
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "The righteous, in action and reward",
+          "from": 17,
+          "to": 21
+        }
+      ],
+      "connections": {
+        "Opening": {
+          "heading": "The opening",
+          "paragraphs": [
+            "In this reading, the first four āyāt stand alone as an opening. They state that deeds are diverse, both the good and the bad, and the rest of the sūrah explains them."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "Both sides describe the righteous, in both action and reward."
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "The linked āyāt describe the wicked one, in both deed and consequence."
+          ]
+        },
+        "G": {
+          "heading": "[G], the center",
+          "paragraphs": [
+            "The center is what gives the outer rings their context. Ultimately, Allah controls guidance, as well as where we end up on the Day of Judgment."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

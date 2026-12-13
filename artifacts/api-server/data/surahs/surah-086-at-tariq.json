@@ -1,0 +1,205 @@
+{
+  "surah": 86,
+  "name": "aṭ-Ṭāriq",
+  "englishName": "The Night Comer",
+  "arabicName": "ٱلطَّارِق",
+  "ayahCount": 17,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 85,
+      "name": "al-Burūj"
+    },
+    "next": {
+      "surah": 87,
+      "name": "al-Aʿlā"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "parallel",
+      "label": "Parallel",
+      "shape": "parallel",
+      "credit": "Nouman Ali Khan, building on Ibn al-Qayyim",
+      "note": "Proposed by Nouman Ali Khan, building on Ibn al-Qayyim in al-Tibyān fī Aqsām al-Qurʾān",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Humans are being watched and recorded",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The humble beginnings of the weak human",
+          "from": 5,
+          "to": 7
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Secrets revealed on the Day of Judgment",
+          "from": 8,
+          "to": 10
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "That which returns to the sky",
+          "from": 11,
+          "to": 11
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The earth and the decisive Quran",
+          "from": 12,
+          "to": 14
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Do not worry about their secret plans; Allah has a better plan",
+          "from": 15,
+          "to": 17
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The opening, *wa-as-samāʾī wa-aṭ-ṭāriq* (By the sky and the night comer), has many interpretations. One widely accepted reading is that what comes down from the sky and acts as a protector are the angels, who descend from the heavens and record our deeds.",
+            "The second half begins in a similar way, *wa-as-samāʾī dhāti ar-rajʿi* (By the sky which returns). Both begin with oaths about the creation above us, and both allude to otherworldly affairs.",
+            "*Aṭ-Ṭāriq* can refer to the angels or the stars. What returns to the sky can be prayers, rain (an allegory for revelation throughout the Quran), or possibly the angels again, returning to report what they found us doing."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Allah reminds us of our humble origins. We were nothing but a lowly fluid, without strength or agency.",
+            "Contrast this with the powerful language of “the earth which cracks open [with plants and life],” and with the “decisive” Quran, whose power and purpose are no matter for jest."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "Both halves conclude by speaking of secrets: the secrets that will be revealed on the Day of Judgment, and the secret plans of those plotting against the Messenger. In either case, they “will have no power or any helper.”",
+            "So the Messenger, and by extension all of us, is told not to worry too much about their scheming. Allah has a better plan, so it is best to “leave them awhile.”"
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    },
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Jimoh Dhikrulahi (2022)",
+      "note": "Proposed by Jimoh Dhikrulahi (2022)",
+      "sections": [
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Allah’s plan for jinn that steal",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Angels as guardians over us",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Creation of man",
+          "from": 5,
+          "to": 7
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Allah’s ability",
+          "from": 8,
+          "to": 8
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "The Day when secrets are laid bare",
+          "from": 9,
+          "to": 9
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "Man’s inability",
+          "from": 10,
+          "to": 10
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Creation of plants",
+          "from": 11,
+          "to": 12
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Quran as a judge over us",
+          "from": 13,
+          "to": 14
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Allah’s plan for disbelievers that stray",
+          "from": 15,
+          "to": 17
+        }
+      ],
+      "connections": {
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "Based on another accepted interpretation of the “piercing star,” the first section speaks of the stars that strike the disobedient jinn trying to learn what does not belong to them. Similarly, the sūrah ends by speaking of how Allah has a plan for the disbelievers who are plotting against the believers."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "The angels as guardians over us, who protect us and record our deeds, are compared with the decisive Quran, which protects us in this life and the next and informs us of the best deeds to perform and to avoid."
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "The humbling creation of man is contrasted with the powerful creation of the plants on earth."
+          ]
+        },
+        "G": {
+          "heading": "[G] / [G′]",
+          "paragraphs": [
+            "Allah’s amazing ability to resurrect us effortlessly stands apart from man, who has “no power or any helper.”"
+          ]
+        },
+        "H": {
+          "heading": "[H], the center",
+          "paragraphs": [
+            "At the center is the crux of the entire sūrah: all secrets will be laid bare on the Day of Judgment. The secrets the jinn tried to steal, the secret plots of the disbelievers, the hidden angels by our side, our record of deeds, and much more will be clear on that Day.",
+            "Because of this, we should know our place as humble beings before Allah, and submit before that time comes."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

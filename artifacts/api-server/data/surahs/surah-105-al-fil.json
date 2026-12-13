@@ -1,0 +1,67 @@
+{
+  "surah": 105,
+  "name": "al-Fīl",
+  "englishName": "The Elephant",
+  "arabicName": "ٱلْفِيل",
+  "ayahCount": 5,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 104,
+      "name": "al-Humazah"
+    },
+    "next": {
+      "surah": 106,
+      "name": "Quraysh"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Three sections: question, summary, answer.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Question",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Summary",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Answer",
+          "from": 3,
+          "to": 5
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with a question, which is answered in detail in the latter half. How did Allah deal with the people of the Elephant? He sent birds against them, struck them with stones, and pummeled them into the earth."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The center summarizes the surrounding text. It answers the question and condenses the details that follow into a single concise statement."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

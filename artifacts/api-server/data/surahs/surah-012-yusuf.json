@@ -1,0 +1,877 @@
+{
+  "surah": 12,
+  "name": "Yūsuf",
+  "englishName": "Joseph",
+  "arabicName": "يُوسُف",
+  "ayahCount": 111,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 11,
+      "name": "Hūd"
+    },
+    "next": {
+      "surah": 13,
+      "name": "ar-Raʿd"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "twelve",
+      "label": "Twelve parts",
+      "shape": "mirror",
+      "credit": "Michel Cuypers",
+      "note": "Proposed by Michel Cuypers",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Prologue",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Joseph’s vision",
+          "from": 4,
+          "to": 7
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Jacob disputes with his sons: the brothers’ guile toward Joseph",
+          "from": 8,
+          "to": 18
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Joseph’s relative promotion",
+          "from": 19,
+          "to": 22
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Attempted seduction of Joseph by the women",
+          "from": 23,
+          "to": 34
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Joseph in prison, interpreter of the visions of both prisoners, and prophet of monotheism",
+          "from": 35,
+          "to": 42,
+          "innerStructure": "F"
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Joseph in prison, interpreter of the visions of the king",
+          "from": 43,
+          "to": 49
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Outcome of the women’s seduction: Joseph rehabilitated",
+          "from": 50,
+          "to": 53
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Joseph’s definitive promotion",
+          "from": 54,
+          "to": 57
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Joseph’s dispute with his brothers: Joseph’s guile toward his brothers",
+          "from": 58,
+          "to": 98
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Fulfillment of Joseph’s vision",
+          "from": 99,
+          "to": 101
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Epilogue",
+          "from": 102,
+          "to": 111
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah opens and closes with the Quran and its stories: “the best of stories” (3) and “in their stories a lesson” (111)."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Joseph sees eleven stars, the sun, and the moon bowing to him (4). The vision comes true when his parents and brothers bow before him (100)."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "The brothers use guile against Joseph. Later, Joseph uses guile with his brothers."
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "Joseph is sold and given a place in a household in Egypt. Later, he is given authority over the storehouses of the land."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "The women try to seduce Joseph. Later, they admit he did nothing wrong, and his innocence is declared."
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "Joseph in prison interprets dreams twice: first for his two prison-mates, then for the king."
+          ]
+        }
+      },
+      "innerStructures": {
+        "F": {
+          "appliesTo": [
+            "F"
+          ],
+          "views": [
+            {
+              "id": "f1",
+              "label": "F1 · Joseph’s sermon in prison",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "F1",
+                  "pair": "F1",
+                  "title": "Joseph promises to interpret the dreams of his prison-mates",
+                  "from": 35,
+                  "to": 37
+                },
+                {
+                  "label": "F2",
+                  "pair": "F2",
+                  "title": "“I have followed the religion of my fathers Abraham, Isaac, and Jacob… but most of mankind do not give thanks”",
+                  "from": 38,
+                  "to": 38
+                },
+                {
+                  "label": "F3",
+                  "pair": "F3",
+                  "title": "“My two prison-mates! Are diverse masters better, or Allah, the One, the Subduer?”",
+                  "from": 39,
+                  "to": 39
+                },
+                {
+                  "label": "F2′",
+                  "pair": "F2",
+                  "title": "“You do not worship besides Him but names that you have named, you and your fathers… but most of mankind do not know”",
+                  "from": 40,
+                  "to": 40
+                },
+                {
+                  "label": "F1′",
+                  "pair": "F1",
+                  "title": "Joseph interprets the dreams of his prison-mates",
+                  "from": 41,
+                  "to": 42
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "F1": {
+          "heading": "[F1] / [F1′]",
+          "paragraphs": [
+            "Joseph promises to interpret the prison-mates’ dreams, but he first introduces them to Islam while he has their attention. After his sermon, he fulfills his promise and interprets their dreams."
+          ]
+        },
+        "F2": {
+          "heading": "[F2] / [F2′]",
+          "paragraphs": [
+            "Both halves of the sermon repeat many themes. Joseph declares himself a follower of the monotheistic religion of “*ābāʾī* (my fathers).” He later tells the prison-mates that they are merely worshiping names made up by “*ābāʾu-kum* (your fathers).”",
+            "Joseph explains that “it is not appropriate for us to associate anything with Allah.” He repeats the sentiment in the second half: “He commands that you do not worship other than Him.”",
+            "Both sections also end similarly. [F2] concludes, “That is from Allah’s favor upon us and upon mankind, *lākinna akthara al-nāsi lā* (but most of mankind do not) give thanks.” The sermon ends in [F2′] with, “That is the upright religion, *lākinna akthara al-nāsi lā* (but most of mankind do not) know.”"
+          ]
+        },
+        "F3": {
+          "heading": "[F3], the center",
+          "paragraphs": [
+            "The center arguably contains the thesis not just of Sūrat Yūsuf, but of the entire Quran. What is better: worshiping many gods and desires, or the One, True God?"
+          ]
+        }
+      }
+    },
+    {
+      "id": "seven",
+      "label": "Seven parts",
+      "shape": "ring",
+      "credit": "Jawad Anwar Qureshi",
+      "note": "Proposed by Jawad Anwar Qureshi",
+      "sections": [
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Preface",
+          "from": 1,
+          "to": 3,
+          "innerStructure": "G"
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Joseph’s dream",
+          "from": 4,
+          "to": 6
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Jacob’s family drama; Joseph separated from Jacob",
+          "from": 7,
+          "to": 18,
+          "innerStructure": "I"
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "Joseph in Egypt",
+          "from": 19,
+          "to": 57,
+          "innerStructure": "J"
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "Jacob’s family drama; Joseph reunited with Jacob",
+          "from": 58,
+          "to": 98,
+          "innerStructure": "I"
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Fulfillment of Joseph’s dream",
+          "from": 99,
+          "to": 101
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "Conclusion",
+          "from": 102,
+          "to": 111,
+          "innerStructure": "G"
+        }
+      ],
+      "connections": {
+        "G": {
+          "heading": "[G] / [G′]",
+          "paragraphs": [
+            "The preface and conclusion both speak of the Quran and the stories it tells."
+          ]
+        },
+        "H": {
+          "heading": "[H] / [H′]",
+          "paragraphs": [
+            "Joseph’s dream, and the dream coming true."
+          ]
+        },
+        "I": {
+          "heading": "[I] / [I′]",
+          "paragraphs": [
+            "Jacob’s family is torn apart, then brought back together."
+          ]
+        },
+        "J": {
+          "heading": "[J], the center",
+          "paragraphs": [
+            "At the center, Joseph in Egypt: from slave to keeper of the storehouses."
+          ]
+        }
+      },
+      "innerStructures": {
+        "G": {
+          "appliesTo": [
+            "G",
+            "G′"
+          ],
+          "views": [
+            {
+              "id": "g1",
+              "label": "G1 · The first and last passages",
+              "shape": "mirror",
+              "credit": "Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "G1",
+                  "pair": "G1",
+                  "title": "Alif, Lām, Rāʾ. Those are the signs of the clarifying Book. We have sent it down as an Arabic recital for you to understand",
+                  "from": 1,
+                  "to": 2
+                },
+                {
+                  "label": "G2",
+                  "pair": "G2",
+                  "title": "We relate to you the best of stories",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "G3",
+                  "pair": "G3",
+                  "title": "on account of what We have revealed to you of this Quran, although you were, before it, among the unaware",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    6,
+                    16
+                  ],
+                  "enStartsAt": "in what We have revealed"
+                },
+                {
+                  "label": "G3′",
+                  "pair": "G3",
+                  "title": "That is from the news of the unseen which We reveal to you. And you were not with them when they put together their plan",
+                  "from": 102,
+                  "to": 102
+                },
+                {
+                  "label": "G2′",
+                  "pair": "G2",
+                  "title": "There was certainly in their stories a lesson for those with sound minds",
+                  "from": 111,
+                  "to": 111,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "G1′",
+                  "pair": "G1",
+                  "title": "It was not invented speech, but a confirmation of what was before it… and guidance and mercy for a people who believe",
+                  "from": 111,
+                  "to": 111,
+                  "words": [
+                    8,
+                    23
+                  ],
+                  "enStartsAt": "Never was"
+                }
+              ]
+            },
+            {
+              "id": "g4",
+              "label": "G4 · The Messenger’s audience",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "G4",
+                  "pair": "G4",
+                  "title": "Most of the people, although you strive for it, are not believers",
+                  "from": 103,
+                  "to": 103
+                },
+                {
+                  "label": "G5",
+                  "pair": "G5",
+                  "title": "And you do not ask of them for it any payment",
+                  "from": 104,
+                  "to": 104,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "G6",
+                  "pair": "G6",
+                  "title": "It is not except a reminder to the worlds; how many a sign in the heavens and earth do they pass over",
+                  "from": 104,
+                  "to": 105,
+                  "startWord": 6,
+                  "enStartsAt": "It is not except a reminder"
+                },
+                {
+                  "label": "G7",
+                  "pair": "G7",
+                  "title": "Most of them believe not in Allah except while they associate others with Him",
+                  "from": 106,
+                  "to": 106
+                },
+                {
+                  "label": "G8",
+                  "pair": "G8",
+                  "title": "Do they feel secure that there will not come to them an overwhelming punishment from Allah",
+                  "from": 107,
+                  "to": 107,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "G8′",
+                  "pair": "G8",
+                  "title": "or that the Hour will not come upon them suddenly while they do not perceive?",
+                  "from": 107,
+                  "to": 107,
+                  "words": [
+                    8,
+                    14
+                  ],
+                  "enStartsAt": "or that the Hour"
+                },
+                {
+                  "label": "G7′",
+                  "pair": "G7",
+                  "title": "“This is my way; I invite to Allah with insight… and I am not of those who associate others with Him”",
+                  "from": 108,
+                  "to": 108
+                },
+                {
+                  "label": "G6′",
+                  "pair": "G6",
+                  "title": "We sent before you only men to whom We revealed; have they not traveled through the earth and observed?",
+                  "from": 109,
+                  "to": 109,
+                  "words": [
+                    1,
+                    22
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "G5′",
+                  "pair": "G5",
+                  "title": "The home of the Hereafter is best for those who fear Allah; then will you not reason?",
+                  "from": 109,
+                  "to": 109,
+                  "words": [
+                    23,
+                    29
+                  ],
+                  "enStartsAt": "And the home of the Hereafter"
+                },
+                {
+                  "label": "G4′",
+                  "pair": "G4",
+                  "title": "When the messengers despaired, Our victory came to them",
+                  "from": 110,
+                  "to": 110
+                }
+              ]
+            }
+          ]
+        },
+        "I": {
+          "appliesTo": [
+            "I",
+            "I′"
+          ],
+          "views": [
+            {
+              "id": "i1",
+              "label": "I1 · The family drama",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "I1",
+                  "pair": "I1",
+                  "title": "The brothers plot against Joseph",
+                  "from": 7,
+                  "to": 10
+                },
+                {
+                  "label": "I2",
+                  "pair": "I2",
+                  "title": "The brothers plead to take Joseph",
+                  "from": 11,
+                  "to": 14
+                },
+                {
+                  "label": "I3",
+                  "pair": "I3",
+                  "title": "The brothers lose Joseph",
+                  "from": 15,
+                  "to": 15
+                },
+                {
+                  "label": "I4",
+                  "pair": "I4",
+                  "title": "The brothers return to Jacob crying deceitfully",
+                  "from": 16,
+                  "to": 17
+                },
+                {
+                  "label": "I5",
+                  "pair": "I5",
+                  "title": "The brothers bring Joseph’s shirt with false blood",
+                  "from": 18,
+                  "to": 18,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "I6",
+                  "pair": "I6",
+                  "title": "Jacob resigns himself to be patient",
+                  "from": 18,
+                  "to": 18,
+                  "words": [
+                    6,
+                    18
+                  ],
+                  "enStartsAt": "[Jacob] said"
+                },
+                {
+                  "label": "I1′",
+                  "pair": "I1",
+                  "title": "Joseph plots against the brothers",
+                  "from": 58,
+                  "to": 62
+                },
+                {
+                  "label": "I2′",
+                  "pair": "I2",
+                  "title": "The brothers plead to take Benjamin",
+                  "from": 63,
+                  "to": 68
+                },
+                {
+                  "label": "I3′",
+                  "pair": "I3",
+                  "title": "The brothers lose Benjamin",
+                  "from": 69,
+                  "to": 79
+                },
+                {
+                  "label": "I4′",
+                  "pair": "I4",
+                  "title": "The brothers return to Jacob truthfully, but are disbelieved",
+                  "from": 80,
+                  "to": 82
+                },
+                {
+                  "label": "I6′",
+                  "pair": "I6",
+                  "title": "Jacob resigns himself to be patient",
+                  "from": 83,
+                  "to": 86
+                },
+                {
+                  "label": "I5′",
+                  "pair": "I5",
+                  "title": "The brothers bring Joseph’s true shirt",
+                  "from": 87,
+                  "to": 98
+                }
+              ]
+            }
+          ]
+        },
+        "J": {
+          "appliesTo": [
+            "J"
+          ],
+          "views": [
+            {
+              "id": "j1",
+              "label": "J1 · Joseph in Egypt",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "J1",
+                  "pair": "J1",
+                  "title": "Joseph is a slave in Egypt",
+                  "from": 19,
+                  "to": 22
+                },
+                {
+                  "label": "J2",
+                  "pair": "J2",
+                  "title": "Joseph resists Zulaykhā out of loyalty to Potiphar",
+                  "from": 23,
+                  "to": 24
+                },
+                {
+                  "label": "J3",
+                  "pair": "J3",
+                  "title": "Joseph is assaulted by Zulaykhā",
+                  "from": 25,
+                  "to": 29
+                },
+                {
+                  "label": "J4",
+                  "pair": "J4",
+                  "title": "Zulaykhā displays Joseph; the women cut their hands",
+                  "from": 30,
+                  "to": 32
+                },
+                {
+                  "label": "J5",
+                  "pair": "J5",
+                  "title": "Joseph is imprisoned",
+                  "from": 33,
+                  "to": 35
+                },
+                {
+                  "label": "J6",
+                  "pair": "J6",
+                  "title": "Joseph interprets the dreams of the prisoners",
+                  "from": 36,
+                  "to": 41
+                },
+                {
+                  "label": "J7",
+                  "pair": "J7",
+                  "title": "The freed prisoner forgets Joseph",
+                  "from": 42,
+                  "to": 42
+                },
+                {
+                  "label": "J8",
+                  "pair": "J8",
+                  "title": "The king has a dream",
+                  "from": 43,
+                  "to": 44
+                },
+                {
+                  "label": "J7′",
+                  "pair": "J7",
+                  "title": "The freed prisoner remembers Joseph",
+                  "from": 45,
+                  "to": 45
+                },
+                {
+                  "label": "J6′",
+                  "pair": "J6",
+                  "title": "Joseph interprets the king’s dream",
+                  "from": 46,
+                  "to": 49
+                },
+                {
+                  "label": "J5′",
+                  "pair": "J5",
+                  "title": "Joseph refuses release until his name is cleared",
+                  "from": 50,
+                  "to": 50
+                },
+                {
+                  "label": "J4′",
+                  "pair": "J4",
+                  "title": "The women declare him innocent",
+                  "from": 51,
+                  "to": 51,
+                  "words": [
+                    1,
+                    16
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "J3′",
+                  "pair": "J3",
+                  "title": "Zulaykhā declares him innocent",
+                  "from": 51,
+                  "to": 51,
+                  "words": [
+                    17,
+                    29
+                  ],
+                  "enStartsAt": "The wife of"
+                },
+                {
+                  "label": "J2′",
+                  "pair": "J2",
+                  "title": "Joseph is exonerated before Potiphar",
+                  "from": 52,
+                  "to": 53
+                },
+                {
+                  "label": "J1′",
+                  "pair": "J1",
+                  "title": "Joseph is made keeper of the storehouses",
+                  "from": 54,
+                  "to": 57
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "G1": {
+          "heading": "[G1] / [G1′]",
+          "paragraphs": [
+            "The sūrah begins and ends with the Quran’s heavenly origins. “Alif, Lām, Rāʾ” are letters whose meaning is known only to Allah. They are followed by “Those are the signs,” as if to say that the source of the Quran is far away, with Allah, and not the Messenger. The Quran is also meant to “clarify” our affairs, and it is an “Arabic recital,” something spoken, so that we may “understand.”",
+            "The end of the sūrah matches this. The Quran is not “invented speech” by the Messenger, but a “confirmation” and “detailed explanation” of what was revealed before. It closes with “guidance and mercy for a people who believe,” the outcome for one who “understands” what the Quran conveys."
+          ]
+        },
+        "G2": {
+          "heading": "[G2] / [G2′]",
+          "paragraphs": [
+            "Both sections use *qaṣaṣ* (story), reminding the audience that “the best of stories” was not told for entertainment but as “a lesson for those with sound minds.” After reading the sūrah reflectively, one should see what made it “the best of stories.”"
+          ]
+        },
+        "G3": {
+          "heading": "[G3] / [G3′]",
+          "paragraphs": [
+            "This mirror centers on the Messenger’s role in conveying the message. The Quran was revealed to him, telling him of events he was absent from and of the unseen, so that we may learn from them."
+          ]
+        },
+        "G4": {
+          "heading": "[G4] / [G4′]",
+          "paragraphs": [
+            "The mirror begins with the Messenger’s longing to guide everyone despite their leaning toward disbelief. It ends with other messengers who went through the same struggle and despair, until Allah gave them victory over those who disbelieved."
+          ]
+        },
+        "G5": {
+          "heading": "[G5] / [G5′]",
+          "paragraphs": [
+            "The Messenger never asked for a worldly payment for his work, because he knew his reward was in the Hereafter."
+          ]
+        },
+        "G6": {
+          "heading": "[G6] / [G6′]",
+          "paragraphs": [
+            "Both sections begin with what was sent to remind people of their duty to Allah. Both then urge the listener to observe the signs of Allah in the earth around them."
+          ]
+        },
+        "G7": {
+          "heading": "[G7] / [G7′]",
+          "paragraphs": [
+            "The first section describes those who believe in Allah only while associating partners with Him (*mushrikūn*). The matching section has the Messenger call to Allah alone and declare that he is not of those who associate partners (*mushrikīn*) with Him."
+          ]
+        },
+        "G8": {
+          "heading": "[G8] / [G8′]",
+          "paragraphs": [
+            "The center names two events the disbelievers see as far off: Allah’s punishment and the coming of the Hour. The sections around it lead the listener to see them as real and near."
+          ]
+        },
+        "I1": {
+          "heading": "[I1] / [I1′]",
+          "paragraphs": [
+            "The brothers plot against Joseph. Later, Joseph plots against the brothers."
+          ]
+        },
+        "I2": {
+          "heading": "[I2] / [I2′]",
+          "paragraphs": [
+            "The brothers plead with Jacob to take Joseph. Later, they plead with him to take Benjamin."
+          ]
+        },
+        "I3": {
+          "heading": "[I3] / [I3′]",
+          "paragraphs": [
+            "The brothers lose Joseph. Later, they lose Benjamin."
+          ]
+        },
+        "I4": {
+          "heading": "[I4] / [I4′]",
+          "paragraphs": [
+            "The brothers return to Jacob crying deceitfully. Later, they return telling the truth, but are not believed."
+          ]
+        },
+        "I5": {
+          "heading": "[I5] / [I5′]",
+          "paragraphs": [
+            "The brothers bring Joseph’s shirt stained with false blood. Later, they bring his true shirt, and Jacob’s sight returns."
+          ]
+        },
+        "I6": {
+          "heading": "[I6] / [I6′]",
+          "paragraphs": [
+            "Both times, Jacob resigns himself to patience with the same words: “*fa-ṣabrun jamīl* (so beautiful patience)” (18, 83).",
+            "This is the one break in the parallel. In [I], Jacob is brought the false shirt and then resigns himself to patience. In [I′], the order is flipped: he resigns himself to patience first, and then the true shirt is brought to him. Perhaps *ṣabr* (patience) can come in response to calamity, the expected reaction, as well as in hope of reward, the unexpected outcome."
+          ]
+        },
+        "J1": {
+          "heading": "[J1] / [J1′]",
+          "paragraphs": [
+            "Joseph enters Egypt as a slave. He rises to keeper of the storehouses."
+          ]
+        },
+        "J2": {
+          "heading": "[J2] / [J2′]",
+          "paragraphs": [
+            "Joseph stays loyal to Potiphar. Later, Potiphar learns that Joseph did not betray him."
+          ]
+        },
+        "J3": {
+          "heading": "[J3] / [J3′]",
+          "paragraphs": [
+            "Zulaykhā assaults Joseph. Later, she admits that she sought to seduce him."
+          ]
+        },
+        "J4": {
+          "heading": "[J4] / [J4′]",
+          "paragraphs": [
+            "The women cut their hands at the sight of Joseph. Later, they declare they know no evil of him."
+          ]
+        },
+        "J5": {
+          "heading": "[J5] / [J5′]",
+          "paragraphs": [
+            "Joseph is put in prison. Later, he refuses to leave it until his name is cleared."
+          ]
+        },
+        "J6": {
+          "heading": "[J6] / [J6′]",
+          "paragraphs": [
+            "Joseph interprets the prisoners’ dreams. Later, he interprets the king’s dream."
+          ]
+        },
+        "J7": {
+          "heading": "[J7] / [J7′]",
+          "paragraphs": [
+            "The freed prisoner forgets Joseph. Later, he remembers him."
+          ]
+        },
+        "J8": {
+          "heading": "[J8], the center",
+          "paragraphs": [
+            "At the center, the king’s dream. It is the turning point that brings Joseph out of prison."
+          ]
+        }
+      }
+    }
+  ]
+}

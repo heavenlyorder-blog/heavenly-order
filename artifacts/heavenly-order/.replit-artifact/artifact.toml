@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Heavenly Order"
+description = "A calm, phone-first web app for exploring the ring, mirror, and parallel literary structures of the Quran, surah by surah, powered by live Quran Foundation content."
+version = "1.0.0"
+id = "artifacts/heavenly-order"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23619
+
+[services.development]
+run = "pnpm --filter @workspace/heavenly-order run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/heavenly-order", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/heavenly-order/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23619"
+BASE_PATH = "/"

@@ -1,0 +1,68 @@
+{
+  "surah": 106,
+  "name": "Quraysh",
+  "englishName": "The Tribe of Quraysh",
+  "arabicName": "قُرَيْش",
+  "ayahCount": 4,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 105,
+      "name": "al-Fīl"
+    },
+    "next": {
+      "surah": 107,
+      "name": "al-Māʿūn"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Three sections, with worship at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Quraysh safely travel for trade",
+          "from": 1,
+          "to": 2
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Let them worship the Master of this House",
+          "from": 3,
+          "to": 3
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "He fed them and kept them safe",
+          "from": 4,
+          "to": 4
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The Quraysh were known for traveling safely north to Syria and south to Yemen with their wealth-laden caravans. This was because Allah made them custodians of the Kaʿbah, which all the Arabian tribes revered. No one dared attack the Quraysh, lest something happen to their own idol kept year-round in Makkah. This is why Allah says of the Quraysh that He “fed them” and “made them safe.”",
+            "Had Allah not favored them and allowed them to be protectors of the Kaʿbah, they would not have enjoyed the special wealth and safety given to them."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The center directs the Quraysh to their true purpose. Why has Allah honored them, protected them, and granted them wealth? So that they would turn their attention to worshiping “the Master of this House.”"
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

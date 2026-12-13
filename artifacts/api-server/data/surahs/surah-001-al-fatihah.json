@@ -1,0 +1,333 @@
+{
+  "surah": 1,
+  "name": "al-Fātiḥah",
+  "englishName": "The Opening",
+  "arabicName": "ٱلْفَاتِحَة",
+  "ayahCount": 7,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": null,
+    "next": {
+      "surah": 2,
+      "name": "al-Baqarah"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "preface": {
+    "ayah": 1,
+    "label": "Basmalah",
+    "note": "Shown apart from the structure. The book follows the view that the basmalah is not part of the sūrah, and the structure may support that view."
+  },
+  "readings": [
+    {
+      "id": "three",
+      "label": "Three parts",
+      "shape": "ring",
+      "credit": "Proposed by Raymond Farrin, Mustansir Mir, Nouman Ali Khan and Sharif Randhawa",
+      "note": "Based on the work of Raymond Farrin, Mustansir Mir, and Nouman Ali Khan and Sharif Randhawa",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Worship",
+          "from": 2,
+          "to": 4,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Worship and prayer",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Prayer",
+          "from": 6,
+          "to": 7,
+          "innerStructure": "A"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The first and last sections correspond to each other. Each is a small mirror of its own, and each has mercy emphasized twice at its center.",
+            "The sūrah is also split evenly between Allah and us, His servants. [A] describes the One worthy of being worshiped, and [A′] is the prayer of the worshippers.",
+            "The two halves differ in their grammar as well. [A] is one continuous sentence that begins with a noun, a nominal sentence. [A′] begins with a verb, a verbal sentence.",
+            "Sentences that begin with nouns are considered independent and permanent, while those that begin with verbs are dependent and time-bound. The section that speaks of Allah is nominal, as He is Permanent and Independent of all creation. The section that describes us and our prayer is verbal, since we are mortal beings who depend on Allah."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The central āyah is a two-part sentence that transitions between the two mirrors. “You alone we worship” links back to [A], and “You alone we ask for help” connects to [A′].",
+            "It bridges them grammatically too. In both statements the noun is brought forward, so each begins with a noun and ends with a verb, matching the nominal sentence before it and the verbal sentence after it.",
+            "The center of the sūrah contains the main ideas of both mirrors."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A",
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "mirrors",
+              "label": "Mirrors",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "All praise and thanks belong to Allah, Master of all peoples",
+                  "from": 2,
+                  "to": 2
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "The Most Merciful",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    1,
+                    1
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "title": "the Infinitely Merciful",
+                  "from": 3,
+                  "to": 3,
+                  "words": [
+                    2,
+                    2
+                  ],
+                  "enStartsAt": "the Especially Merciful"
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "The Owner of the Day of Accounting",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "title": "Guide us on the Straight Path",
+                  "from": 6,
+                  "to": 6
+                },
+                {
+                  "label": "A4",
+                  "pair": "A4",
+                  "title": "The path of those you favored",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A4′",
+                  "pair": "A4",
+                  "title": "Not of those who incurred anger",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    5,
+                    7
+                  ],
+                  "enStartsAt": "not of those"
+                },
+                {
+                  "label": "A3′",
+                  "pair": "A3",
+                  "title": "nor of those who went astray",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    8,
+                    9
+                  ],
+                  "enStartsAt": "or of those who are astray"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "Allah’s grandeur and awesomeness. The first mirror begins and ends with mention of His attributes.",
+            "Grammatically, these āyāt are one continuous sentence, and together they describe the One worthy of being worshiped."
+          ]
+        },
+        "A2": {
+          "heading": "[A2] / [A2′]",
+          "paragraphs": [
+            "Allah’s mercy, mentioned twice at the center of the mirror."
+          ]
+        },
+        "A3": {
+          "heading": "[A3] / [A3′]",
+          "paragraphs": [
+            "Guidance, and the lack of it. We pray for guidance, then spend the rest of the prayer defining that guidance.",
+            "These āyāt also form one continuous sentence."
+          ]
+        },
+        "A4": {
+          "heading": "[A4] / [A4′]",
+          "paragraphs": [
+            "Mercy emphasized twice. We ask to be guided like those before us, a show of mercy, and not like those who incurred anger.",
+            "The Arabic does not associate Allah with the anger, which is another show of mercy."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nine",
+      "label": "Nine parts",
+      "shape": "ring",
+      "credit": "Dr. Nazir Khan (2024)",
+      "note": "Proposed by Dr. Nazir Khan in The Straight Path (2024)",
+      "sections": [
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "God’s Divinity and Perfection",
+          "from": 2,
+          "to": 2,
+          "words": [
+            1,
+            2
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "God’s Lordship",
+          "from": 2,
+          "to": 2,
+          "words": [
+            3,
+            4
+          ],
+          "enStartsAt": "Lord of the worlds"
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "God’s Mercy",
+          "from": 3,
+          "to": 3
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "All will be judged by God",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Our covenant",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "We will be judged as to whether we followed God’s path",
+          "from": 6,
+          "to": 6
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Those who receive His mercy",
+          "from": 7,
+          "to": 7,
+          "words": [
+            1,
+            4
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Those who do not act in accordance with His Lordship and cause injustice among the creation",
+          "from": 7,
+          "to": 7,
+          "words": [
+            5,
+            7
+          ],
+          "enStartsAt": "not of those"
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Those who misunderstand His Divinity and disregard the truth",
+          "from": 7,
+          "to": 7,
+          "words": [
+            8,
+            9
+          ],
+          "enStartsAt": "or of those who are astray"
+        }
+      ],
+      "connections": {
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "The sūrah opens with God’s Divinity and Perfection, and closes with those who misunderstand His Divinity and disregard the truth."
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "God’s Lordship is answered by those who do not act in accordance with His Lordship and cause injustice among the creation."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "God’s Mercy is answered by those who receive His mercy."
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "All will be judged by God, and we will be judged as to whether we followed God’s path."
+          ]
+        },
+        "G": {
+          "heading": "[G], the center",
+          "paragraphs": [
+            "The ring centers on our covenant: You alone we worship, and You alone we ask for help."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

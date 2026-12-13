@@ -1,0 +1,99 @@
+{
+  "surah": 84,
+  "name": "al-Inshiqāq",
+  "englishName": "The Splitting",
+  "arabicName": "ٱلِانْشِقَاق",
+  "ayahCount": 25,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 83,
+      "name": "al-Muṭaffifīn"
+    },
+    "next": {
+      "surah": 85,
+      "name": "al-Burūj"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "mirror",
+      "label": "Mirror",
+      "shape": "mirror",
+      "credit": "A reader on Reddit (DownRUpLYB)",
+      "note": "Shared by a reader on Reddit (DownRUpLYB)",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The final destiny of this world",
+          "from": 1,
+          "to": 5
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Learning our final destination",
+          "from": 6,
+          "to": 15
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "The stages of creation",
+          "from": 16,
+          "to": 18
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "The stages of humans",
+          "from": 19,
+          "to": 19
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "What led to our final destiny",
+          "from": 20,
+          "to": 21
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The final destiny of humans",
+          "from": 22,
+          "to": 25
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with Allah telling us that the ultimate destiny of the earth and sky was always to be destroyed. Both were simply waiting for the command of Allah to fulfill their purpose. The sky will split, the earth will be leveled, and all the dead will be spilled out.",
+            "Complementing this, the ending reminds us of the final destiny of all mankind. We will be either among those in “painful punishment” or those with “a reward that never ends.”",
+            "There is also a subtle connection between the earth finally revealing what it was storing, and the disbelievers being told that “Allah knows what they are hiding.” Everything, tangible or intangible, will be brought out and revealed on the Day of Judgment."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The first section tells us what will happen on the Day of Judgment with regard to mankind’s final destination. People will either learn of their salvation and “return to their people happily,” or be informed of their damnation and turned toward the Blaze.",
+            "The matching section tells us what humans do that determines that destination: they refuse to believe, or when guidance comes to them in the form of the Quran, they do not submit. The implication is that if we do the opposite, we will be among those who are happy on Judgment Day."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "The center focuses on two kinds of stages. The first, by which Allah swears, are the changing phases of the day: the sun sets, the night takes over, and the moon appears.",
+            "The answer to the oath draws attention to the stages human beings go through as they grow, summarized simply as, “you will progress from stage to stage.”",
+            "This central parallel is well established in classical *tafsīr*, for example by Fakhr ad-Dīn ar-Rāzī and al-Bayḍāwī."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

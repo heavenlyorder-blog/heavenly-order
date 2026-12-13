@@ -1,0 +1,68 @@
+{
+  "surah": 99,
+  "name": "az-Zalzalah",
+  "englishName": "The Earthquake",
+  "arabicName": "ٱلزَّلْزَلَة",
+  "ayahCount": 8,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 98,
+      "name": "al-Bayyinah"
+    },
+    "next": {
+      "surah": 100,
+      "name": "al-ʿĀdiyāt"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan",
+      "note": "Proposed by Nouman Ali Khan",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Humans are in shock",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The earth speaks and humans are grouped based on deeds",
+          "from": 4,
+          "to": 6
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Humans are in shock",
+          "from": 7,
+          "to": 8
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with the massive upheaval of the earth. It will shake so violently that mankind will ask in wonder, “What is wrong with it?”",
+            "The sūrah ends on a similar note, but this time mankind is in shock at the precision and detail with which their deeds are brought out. All deeds, no matter how small, will be presented for accounting."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "At the center is the beginning of mankind’s judgment. We will be grouped according to our deeds in this life, a grouping informed by what the earth reveals of our actions while we lived on it."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

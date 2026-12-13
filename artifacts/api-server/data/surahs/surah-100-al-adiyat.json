@@ -1,0 +1,69 @@
+{
+  "surah": 100,
+  "name": "al-ʿĀdiyāt",
+  "englishName": "The Chargers",
+  "arabicName": "ٱلْعَادِيَات",
+  "ayahCount": 11,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 99,
+      "name": "az-Zalzalah"
+    },
+    "next": {
+      "surah": 101,
+      "name": "al-Qāriʿah"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan, building on Bint al-Shāṭiʾ and Fakhr ad-Dīn ar-Rāzī",
+      "note": "Proposed by Nouman Ali Khan, building on Bint al-Shāṭiʾ and Fakhr ad-Dīn ar-Rāzī",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Morning raid",
+          "from": 1,
+          "to": 5
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Humans are not ready for the raid",
+          "from": 6,
+          "to": 8
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Afterlife raid",
+          "from": 9,
+          "to": 11
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "There is a contrast between the morning raid of the horse riders and the “raid” of the angels, as they come down and unearth humans and what their hearts conceal.",
+            "The sūrah also continues a motif that runs throughout the Quran: divine retribution comes in the morning. This makes the pairing of [A] and [A′] doubly fitting."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "At the center, the hubris of mankind is highlighted. We spend our time indulging in the pursuit of worldly possessions while neglecting to thank our Master, Allah.",
+            "In the end, we die, and are pulled from the grave with nothing but our deeds to show for it."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

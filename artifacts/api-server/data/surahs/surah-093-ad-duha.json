@@ -1,0 +1,143 @@
+{
+  "surah": 93,
+  "name": "aḍ-Ḍuḥā",
+  "englishName": "The Morning Hours",
+  "arabicName": "ٱلضُّحَىٰ",
+  "ayahCount": 11,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 92,
+      "name": "al-Layl"
+    },
+    "next": {
+      "surah": 94,
+      "name": "ash-Sharḥ"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": null,
+      "note": "Three sections, with gratitude at the center.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Hope",
+          "from": 1,
+          "to": 5
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Gratitude for favors",
+          "from": 6,
+          "to": 8,
+          "innerStructure": "favors"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Give hope",
+          "from": 9,
+          "to": 11,
+          "innerStructure": "favors"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins by reassuring the Messenger that Allah was never displeased with him. It also gives hope for the future: even though things may look bleak in the moment, “the Hereafter is better” and “your Master is going to give you, and you will be satisfied.”",
+            "The sūrah ends in a similar vein. Just as Allah gave the Messenger hope in the beginning, he is now urged to give hope to others."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The center asks the Messenger to reflect on the blessings Allah has already granted him. It is through these favors that one in despair can rekindle hope in Allah.",
+            "Just as Allah has taken care of us in the past, He will take care of us in the future as well."
+          ]
+        }
+      },
+      "innerStructures": {
+        "favors": {
+          "appliesTo": [
+            "B",
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "parallel",
+              "label": "Parallel",
+              "shape": "parallel",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "C",
+                  "pair": "C",
+                  "from": 6,
+                  "to": 6
+                },
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "from": 7,
+                  "to": 7
+                },
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "from": 8,
+                  "to": 8
+                },
+                {
+                  "label": "C′",
+                  "pair": "C",
+                  "from": 9,
+                  "to": 9
+                },
+                {
+                  "label": "D′",
+                  "pair": "D",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "from": 11,
+                  "to": 11
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "The Messenger was himself “an orphan” (*yatīman*), so he should know better than most never to wrong “the orphan” (*al-yatīm*)."
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "The Messenger was seeking guidance, the ultimate request, and he received it. So we should not turn away others who ask for things worth much less than guidance."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "The Messenger went from relying on others to leading the *ummah* (community of Muslims). Allah reminds him to keep the favors of his Master at the front of his mind, so that he always remembers where he came from."
+          ]
+        }
+      }
+    }
+  ]
+}

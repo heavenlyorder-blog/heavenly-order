@@ -1,0 +1,94 @@
+{
+  "surah": 114,
+  "name": "an-Nās",
+  "englishName": "Mankind",
+  "arabicName": "ٱلنَّاس",
+  "ayahCount": 6,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 113,
+      "name": "al-Falaq"
+    },
+    "next": null
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "parallel",
+      "label": "Parallel",
+      "shape": "parallel",
+      "credit": null,
+      "note": "Two halves that each grow from the individual to all.",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Individual level",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Communal level",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "All-inclusive",
+          "from": 3,
+          "to": 3
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Individual level",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Communal level",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "All-inclusive",
+          "from": 6,
+          "to": 6
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The first refuge is with the “Master of mankind,” the smallest in scale of the three titles Allah takes in the opening half. A *rabb* (master) can be in charge of something as small as a household, a family, or even a single person.",
+            "The second half is all about Satan, and his introduction also focuses on the individual. Like the description of Allah, this is the smallest scale at which Satan is mentioned."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "The second title, “King of mankind,” is larger in scale than “Master,” but still smaller than what is to come. A king can rule many households and individuals, but that does not mean he rules the world.",
+            "Similarly, the description of Satan expands from the individual to his attacks on the wider community of “mankind,” which still does not include everyone prone to his whisperings."
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "Both halves culminate on the grandest scale. Allah is called the “God of mankind,” and Satan’s helpers widen to include not just humans, but jinn as well.",
+            "Humans and jinn are the only two kinds of beings with free will, and so the only ones who will be judged by the “God of mankind.”"
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

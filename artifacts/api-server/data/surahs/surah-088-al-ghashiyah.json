@@ -1,0 +1,68 @@
+{
+  "surah": 88,
+  "name": "al-Ghāshiyah",
+  "englishName": "The Overwhelming Event",
+  "arabicName": "ٱلْغَاشِيَة",
+  "ayahCount": 26,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 87,
+      "name": "al-Aʿlā"
+    },
+    "next": {
+      "surah": 89,
+      "name": "al-Fajr"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Raymond K. Farrin (2020)",
+      "note": "Proposed by Raymond K. Farrin (2020)",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Judgment and consequences",
+          "from": 1,
+          "to": 16
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The call to reflect",
+          "from": 17,
+          "to": 20
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Judgment and consequences",
+          "from": 21,
+          "to": 26
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The bookends of the sūrah remind the audience that there will be consequences for their actions on Judgment Day. The punishments of Hell are emphasized in both parts, with explicit details of the torment meant to instill urgency in the listener.",
+            "The Overwhelming Event is coming, and we will all be subject to the consequences of our deeds, whether good or bad."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "The center asks the audience to reflect on the physical signs around them in this life, and so come to the logical conclusion that there is a Creator. Those who take heed will avoid the punishments mentioned at the beginning and end of the sūrah."
+          ]
+        }
+      },
+      "innerStructures": {},
+      "innerConnections": {}
+    }
+  ]
+}

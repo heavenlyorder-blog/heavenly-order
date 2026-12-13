@@ -1,0 +1,359 @@
+{
+  "surah": 81,
+  "name": "at-Takwīr",
+  "englishName": "The Folding Up",
+  "arabicName": "ٱلتَّكْوِير",
+  "ayahCount": 29,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 80,
+      "name": "ʿAbasa"
+    },
+    "next": {
+      "surah": 82,
+      "name": "al-Infiṭār"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "ring",
+      "label": "Ring",
+      "shape": "ring",
+      "credit": "Nouman Ali Khan",
+      "note": "Proposed by Nouman Ali Khan",
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Allah’s complete control on the Day of Judgment",
+          "from": 1,
+          "to": 14,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The integrity of the message",
+          "from": 15,
+          "to": 25,
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "There is no escaping Allah’s control",
+          "from": 26,
+          "to": 29
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The sūrah begins with a list of awesome events that will occur on the Day of Judgment. Allah will upend all that we thought possible in this world. The sun will be folded up, the mountains moved aside, the animals and people gathered, and the oceans merged, leaving us no choice but to present ourselves for judgment.",
+            "At the other end of the sūrah, Allah pointedly asks, “Where are you going?” People run from Allah in this life, but will have nowhere to go in the next. We can choose to follow the “reminder for all creation,” but whether we do or not, “you do not will anything except that Allah, the Master of all creation, wills it,” because He is the One in control."
+          ]
+        },
+        "B": {
+          "heading": "[B], the center",
+          "paragraphs": [
+            "Allah swears by the stages of the night ending. First the stars are visible, flickering above. Then they seem to disappear as the night sky begins to brighten. Finally, the full morning arrives with the sun, and the glow of the stars is completely diminished.",
+            "Some scholars see in this the light of the Quran arriving, described as “Light (*nūr*)” in other *suwar*, and removing the need for the revelation given to earlier prophets.",
+            "This is fitting, as the answer to the oaths is the passage that follows, which praises the Messenger, the Angel Gabriel, and the message itself."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "mirror",
+              "label": "Mirror",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "from": 1,
+                  "to": 11,
+                  "title": "Day of Judgment"
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "from": 12,
+                  "to": 12,
+                  "title": "Hell"
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "from": 13,
+                  "to": 13,
+                  "title": "Paradise"
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "from": 14,
+                  "to": 14,
+                  "title": "Humans presenting themselves for accounting"
+                }
+              ]
+            },
+            {
+              "id": "ring-a1",
+              "label": "Ring in A1",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1.1",
+                  "pair": "A1.1",
+                  "from": 1,
+                  "to": 2
+                },
+                {
+                  "label": "A1.2",
+                  "pair": "A1.2",
+                  "from": 3,
+                  "to": 3
+                },
+                {
+                  "label": "A1.3",
+                  "pair": "A1.3",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "A1.4",
+                  "pair": "A1.4",
+                  "from": 5,
+                  "to": 5
+                },
+                {
+                  "label": "A1.5",
+                  "pair": "A1.5",
+                  "from": 6,
+                  "to": 6
+                },
+                {
+                  "label": "A1.4′",
+                  "pair": "A1.4",
+                  "from": 7,
+                  "to": 7
+                },
+                {
+                  "label": "A1.3′",
+                  "pair": "A1.3",
+                  "from": 8,
+                  "to": 9
+                },
+                {
+                  "label": "A1.2′",
+                  "pair": "A1.2",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "A1.1′",
+                  "pair": "A1.1",
+                  "from": 11,
+                  "to": 11
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "five",
+              "label": "Five parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "from": 20,
+                  "to": 21
+                },
+                {
+                  "label": "B3",
+                  "pair": "B3",
+                  "from": 22,
+                  "to": 23
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "from": 24,
+                  "to": 24
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "from": 25,
+                  "to": 25
+                }
+              ]
+            },
+            {
+              "id": "seven",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": "Sharif Randhawa, building on Fakhr ad-Dīn ar-Rāzī",
+              "parts": [
+                {
+                  "label": "B4",
+                  "pair": "B4",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "B5.1",
+                  "pair": "B5.1",
+                  "from": 20,
+                  "to": 20
+                },
+                {
+                  "label": "B5.2",
+                  "pair": "B5.2",
+                  "from": 21,
+                  "to": 21
+                },
+                {
+                  "label": "B6",
+                  "pair": "B6",
+                  "from": 22,
+                  "to": 22
+                },
+                {
+                  "label": "B5.1′",
+                  "pair": "B5.1",
+                  "from": 23,
+                  "to": 23
+                },
+                {
+                  "label": "B5.2′",
+                  "pair": "B5.2",
+                  "from": 24,
+                  "to": 24
+                },
+                {
+                  "label": "B4′",
+                  "pair": "B4",
+                  "from": 25,
+                  "to": 25
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "The events of the Day of Judgment, followed by humans presenting themselves for accounting."
+          ]
+        },
+        "A2": {
+          "heading": "[A2] / [A2′]",
+          "paragraphs": [
+            "Hell and Paradise, set side by side at the center."
+          ]
+        },
+        "A1.1": {
+          "heading": "[A1.1] / [A1.1′]",
+          "paragraphs": [
+            "The section begins and ends with the destruction of the heavens above us. The sun, the stars, and even the sky itself will be dispensed with."
+          ]
+        },
+        "A1.2": {
+          "heading": "[A1.2] / [A1.2′]",
+          "paragraphs": [
+            "With the removal of the largest landmass, room has been made for the scrolls of our deeds to unroll and spread on the open land."
+          ]
+        },
+        "A1.3": {
+          "heading": "[A1.3] / [A1.3′]",
+          "paragraphs": [
+            "The original Arab audience highly valued she-camels, which could produce offspring and so more wealth. To hear that a full-term she-camel would be neglected shocked them.",
+            "Allah contrasts their care and concern for the she-camel with the lack of concern they had for the baby girls they would bury alive. The polytheist Arabs did not prioritize the correct things."
+          ]
+        },
+        "A1.4": {
+          "heading": "[A1.4] / [A1.4′]",
+          "paragraphs": [
+            "Both the animals and the humans will be placed in order. Their initial chaos will turn to order by Allah’s leave."
+          ]
+        },
+        "A1.5": {
+          "heading": "[A1.5], the center",
+          "paragraphs": [
+            "The overflowing oceans are what cause the humans and animals to begin their gathering. They are forced to stand for judgment because all exits are cut off."
+          ]
+        },
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "The Quran conveyed through the noble Angel Gabriel is contrasted with the false accusation that the Quran is the word of a devil."
+          ]
+        },
+        "B2": {
+          "heading": "[B2] / [B2′]",
+          "paragraphs": [
+            "Allah praises the Angel Gabriel, who is privy to the secrets of the heavens but remains trustworthy. Similarly, the Messenger is described as not withholding knowledge of the unseen. He does not sell the information, but spreads the message freely, a sign of his trustworthiness."
+          ]
+        },
+        "B3": {
+          "heading": "[B3], the center",
+          "paragraphs": [
+            "The center confirms that the Messenger is not possessed and therefore truly saw the Angel Gabriel, and the surrounding text affirms it. The message, the angel messenger, and the Messenger are all of the highest integrity."
+          ]
+        },
+        "B4": {
+          "heading": "[B4] / [B4′]",
+          "paragraphs": [
+            "The “word (*qawl*)” of a “noble messenger” is contrasted with the “word (*qawl*)” of a “devil, expelled.”"
+          ]
+        },
+        "B5.1": {
+          "heading": "[B5.1] / [B5.1′]",
+          "paragraphs": [
+            "In [B5.1], the place of the heavenly messenger is described. In [B5.1′], the place where he was seen is described."
+          ]
+        },
+        "B5.2": {
+          "heading": "[B5.2] / [B5.2′]",
+          "paragraphs": [
+            "In [B5.2], the heavenly messenger is “obeyed there and trustworthy.” In [B5.2′], being a “withholder of the unseen” is negated of the earthly messenger, in keeping with him likewise being obeyed and trustworthy."
+          ]
+        },
+        "B6": {
+          "heading": "[B6], the center",
+          "paragraphs": [
+            "“And your companion is not [at all] mad” stands out, and so makes an appropriate center. The first half is a series of positive assertions. Suddenly they are interrupted by an emphatic denial, before the positive assertions resume in the second half, giving a double conclusion that reinforces the center."
+          ]
+        }
+      }
+    }
+  ]
+}
