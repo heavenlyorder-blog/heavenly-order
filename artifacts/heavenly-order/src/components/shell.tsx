@@ -2,6 +2,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { Link, useLocation } from "wouter";
 import { AccountMenu } from "@/components/AccountMenu";
 import { SearchTriggerButton } from "@/components/SearchOverlay";
+import { SurahPicker } from "@/components/SurahPicker";
 import { useAuth } from "@/lib/auth";
 import { HO_THEME } from "@/lib/pairs";
 
@@ -14,17 +15,18 @@ export function Shell({ children, footer }: { children: ReactNode; footer?: Reac
       style={HO_THEME.light as unknown as CSSProperties}
       className="min-h-[100dvh] bg-[#F6F2EA] text-[#23201B] flex flex-col"
     >
-      <header className="mx-auto flex w-full max-w-2xl items-center justify-between px-5 pt-5">
-        <Link href="/" data-testid="link-home" className="inline-flex min-h-[44px] items-center gap-2.5 text-[#23201B]">
+      <header className="mx-auto flex w-full max-w-2xl flex-nowrap items-center gap-1 px-3 pt-5 max-[360px]:px-2 sm:gap-2 sm:px-5">
+        <Link href="/" data-testid="link-home" className="inline-flex min-h-[44px] shrink-0 items-center gap-2 sm:gap-2.5 text-[#23201B]">
           <img
             src="/logo-rosette.png"
             alt=""
             aria-hidden="true"
-            className="h-6 w-6 object-contain"
+            className="h-5 w-5 object-contain max-[360px]:h-[18px] max-[360px]:w-[18px] sm:h-6 sm:w-6"
           />
-          <span className="font-serif text-[19px] tracking-tight">Heavenly Order</span>
+          <span className="whitespace-nowrap font-serif text-[16px] tracking-tight max-[360px]:text-[15px] sm:text-[19px]">Heavenly Order</span>
         </Link>
-        <div className="flex items-center">
+        <SurahPicker className="mx-1 min-w-0 flex-1 sm:mx-2" />
+        <div className="flex shrink-0 items-center">
           <SearchTriggerButton />
           <AccountMenu
             authenticated={auth.authenticated}

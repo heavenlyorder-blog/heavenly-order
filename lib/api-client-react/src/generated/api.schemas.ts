@@ -56,9 +56,15 @@ export interface SurahSection {
   innerStructure?: string | null;
 }
 
+export interface ConnectionGroup {
+  title: string;
+  items: string[];
+}
+
 export interface ConnectionNote {
   heading: string;
   paragraphs: string[];
+  groups?: ConnectionGroup[];
 }
 
 export type InnerStructurePartRole = typeof InnerStructurePartRole[keyof typeof InnerStructurePartRole];

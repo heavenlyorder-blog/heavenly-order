@@ -75,7 +75,7 @@ export function AccountMenu({
           setConfirmDelete(false);
           setOpen((prev) => !prev);
         }}
-        className="relative min-w-[44px] h-[44px] px-2 border-0 bg-transparent cursor-pointer flex items-center justify-center gap-1.5"
+        className="relative min-w-[44px] h-[44px] max-[360px]:h-10 max-[360px]:min-w-10 px-2 border-0 bg-transparent cursor-pointer flex items-center justify-center gap-1.5"
         style={{ color: "var(--ho-ink)" }}
       >
         <svg

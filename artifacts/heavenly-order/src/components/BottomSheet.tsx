@@ -7,7 +7,9 @@ interface BottomSheetProps {
   header: ReactNode;
   topBarColor?: string;
   heightClass?: string;
+  contentClassName?: string;
   children: ReactNode;
+  footer?: ReactNode;
 }
 
 export function BottomSheet({
@@ -17,7 +19,9 @@ export function BottomSheet({
   header,
   topBarColor,
   heightClass = "h-[78dvh]",
+  contentClassName = "flex-1 min-h-0 overflow-y-auto px-5 pb-7",
   children,
+  footer,
 }: BottomSheetProps) {
   const [dragY, setDragY] = useState(0);
   const [dragging, setDragging] = useState(false);
@@ -154,7 +158,8 @@ export function BottomSheet({
             </svg>
           </button>
         </div>
-        <div className="flex-1 overflow-y-auto px-5 pb-7">{children}</div>
+        <div className={contentClassName}>{children}</div>
+        {footer}
       </div>
     </div>
   );

@@ -254,6 +254,18 @@ components:
         - title
         - from
         - to
+    ConnectionGroup:
+      type: object
+      properties:
+        title:
+          type: string
+        items:
+          type: array
+          items:
+            type: string
+      required:
+        - title
+        - items
     ConnectionNote:
       type: object
       properties:
@@ -263,6 +275,10 @@ components:
           type: array
           items:
             type: string
+        groups:
+          type: array
+          items:
+            $ref: "#/components/schemas/ConnectionGroup"
       required:
         - heading
         - paragraphs

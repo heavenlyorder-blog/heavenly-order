@@ -9,6 +9,7 @@
 export * from './ayahText';
 export * from './ayahTimestamp';
 export * from './ayahWord';
+export * from './connectionGroup';
 export * from './connectionNote';
 export * from './errorResponse';
 export * from './healthStatus';

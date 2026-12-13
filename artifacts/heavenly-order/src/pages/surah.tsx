@@ -21,6 +21,7 @@ import type {
 } from "@workspace/api-client-react";
 import { AccountMenu } from "@/components/AccountMenu";
 import { SearchTriggerButton } from "@/components/SearchOverlay";
+import { SurahPicker } from "@/components/SurahPicker";
 import { useSearch } from "@/lib/search-context";
 import {
   ConnectionsPanel,
@@ -51,7 +52,10 @@ import {
   pairColor,
 } from "@/lib/pairs";
 import { sliceAyahForPart } from "@/lib/partial-ayah";
-import { renderInlineItalics } from "@/lib/rich-text";
+import {
+  renderInlineItalics,
+  renderTextWithQuranicSymbols,
+} from "@/lib/rich-text";
 
 const DEFAULT_RECITER_ID = 6;
 const DEFAULT_RECITER: ReciterInfo = {
@@ -130,12 +134,14 @@ export default function SurahPage() {
   // < 768px: Phone v4
   // 768–1023px: Tablet upright
   // 1024–1299px: Tablet sideways (left 300px, right 360px)
-  // 1300px+: Desktop (left 360px, right 420px)
+  // 1300–1399px: Desktop (left 360px, right 420px)
+  // 1400px+: Three-column desktop (left 360px, text, right 380px)
   const vw = useViewportWidth();
   const isWide = vw >= 1024;
   const isTabletUpright = vw >= 768 && vw < 1024;
+  const isExtraWide = vw >= 1400;
   const leftW = vw >= 1300 ? 360 : 300;
-  const rightW = vw >= 1300 ? 420 : 360;
+  const rightW = isExtraWide ? 380 : vw >= 1300 ? 420 : 360;
 
   // Persisted reading preferences (browser localStorage only)
   const [dark, setDark] = useState<boolean>(
@@ -179,6 +185,9 @@ export default function SurahPage() {
   const [readingId, setReadingId] = useState<string | null>(null);
   const [curIndex, setCurIndex] = useState(0);
   const [sheetPair, setSheetPair] = useState<string | null>(null);
+  const [panelSectionOverride, setPanelSectionOverride] = useState<
+    number | null
+  >(null);
   const [sheetInnerStructureKey, setSheetInnerStructureKey] = useState<
     string | null
   >(null);
@@ -247,6 +256,7 @@ export default function SurahPage() {
     setReadingId(null);
     setCurIndex(0);
     setSheetPair(null);
+    setPanelSectionOverride(null);
     setMapOpen(false);
     setHowOpen(false);
     setReciterOpen(false);
@@ -276,10 +286,11 @@ export default function SurahPage() {
   const maxDepth =
     depthSectionCount % 2 === 1 ? half + 1 : half;
 
-  const rightOpenW = isWide && sheetPair !== null ? rightW : 0;
+  const rightOpenW =
+    isWide && (isExtraWide || sheetPair !== null) ? rightW : 0;
   const midW = isWide ? vw - leftW - rightOpenW : vw;
   const colW = isWide
-    ? Math.min(700, Math.max(320, midW - 96))
+    ? Math.min(700, Math.max(320, midW - (isExtraWide ? 48 : 96)))
     : Math.min(660, Math.max(300, vw - (isTabletUpright ? 48 : 40)));
   const sideBySideBoth = mode === "both" && colW >= 560;
 
@@ -401,6 +412,7 @@ export default function SurahPage() {
           active = sectionCount - 1;
         }
         setCurIndex((prev) => (prev === active ? prev : active));
+        if (isExtraWide) setPanelSectionOverride(null);
         setPopover((prev) => (prev ? null : prev));
       };
 
@@ -431,7 +443,7 @@ export default function SurahPage() {
     window.addEventListener("scroll", handleWindowScroll, { passive: true });
     handleWindowScroll();
     return () => window.removeEventListener("scroll", handleWindowScroll);
-  }, [sectionCount, reading?.id, isWide]);
+  }, [sectionCount, reading?.id, isWide, isExtraWide]);
 
   const scrollToSection = useCallback(
     (index: number) => {
@@ -473,6 +485,7 @@ export default function SurahPage() {
       setReadingId(nextId);
       setCurIndex(0);
       setSheetPair(null);
+      setPanelSectionOverride(null);
       setMapOpen(false);
       setPopover(null);
       setBackTarget(null);
@@ -490,14 +503,20 @@ export default function SurahPage() {
       pair: string,
       tab: "text" | "inner" = "text",
       innerStructureKey: string | null = null,
+      sectionIndex: number | null = null,
     ) => {
       setPopover(null);
       setSettingsOpen(false);
       setSheetTab(tab);
-      setSheetPair(pair);
+      if (isExtraWide) {
+        setPanelSectionOverride(sectionIndex);
+        setSheetPair(null);
+      } else {
+        setSheetPair(pair);
+      }
       setSheetInnerStructureKey(innerStructureKey);
     },
-    [],
+    [isExtraWide],
   );
 
   const dismissIntro = useCallback(() => {
@@ -960,7 +979,7 @@ export default function SurahPage() {
         className="min-h-[100dvh] flex flex-col"
       >
         <header
-          className="px-5 py-3 flex items-center"
+          className="px-5 py-3 flex items-center gap-3"
           style={{
             background: "var(--ho-card)",
             borderBottom: "1px solid var(--ho-line)",
@@ -973,6 +992,7 @@ export default function SurahPage() {
           >
             Heavenly Order
           </Link>
+          <SurahPicker className="min-w-0 flex-1" />
         </header>
         <main className="mx-auto w-full max-w-[660px] flex-1 px-5 py-16">
           <h1 className="font-serif text-[30px] font-medium">
@@ -1007,7 +1027,7 @@ export default function SurahPage() {
         className="min-h-[100dvh]"
       >
         <header
-          className="px-5 py-3 flex items-center justify-between"
+          className="px-5 py-3 flex items-center gap-3"
           style={{
             background: "var(--ho-card)",
             borderBottom: "1px solid var(--ho-line)",
@@ -1020,6 +1040,7 @@ export default function SurahPage() {
           >
             Heavenly Order
           </Link>
+          <SurahPicker currentSurah={surahNumber} className="min-w-0 flex-1" />
         </header>
         <div className="mx-auto max-w-[660px] px-5 pt-8 space-y-5">
           <div className="skel h-4 w-36" />
@@ -1043,7 +1064,7 @@ export default function SurahPage() {
         className="min-h-[100dvh] flex flex-col"
       >
         <header
-          className="px-5 py-3 flex items-center"
+          className="px-5 py-3 flex items-center gap-3"
           style={{
             background: "var(--ho-card)",
             borderBottom: "1px solid var(--ho-line)",
@@ -1056,6 +1077,7 @@ export default function SurahPage() {
           >
             Heavenly Order
           </Link>
+          <SurahPicker currentSurah={surahNumber} className="min-w-0 flex-1" />
         </header>
         <main className="mx-auto w-full max-w-[660px] flex-1 px-5 py-14">
           <div
@@ -1124,6 +1146,18 @@ export default function SurahPage() {
   const getTwinIndex = (index: number): number | null => {
     return findTwinIndex(sections, index);
   };
+
+  const panelSectionIndex = Math.min(
+    Math.max(0, panelSectionOverride ?? curIndex),
+    Math.max(0, sections.length - 1),
+  );
+  const panelSection = sections[panelSectionIndex] ?? null;
+  const panelTwinIndex = panelSection ? getTwinIndex(panelSectionIndex) : null;
+  const panelTwinSection =
+    panelTwinIndex !== null ? sections[panelTwinIndex] : null;
+  const panelPairKey = panelSection
+    ? (sectionConnectionKey(panelSection) ?? panelSection.label)
+    : null;
 
   const renderFoldCell = (sec: SurahSection) => {
     const { color, tint } = pairColor(sec.pair, dark);
@@ -1302,7 +1336,7 @@ export default function SurahPage() {
                     color: "var(--ho-text)",
                   }}
                 >
-                  {prefaceAyah.translation.trim()}{" "}
+                  {renderTextWithQuranicSymbols(prefaceAyah.translation.trim())}{" "}
                   {renderEnglishMarker(
                     prefaceAyah,
                     "A",
@@ -1366,7 +1400,7 @@ export default function SurahPage() {
                     color: "var(--ho-text)",
                   }}
                 >
-                  {prefaceAyah.translation.trim()}{" "}
+                  {renderTextWithQuranicSymbols(prefaceAyah.translation.trim())}{" "}
                   {renderEnglishMarker(
                     prefaceAyah,
                     "A",
@@ -1519,6 +1553,7 @@ export default function SurahPage() {
                             sectionConnectionKey(sec) ?? sec.label,
                             "inner",
                             sec.innerStructure ?? null,
+                            idx,
                           )
                         }
                         data-testid={`button-inner-tag-${sec.label}`}
@@ -1582,7 +1617,9 @@ export default function SurahPage() {
                             color: "var(--ho-text)",
                           }}
                         >
-                          {sliced.translation.trim()}
+                          {renderTextWithQuranicSymbols(
+                            sliced.translation.trim(),
+                          )}
                           {sliced.isFallbackPart && (
                             <span
                               className="font-sans text-[12px] ml-1"
@@ -1760,7 +1797,9 @@ export default function SurahPage() {
                             {sliced.arabic}
                           </span>
                         ) : (
-                          sliced.translation.trim()
+                          renderTextWithQuranicSymbols(
+                            sliced.translation.trim(),
+                          )
                         )}
                         {sliced.isFallbackPart && (
                           <span
@@ -1822,6 +1861,8 @@ export default function SurahPage() {
                     openConnections(
                       sectionConnectionKey(sec) ?? sec.label,
                       "text",
+                      null,
+                      idx,
                     )
                   }
                   data-testid={`button-connections-${sec.label}`}
@@ -2141,13 +2182,13 @@ export default function SurahPage() {
               left: 0,
               right: 0,
               height: 60,
-              zIndex: 30,
+              zIndex: 40,
               background: "var(--ho-card)",
               borderBottom: "1px solid var(--ho-line)",
             }}
-            className="flex items-center justify-between pl-7 pr-3"
+            className="flex flex-nowrap items-center justify-between pl-7 pr-3"
           >
-            <div className="flex items-center gap-8">
+            <div className="flex min-w-0 flex-1 items-center gap-8">
               <Link
                 href="/"
                 data-testid="link-home"
@@ -2162,18 +2203,15 @@ export default function SurahPage() {
                 />
                 Heavenly Order
               </Link>
-              <nav
-                aria-label="Main"
-                className="flex gap-[22px] font-sans text-[14px] font-medium"
-              >
-                <Link
-                  href="/"
-                  className="no-underline"
-                  style={{ color: "var(--ho-ink)" }}
-                >
-                  Sūrahs
-                </Link>
-              </nav>
+              <SurahPicker
+                currentSurah={surahNumber}
+                currentName={data.name}
+                className="w-[190px] shrink-0"
+                onBeforeOpen={() => {
+                  setPopover(null);
+                  setSettingsOpen(false);
+                }}
+              />
             </div>
             <div className="flex items-center gap-1">
               <SearchTriggerButton
@@ -2262,25 +2300,39 @@ export default function SurahPage() {
           </main>
 
           <ConnectionsPanel
-            open={sheetPair !== null}
+            open={isExtraWide || sheetPair !== null}
             onClose={() => {
               setSheetPair(null);
               setSheetInnerStructureKey(null);
             }}
-            pairKey={sheetPair}
-            innerStructureKey={sheetInnerStructureKey}
+            pairKey={isExtraWide ? panelPairKey : sheetPair}
+            innerStructureKey={
+              isExtraWide
+                ? (panelSection?.innerStructure ?? null)
+                : sheetInnerStructureKey
+            }
             initialTab={sheetTab}
             reading={reading}
             ayahs={data.ayahs}
             dark={dark}
             width={rightW}
+            sticky={isExtraWide}
+            activeSection={panelSection}
+            activeSectionIndex={panelSectionIndex}
+            twinSection={panelTwinSection}
+            twinIndex={panelTwinIndex}
+            onJumpToTwin={() => {
+              if (panelTwinIndex !== null) {
+                jumpToSection(panelTwinIndex, panelSectionIndex);
+              }
+            }}
           />
         </>
       ) : (
         /* ========== PHONE (< 768px) & TABLET UPRIGHT (768–1023px) ========== */
         <>
           <header
-            className="sticky top-0 z-20"
+            className="sticky top-0 z-40"
             style={{
               background: "var(--ho-card)",
               borderBottom: "1px solid var(--ho-line)",
@@ -2290,19 +2342,28 @@ export default function SurahPage() {
               <div
                 className={
                   isTabletUpright
-                    ? "flex items-center justify-between pt-1.5 pr-3 pl-8"
-                    : "flex items-center justify-between pt-1 pr-1 pl-5"
+                    ? "flex flex-nowrap items-center justify-between pt-1.5 pr-3 pl-8"
+                    : "flex flex-nowrap items-center gap-1 pt-1 pr-1 pl-2.5"
                 }
               >
                 <Link
                   href="/"
                   data-testid="link-home"
-                  className="no-underline font-serif text-[18px] font-medium min-h-[44px] flex items-center"
+                  className="min-h-[44px] shrink-0 whitespace-nowrap font-serif text-[16px] font-medium no-underline flex items-center sm:text-[18px]"
                   style={{ color: "var(--ho-ink)" }}
                 >
                   Heavenly Order
                 </Link>
-                <div className="flex items-center">
+                <SurahPicker
+                  currentSurah={surahNumber}
+                  currentName={data.name}
+                  className="mx-1 min-w-0 flex-1"
+                  onBeforeOpen={() => {
+                    setPopover(null);
+                    setSettingsOpen(false);
+                  }}
+                />
+                <div className="flex shrink-0 items-center">
                   <SearchTriggerButton
                     onBeforeOpen={() => {
                       setPopover(null);
@@ -2317,7 +2378,7 @@ export default function SurahPage() {
                       setSettingsOpen((prev) => !prev);
                     }}
                     data-testid="button-settings"
-                    className="w-[44px] h-[44px] border-0 bg-transparent cursor-pointer font-serif text-[18px] font-medium flex items-center justify-center"
+                    className="w-[44px] h-[44px] max-[360px]:h-10 max-[360px]:w-10 border-0 bg-transparent cursor-pointer font-serif text-[18px] font-medium flex items-center justify-center"
                     style={{ color: "var(--ho-ink)" }}
                   >
                     Aa
@@ -2540,6 +2601,8 @@ export default function SurahPage() {
                           openConnections(
                             sectionConnectionKey(centerSec) ?? centerSec.label,
                             "text",
+                            null,
+                            row.leftIndex,
                           )
                         }
                         data-testid={
@@ -2567,6 +2630,8 @@ export default function SurahPage() {
                         openConnections(
                           sectionConnectionKey(leftSec) ?? leftSec.label,
                           "text",
+                          null,
+                          row.leftIndex,
                         )
                       }
                       data-testid={`fold-row-${leftSec.pair ?? leftSec.label}`}

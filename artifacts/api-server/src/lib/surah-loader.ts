@@ -41,6 +41,10 @@ export interface SurahSectionData {
 export interface ConnectionNoteData {
   heading: string;
   paragraphs: string[];
+  groups?: Array<{
+    title: string;
+    items: string[];
+  }>;
 }
 
 export interface InnerStructurePartData {
@@ -74,7 +78,7 @@ export interface SurahReadingData {
   label: string;
   shape: string;
   credit: string | null;
-  note: string;
+  note: string | null;
   sections: SurahSectionData[];
   connections?: Record<string, ConnectionNoteData>;
   innerStructures?: Record<string, InnerStructureGroupData>;

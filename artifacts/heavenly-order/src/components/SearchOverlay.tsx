@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { pairColor, HO_THEME } from "@/lib/pairs";
 import { useSearch } from "@/lib/search-context";
 import { getSurahMeta } from "@/lib/surah-names";
+import { renderTextWithQuranicSymbols } from "@/lib/rich-text";
 
 const EXAMPLES = ["faces", "food", "reminder", "80:33"] as const;
 
@@ -21,7 +22,7 @@ export function SearchTriggerButton({
         onBeforeOpen?.();
         openSearch();
       }}
-      className="w-[44px] h-[44px] border-0 bg-transparent cursor-pointer flex items-center justify-center"
+      className="w-[44px] h-[44px] max-[360px]:h-10 max-[360px]:w-10 border-0 bg-transparent cursor-pointer flex items-center justify-center"
       style={{ color: "var(--ho-ink, #23201B)" }}
     >
       <svg
@@ -485,10 +486,12 @@ export function SearchOverlay() {
                               boxShadow: `inset 0 -2px 0 ${pc.color}`,
                             }}
                           >
-                            {seg.text}
+                            {renderTextWithQuranicSymbols(seg.text)}
                           </mark>
                         ) : (
-                          <span key={idx}>{seg.text}</span>
+                          <span key={idx}>
+                            {renderTextWithQuranicSymbols(seg.text)}
+                          </span>
                         ),
                       )}
                     </span>
@@ -497,7 +500,7 @@ export function SearchOverlay() {
                         className="font-serif text-[14px] leading-[1.45]"
                         style={{ color: "var(--ho-muted)" }}
                       >
-                        {hit.translation}
+                        {renderTextWithQuranicSymbols(hit.translation)}
                       </span>
                     )}
                   </button>
@@ -564,10 +567,12 @@ export function SearchOverlay() {
                               padding: "0 2px",
                             }}
                           >
-                            {seg.text}
+                            {renderTextWithQuranicSymbols(seg.text)}
                           </mark>
                         ) : (
-                          <span key={idx}>{seg.text}</span>
+                          <span key={idx}>
+                            {renderTextWithQuranicSymbols(seg.text)}
+                          </span>
                         ),
                       )}
                     </span>

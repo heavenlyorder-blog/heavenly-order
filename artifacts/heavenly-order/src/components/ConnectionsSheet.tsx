@@ -14,7 +14,10 @@ import type {
 import { BottomSheet } from "./BottomSheet";
 import { formatSectionAyahRange, pairColor } from "@/lib/pairs";
 import { sliceAyahForPart } from "@/lib/partial-ayah";
-import { renderInlineItalics } from "@/lib/rich-text";
+import {
+  renderInlineItalics,
+  renderTextWithQuranicSymbols,
+} from "@/lib/rich-text";
 import { sectionConnectionKey } from "@/lib/shape-layout";
 
 interface ConnectionsProps {
@@ -129,6 +132,63 @@ function ExpandableAyahText({
   );
 }
 
+function ConnectionGroups({
+  groups,
+  prefix,
+  expandedGroups,
+  onToggleGroup,
+}: {
+  groups?: Array<{ title: string; items: string[] }>;
+  prefix: string;
+  expandedGroups: Set<string>;
+  onToggleGroup: (key: string) => void;
+}) {
+  if (!groups?.length) return null;
+
+  return (
+    <div className="mt-3 flex flex-col gap-3">
+      {groups.map((group, index) => {
+        const groupKey = `${prefix}-${index}`;
+        const expanded = expandedGroups.has(groupKey);
+        const visibleItems = expanded ? group.items : group.items.slice(0, 3);
+
+        return (
+          <section key={groupKey}>
+            <h3
+              className="m-0 font-sans text-[13px] font-semibold"
+              style={{ color: "var(--ho-ink)" }}
+            >
+              {renderTextWithQuranicSymbols(group.title)}
+            </h3>
+            <ul
+              className="m-0 mt-1 list-disc pl-5 font-serif leading-[1.55]"
+              style={{ fontSize: "var(--ho-fs2)", color: "var(--ho-text)" }}
+            >
+              {visibleItems.map((item, itemIndex) => (
+                <li key={`${groupKey}-${itemIndex}`} className="mb-1 last:mb-0">
+                  {renderInlineItalics(item)}
+                </li>
+              ))}
+            </ul>
+            {group.items.length > 3 && (
+              <button
+                type="button"
+                onClick={() => onToggleGroup(groupKey)}
+                aria-expanded={expanded}
+                data-testid={`button-see-all-${prefix}-${index}`}
+                className="mt-1 block min-h-[28px] border-0 bg-transparent px-0 cursor-pointer font-sans text-[12px] font-semibold underline"
+                style={{ color: "var(--ho-link)" }}
+              >
+                {expanded ? "Show less" : `See all ${group.items.length}`}
+              </button>
+            )}
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
 function ConnectionsBody({
   open,
   pairKey,
@@ -149,6 +209,9 @@ function ConnectionsBody({
   const [expandedParts, setExpandedParts] = useState<Set<string>>(
     () => new Set(),
   );
+  const [expandedConnectionGroups, setExpandedConnectionGroups] = useState<
+    Set<string>
+  >(() => new Set());
 
   useEffect(() => {
     if (open) {
@@ -157,6 +220,7 @@ function ConnectionsBody({
       setSelectedInnerStructureKey(innerStructureKey ?? null);
       setSelectedInnerPair(null);
       setExpandedParts(new Set());
+      setExpandedConnectionGroups(new Set());
     }
   }, [open, pairKey, innerStructureKey, initialTab]);
 
@@ -230,6 +294,14 @@ function ConnectionsBody({
       return next;
     });
   };
+  const toggleConnectionGroup = (key: string) => {
+    setExpandedConnectionGroups((current) => {
+      const next = new Set(current);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
+  };
 
   const innerGroups: Array<{
     key: string;
@@ -285,7 +357,7 @@ function ConnectionsBody({
             className="m-0 mb-1.5 font-serif text-[22px] lg:text-[24px] font-medium"
             style={{ color: "var(--ho-ink)" }}
           >
-            {connection.heading}
+            {renderTextWithQuranicSymbols(connection.heading)}
           </h2>
           {connection.paragraphs.map((p, idx) => (
             <p
@@ -299,6 +371,12 @@ function ConnectionsBody({
               {renderInlineItalics(p)}
             </p>
           ))}
+          <ConnectionGroups
+            groups={connection.groups}
+            prefix={`connection-${pairKey}`}
+            expandedGroups={expandedConnectionGroups}
+            onToggleGroup={toggleConnectionGroup}
+          />
         </div>
       )}
 
@@ -352,7 +430,7 @@ function ConnectionsBody({
                 style={{ borderTop: "1px solid var(--ho-line)" }}
               >
                 <p className="m-0 font-sans text-[13px] font-semibold">
-                  {sec.label} · {sec.title}{" "}
+                  {sec.label} · {renderTextWithQuranicSymbols(sec.title)}{" "}
                   <span
                     className="font-medium"
                     style={{ color: "var(--ho-muted)" }}
@@ -392,7 +470,7 @@ function ConnectionsBody({
                             {sliced.arabic}
                           </span>
                         ) : (
-                          sliced.translation
+                          renderTextWithQuranicSymbols(sliced.translation)
                         )}
                         {sliced.isFallbackPart && (
                           <span
@@ -474,13 +552,20 @@ function ConnectionsBody({
                 className="overflow-x-auto overscroll-x-contain"
                 style={{ WebkitOverflowScrolling: "touch" }}
               >
-                <div className="flex w-max min-w-full gap-2">
+                <div
+                  className="flex w-max min-w-full flex-nowrap gap-2"
+                  role="tablist"
+                  aria-label="Inner structure views"
+                  data-testid="inner-structure-view-tabs"
+                >
                   {innerGroup!.views.map((view) => {
                     const active = view.id === activeView.id;
                     return (
                       <button
                         key={view.id}
                         type="button"
+                        role="tab"
+                        aria-selected={active}
                         onClick={() => {
                           setViewId(view.id);
                           setSelectedInnerPair(null);
@@ -593,7 +678,9 @@ function ConnectionsBody({
                                   {sliced.arabic}
                                 </span>
                               ) : (
-                                sliced.translation
+                                renderTextWithQuranicSymbols(
+                                  sliced.translation,
+                                )
                               )}
                               {sliced.isFallbackPart && (
                                 <span
@@ -647,6 +734,12 @@ function ConnectionsBody({
                         {renderInlineItalics(p)}
                       </p>
                     ))}
+                      <ConnectionGroups
+                        groups={note.groups}
+                        prefix={`inner-${group.key}`}
+                        expandedGroups={expandedConnectionGroups}
+                        onToggleGroup={toggleConnectionGroup}
+                      />
                   </div>
                 )}
 
@@ -710,10 +803,33 @@ export function ConnectionsSheet(props: ConnectionsProps) {
 
 /** Right sliding panel for Tablet sideways & Desktop (1024px+) */
 export function ConnectionsPanel(
-  props: ConnectionsProps & { width: number },
+  props: ConnectionsProps & {
+    width: number;
+    sticky?: boolean;
+    activeSection?: SurahSection | null;
+    activeSectionIndex?: number;
+    twinSection?: SurahSection | null;
+    twinIndex?: number | null;
+    onJumpToTwin?: () => void;
+  },
 ) {
-  const { open, onClose, pairKey, reading, dark, width } = props;
+  const {
+    open,
+    onClose,
+    pairKey,
+    initialTab = "text",
+    reading,
+    dark,
+    width,
+    sticky = false,
+    activeSection = null,
+    activeSectionIndex = 0,
+    twinSection = null,
+    twinIndex = null,
+    onJumpToTwin,
+  } = props;
   const { color } = pairColor(pairKey ?? "A", dark);
+  const bodyRef = useRef<HTMLDivElement | null>(null);
   const pairSections =
     pairKey && reading
       ? reading.sections.filter(
@@ -723,19 +839,24 @@ export function ConnectionsPanel(
   const sheetTitle = pairSections.map((s) => s.label).join(" and ");
 
   useEffect(() => {
-    if (!open) return;
+    if (!open || sticky) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [open, onClose]);
+  }, [open, onClose, sticky]);
+
+  useEffect(() => {
+    if (sticky) bodyRef.current?.scrollTo({ top: 0 });
+  }, [activeSectionIndex, initialTab, pairKey, sticky]);
 
   return (
     <aside
       aria-label="Connections"
       aria-hidden={!open}
       data-testid="connections-panel"
+      data-sticky={sticky || undefined}
       style={{
         position: "fixed",
         top: 60,
@@ -749,7 +870,7 @@ export function ConnectionsPanel(
         overflow: "hidden",
         zIndex: 25,
         transition: "transform 0.25s ease",
-        transform: `translateX(${open ? 0 : width + 2}px)`,
+        transform: `translateX(${open || sticky ? 0 : width + 2}px)`,
       }}
     >
       {open && pairKey && reading && (
@@ -763,35 +884,118 @@ export function ConnectionsPanel(
               background: color,
             }}
           />
-          <div className="flex-none flex items-center justify-between pt-2 pr-2.5 pb-1 pl-6">
-            <p
-              className="m-0 font-sans text-[12px] font-semibold uppercase tracking-[0.1em]"
-              style={{ color: "var(--ho-muted)" }}
+          {sticky && activeSection && reading ? (
+            <div
+              className="flex-none border-b px-5 pb-3 pt-3"
+              style={{ borderColor: "var(--ho-line)" }}
             >
-              {sheetTitle}
-            </p>
-            <button
-              type="button"
-              aria-label="Close connections"
-              onClick={onClose}
-              data-testid="button-close-connections-panel"
-              className="w-[44px] h-[44px] border-0 bg-transparent cursor-pointer flex items-center justify-center"
-              style={{ color: "var(--ho-ink)" }}
-            >
-              <svg
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                aria-hidden="true"
+              <p
+                className="m-0 font-sans text-[11px] font-semibold uppercase tracking-[0.12em]"
+                style={{ color: "var(--ho-muted)" }}
               >
-                <path d="M6 6l12 12M18 6L6 18" />
-              </svg>
-            </button>
-          </div>
-          <div className="flex-1 overflow-y-auto px-6 pb-8">
+                Connections
+              </p>
+              <div className="mt-2 flex min-w-0 items-start gap-2">
+                <span
+                  className="mt-0.5 shrink-0 rounded-[5px] px-2 py-1 font-sans text-[12px] font-semibold"
+                  style={{ background: color, color: "var(--ho-on-accent)" }}
+                >
+                  {activeSection.label}
+                </span>
+                <div className="min-w-0">
+                  <h2
+                    className="m-0 font-serif text-[19px] font-medium leading-[1.2]"
+                    style={{ color: "var(--ho-ink)" }}
+                  >
+                    {renderTextWithQuranicSymbols(activeSection.title)}
+                  </h2>
+                  <p
+                    className="m-0 mt-1 font-sans text-[12px]"
+                    style={{ color: "var(--ho-muted)" }}
+                  >
+                    {formatSectionAyahRange(
+                      reading.sections,
+                      activeSectionIndex,
+                    )}
+                  </p>
+                </div>
+              </div>
+              {twinSection && twinIndex !== null && (
+                <a
+                  href={`#sec-${twinIndex}`}
+                  onClick={(event) => {
+                    event.preventDefault();
+                    onJumpToTwin?.();
+                  }}
+                  data-testid="link-panel-twin"
+                  aria-label={`Jump to ${twinSection.label}, ${twinSection.title}, ${formatSectionAyahRange(reading.sections, twinIndex)}`}
+                  className="mt-3 flex min-h-[48px] items-center gap-2 rounded-[10px] border px-3 no-underline transition-colors hover:bg-black/5"
+                  style={{
+                    borderColor: "var(--ho-line)",
+                    color: "var(--ho-ink)",
+                  }}
+                >
+                  <span
+                    className="shrink-0 rounded-[5px] px-2 py-1 font-sans text-[12px] font-semibold"
+                    style={{ background: color, color: "var(--ho-on-accent)" }}
+                  >
+                    {twinSection.label}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate font-serif text-[15px] leading-tight">
+                      {renderTextWithQuranicSymbols(twinSection.title)}
+                    </span>
+                    <span
+                      className="mt-0.5 block font-sans text-[11px]"
+                      style={{ color: "var(--ho-muted)" }}
+                    >
+                      {formatSectionAyahRange(reading.sections, twinIndex)}
+                    </span>
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    className="shrink-0 text-[15px]"
+                    style={{ color: "var(--ho-link)" }}
+                  >
+                    ↓
+                  </span>
+                </a>
+              )}
+            </div>
+          ) : (
+            <div className="flex-none flex items-center justify-between pt-2 pr-2.5 pb-1 pl-6">
+              <p
+                className="m-0 font-sans text-[12px] font-semibold uppercase tracking-[0.1em]"
+                style={{ color: "var(--ho-muted)" }}
+              >
+                {sheetTitle}
+              </p>
+              <button
+                type="button"
+                aria-label="Close connections"
+                onClick={onClose}
+                data-testid="button-close-connections-panel"
+                className="w-[44px] h-[44px] border-0 bg-transparent cursor-pointer flex items-center justify-center"
+                style={{ color: "var(--ho-ink)" }}
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  aria-hidden="true"
+                >
+                  <path d="M6 6l12 12M18 6L6 18" />
+                </svg>
+              </button>
+            </div>
+          )}
+          <div
+            ref={bodyRef}
+            className="min-h-0 flex-1 overflow-y-auto px-5 pb-8 lg:px-6"
+          >
             <ConnectionsBody {...props} />
           </div>
         </>

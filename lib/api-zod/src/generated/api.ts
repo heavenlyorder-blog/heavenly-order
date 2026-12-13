@@ -113,7 +113,11 @@ export const GetSurahResponse = zod.object({
 })),
   "connections": zod.record(zod.string(), zod.object({
   "heading": zod.string(),
-  "paragraphs": zod.array(zod.string())
+  "paragraphs": zod.array(zod.string()),
+  "groups": zod.array(zod.object({
+  "title": zod.string(),
+  "items": zod.array(zod.string())
+})).optional()
 })),
   "innerStructures": zod.record(zod.string(), zod.object({
   "appliesTo": zod.array(zod.string()),
@@ -138,7 +142,11 @@ export const GetSurahResponse = zod.object({
 })),
   "innerConnections": zod.record(zod.string(), zod.object({
   "heading": zod.string(),
-  "paragraphs": zod.array(zod.string())
+  "paragraphs": zod.array(zod.string()),
+  "groups": zod.array(zod.object({
+  "title": zod.string(),
+  "items": zod.array(zod.string())
+})).optional()
 }))
 })),
   "ayahs": zod.array(zod.object({

@@ -1,0 +1,1683 @@
+{
+  "surah": 18,
+  "name": "al-Kahf",
+  "englishName": "The Cave",
+  "arabicName": "ٱلْكَهْف",
+  "ayahCount": 110,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 17,
+      "name": "al-Isrāʾ"
+    },
+    "next": {
+      "surah": 19,
+      "name": "Maryam"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "eight",
+      "label": "Eight parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The Book stands firm",
+          "from": 1,
+          "to": 8,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The Youth of the Cave",
+          "from": 9,
+          "to": 26,
+          "innerStructure": "B"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Stand with the weak companions",
+          "from": 27,
+          "to": 31,
+          "innerStructure": "C"
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "The man of the two gardens",
+          "from": 32,
+          "to": 44,
+          "innerStructure": "D"
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "This life will not last",
+          "from": 45,
+          "to": 53,
+          "innerStructure": "D"
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Deeds and the afterlife",
+          "from": 54,
+          "to": 59,
+          "innerStructure": "C"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The two journeys",
+          "from": 60,
+          "to": 99,
+          "innerStructure": "B′"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Allah’s words are an endless ocean",
+          "from": 100,
+          "to": 110,
+          "innerStructure": "A"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "The opening and closing passages share many parallels, shown in the inner structures: the revelation and the Messenger at the outer edges, and good news set against bad news within."
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "There are many parallels between the Youth of the Cave and the journeys of Mūsā and Dhū al-Qarnayn: first between the Youth and Mūsā, then between the Youth and Dhū al-Qarnayn, and finally between the two journeys themselves."
+          ],
+          "groups": [
+            {
+              "title": "The Youth of the Cave and the journey of Mūsā",
+              "items": [
+                "The Youth are an *ʿajabā* (amazing) sign. The fish with Mūsā and his student takes an *ʿajabā* path into the water.",
+                "The Youth pray for *rashad* (right conduct). Mūsā asks al-Khaḍir to teach him from his *rushd*.",
+                "The Youth *awā* (took refuge) in the cave seeking guidance. Mūsā and his student *awaynā* (retired) to a rock seeking knowledge.",
+                "Both wake not knowing what had happened and go looking for food, and looking for food leads to their discoveries.",
+                "The Youth are called *fityah* (young men), and Mūsā’s student is called *fatā*.",
+                "The Youth passage ends with saying “*in shāʾ Allāh* (if Allah wills)” and “*udhkur* (remember) your Master when you *nasīta* (forget).” Mūsā’s student says, “none *ansānīhu* (made me forget it) except Satan, that I should *adhkurahu* (mention it),” and Mūsā himself says “*in shāʾ Allāh*” when he promises patience.",
+                "The Youth slept for lifetimes. Mūsā was willing to travel for a lifetime to meet al-Khaḍir.",
+                "Mystery surrounds the identity of the Youth and of the young man with Mūsā.",
+                "Both traveled for Allah.",
+                "The Youth pray, “*ātinā* (grant us) from Yourself *raḥmah* (mercy).” Al-Khaḍir is one “*ātaynāhu raḥmah* (to whom We gave mercy) from Us,” and he dispenses mercy in what he does.",
+                "The Youth have a place of worship built over them. Al-Khaḍir rebuilds the wall for two orphan boys.",
+                "The Youth pray that Allah prepare for them “*amrinā* (our matter).” Mūsā asks al-Khaḍir not to make “*amrī* (my matter)” difficult.",
+                "“You would think them awake, while they were asleep.” Mūsā meets three scenes where what he sees does not match what is real.",
+                "Faced with what they did not know, the Youth said, “Your Master knows best how long you remained.” Mūsā questions every scene he does not understand, and al-Khaḍir asks how he can be patient with what he does not encompass in knowledge.",
+                "The Youth became teachers to their community and to us. Mūsā, a senior prophet, became a student.",
+                "The Youth sought *rushd* by fleeing evil. Mūsā sought *rushd* by seeking knowledge.",
+                "Of the Youth, “*naḥnu naquṣṣu* (We relate) their story to you in truth.” Of Mūsā, the same root describes them retracing their steps (*qaṣaṣā*)."
+              ]
+            },
+            {
+              "title": "The Youth of the Cave and the journey of Dhū al-Qarnayn",
+              "items": [
+                "Both stories end with the *waʿd* (promise) of Allah.",
+                "The Youth flee with no home, resources, or power. Dhū al-Qarnayn had great power and resources and brought stability to the lands he visited.",
+                "Both traveled for Allah.",
+                "The Youth were turned right and left as the sun rose and set. Dhū al-Qarnayn traveled to the rising and the setting of the sun.",
+                "The Youth were hidden from the *shams* (sun). Dhū al-Qarnayn came upon a people with no shelter from the *shams*.",
+                "The Youth prayed for *raḥmah*, and Dhū al-Qarnayn dispensed it.",
+                "The Youth were a famous but distorted story. Dhū al-Qarnayn remains unknown beyond what Allah tells us.",
+                "The Youth were likely discovered because their 300-year-old speech and money were strange to their society. Dhū al-Qarnayn met people who could barely understand him.",
+                "The Youth have a place of worship built over them. Dhū al-Qarnayn builds a barrier.",
+                "The Youth waking after 300 years is a sign of resurrection. Dhū al-Qarnayn’s story ends with the trumpet and the resurrection.",
+                "The Youth are hidden in the cave for a time and then come out. Gog and Magog are held behind the barrier for a time but will come out.",
+                "The Youth seek refuge from a tyrant. A people seek refuge from the tyranny of Gog and Magog."
+              ]
+            },
+            {
+              "title": "The journeys of Mūsā and Dhū al-Qarnayn",
+              "items": [
+                "Mūsā is powerless to understand or affect what happens around him. Dhū al-Qarnayn has full power over all he meets.",
+                "Mūsā makes three stops with al-Khaḍir. Dhū al-Qarnayn makes three stops on his journey.",
+                "Mūsā travels to learn for himself. Dhū al-Qarnayn travels to serve others.",
+                "Both travel to uncharted places.",
+                "Mūsā says, “*ātinā* (bring us) our meal” because he is tired. Dhū al-Qarnayn says, “*ātūnī* (bring me) iron” so he can work for the village.",
+                "Al-Khaḍir rebuilds the wall for nothing, and Mūsā remarks that he could have taken a payment. Dhū al-Qarnayn is offered payment for the barrier and declines.",
+                "Mūsā calls the killing of the boy something *nukrā* (terrible). Dhū al-Qarnayn says the wrongdoers will face a *nukrā* punishment from Allah.",
+                "Al-Khaḍir asks how Mūsā can be patient with what he does not *tuḥiṭ* (encompass) in *khubrā* (knowledge). Of Dhū al-Qarnayn, Allah says, “We *aḥaṭnā* (encompassed) all that he had in *khubrā*.”",
+                "Al-Khaḍir tells Mūsā, “Do not *tasʾalnī* (ask me) about anything until I make *dhikrā* (mention) of it.” Dhū al-Qarnayn’s story begins, “They *yasʾalūnaka* (ask you) about Dhū al-Qarnayn. Say, ‘I will recite to you of him a *dhikrā*.’”",
+                "Mūsā follows al-Khaḍir to learn. Dhū al-Qarnayn teaches those he meets.",
+                "Mūsā is told he will not *tastaṭīʿa* (be able) to be patient, and the journey ends with *tasṭiʿ*, the letter *tāʾ* dropped for emphasis. Gog and Magog could not *isṭāʿū* (manage) to climb the barrier, with a *tāʾ* dropped, nor *istaṭāʿū* (manage) to pierce it.",
+                "The wall hides the orphans’ treasure as “*raḥmatan min rabbika* (a mercy from your Master).” In reverse order, Dhū al-Qarnayn calls the barrier “*raḥmatun min rabbī* (a mercy from my Master)” and then says it will fall when Allah’s promise comes."
+              ]
+            }
+          ]
+        },
+        "C": {
+          "heading": "[C] / [C′]",
+          "paragraphs": [
+            "The two sections form a parallel structure with many notable connections, shown in the inner structure."
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "The center forms a parallel structure as its two halves converge: the man of the two gardens, and the life of this world. The connections are shown in the inner structure."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A",
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "a1",
+              "label": "A1 · The opening and the closing",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "The flawless, timeless revelation",
+                  "from": 1,
+                  "to": 1
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "Good news and warnings",
+                  "from": 2,
+                  "to": 8
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "title": "Warnings and rewards",
+                  "from": 100,
+                  "to": 108
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "The infinite words of my Master",
+                  "from": 109,
+                  "to": 110
+                }
+              ]
+            },
+            {
+              "id": "a2-1",
+              "label": "A2.1 · Good news and bad news",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A2.1",
+                  "pair": "A2.1",
+                  "title": "Good news",
+                  "from": 2,
+                  "to": 3
+                },
+                {
+                  "label": "A2.2",
+                  "pair": "A2.2",
+                  "title": "A son of God?",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "A2.3",
+                  "pair": "A2.3",
+                  "title": "Not knowing",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A2.4",
+                  "pair": "A2.4",
+                  "title": "A great blasphemy",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    8,
+                    16
+                  ],
+                  "enStartsAt": "Grave is the word"
+                },
+                {
+                  "label": "A2.5",
+                  "pair": "A2.5",
+                  "title": "The Messenger grieves",
+                  "from": 6,
+                  "to": 6
+                },
+                {
+                  "label": "A2.6",
+                  "pair": "A2.6",
+                  "title": "The test of goodness",
+                  "from": 7,
+                  "to": 7
+                },
+                {
+                  "label": "A2.7",
+                  "pair": "A2.7",
+                  "title": "Meant to end",
+                  "from": 8,
+                  "to": 8
+                },
+                {
+                  "label": "A2.1′",
+                  "pair": "A2.1",
+                  "title": "Bad news",
+                  "from": 100,
+                  "to": 101
+                },
+                {
+                  "label": "A2.2′",
+                  "pair": "A2.2",
+                  "title": "Guardians besides God?",
+                  "from": 102,
+                  "to": 102
+                },
+                {
+                  "label": "A2.3′",
+                  "pair": "A2.3",
+                  "title": "A false assumption",
+                  "from": 103,
+                  "to": 104
+                },
+                {
+                  "label": "A2.4′",
+                  "pair": "A2.4",
+                  "title": "A great punishment",
+                  "from": 105,
+                  "to": 106,
+                  "endWord": 5
+                },
+                {
+                  "label": "A2.5′",
+                  "pair": "A2.5",
+                  "title": "Messengers mocked",
+                  "from": 106,
+                  "to": 106,
+                  "words": [
+                    6,
+                    9
+                  ],
+                  "enStartsAt": "and [because] they took"
+                },
+                {
+                  "label": "A2.6′",
+                  "pair": "A2.6",
+                  "title": "The reward of those who pass the test",
+                  "from": 107,
+                  "to": 107
+                },
+                {
+                  "label": "A2.7′",
+                  "pair": "A2.7",
+                  "title": "No end",
+                  "from": 108,
+                  "to": 108
+                }
+              ]
+            },
+            {
+              "id": "e",
+              "label": "E · Āyāt 2–4",
+              "shape": "mirror",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "title": "He has made it straight, to warn of severe punishment from Him",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "title": "and to give good news",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    7,
+                    7
+                  ],
+                  "enStartsAt": "and to give good tidings"
+                },
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "to the believers",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    8,
+                    8
+                  ],
+                  "enStartsAt": "to the believers"
+                },
+                {
+                  "label": "G′",
+                  "pair": "G",
+                  "title": "who do righteous deeds",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    9,
+                    11
+                  ],
+                  "enStartsAt": "who do righteous deeds"
+                },
+                {
+                  "label": "F′",
+                  "pair": "F",
+                  "title": "that they will have a good reward, in which they will remain forever",
+                  "from": 2,
+                  "to": 3,
+                  "startWord": 12,
+                  "enStartsAt": "that they will have"
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "title": "And to warn those who say, “Allah has taken a son”",
+                  "from": 4,
+                  "to": 4
+                }
+              ]
+            },
+            {
+              "id": "h",
+              "label": "H · Āyah 5",
+              "shape": "mirror",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "H",
+                  "pair": "H",
+                  "title": "They have no knowledge of it,",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "nor had their fathers.",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    6,
+                    7
+                  ],
+                  "enStartsAt": "nor had their fathers"
+                },
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "Grave is the word",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    8,
+                    9
+                  ],
+                  "enStartsAt": "Grave is the word"
+                },
+                {
+                  "label": "J′",
+                  "pair": "J",
+                  "title": "that comes out of their mouths;",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    10,
+                    12
+                  ],
+                  "enStartsAt": "that comes out"
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "they speak",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    13,
+                    14
+                  ],
+                  "enStartsAt": "they speak"
+                },
+                {
+                  "label": "H′",
+                  "pair": "H",
+                  "title": "not except a lie.",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    15,
+                    16
+                  ],
+                  "enStartsAt": "not except a lie"
+                }
+              ]
+            },
+            {
+              "id": "k",
+              "label": "K · Āyāt 7–8",
+              "shape": "ring",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "K",
+                  "pair": "K",
+                  "title": "We have made that which is on the earth adornment for it",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "L",
+                  "pair": "L",
+                  "title": "that We may test them as to which of them is best in deed",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    8,
+                    11
+                  ],
+                  "enStartsAt": "that We may test"
+                },
+                {
+                  "label": "K′",
+                  "pair": "K",
+                  "title": "And We will make that which is upon it a barren ground",
+                  "from": 8,
+                  "to": 8
+                }
+              ]
+            },
+            {
+              "id": "ah",
+              "label": "AH · Āyāt 100–102",
+              "shape": "mirror",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "AH",
+                  "pair": "AH",
+                  "title": "We will present Hell that Day to the disbelievers, on display",
+                  "from": 100,
+                  "to": 100
+                },
+                {
+                  "label": "AI",
+                  "pair": "AI",
+                  "title": "Those whose eyes had been covered from My remembrance, and they were not able to hear",
+                  "from": 101,
+                  "to": 101
+                },
+                {
+                  "label": "AI′",
+                  "pair": "AI",
+                  "title": "Do those who disbelieve think they can take My servants instead of Me as allies?",
+                  "from": 102,
+                  "to": 102,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "AH′",
+                  "pair": "AH",
+                  "title": "We have prepared Hell for the disbelievers as a lodging",
+                  "from": 102,
+                  "to": 102,
+                  "words": [
+                    10,
+                    14
+                  ],
+                  "enStartsAt": "Indeed, We have prepared Hell"
+                }
+              ]
+            },
+            {
+              "id": "aj",
+              "label": "AJ · Āyāt 100–106, a possible ring",
+              "shape": "ring",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "AJ",
+                  "pair": "AJ",
+                  "title": "We will present Hell that Day to the disbelievers, on display",
+                  "from": 100,
+                  "to": 100
+                },
+                {
+                  "label": "AK",
+                  "pair": "AK",
+                  "title": "Those whose eyes had been covered from My remembrance, and they were not able to hear",
+                  "from": 101,
+                  "to": 101
+                },
+                {
+                  "label": "AL",
+                  "pair": "AL",
+                  "title": "Do those who disbelieve think they can take My servants instead of Me as allies? We have prepared Hell for the disbelievers",
+                  "from": 102,
+                  "to": 102
+                },
+                {
+                  "label": "AK′",
+                  "pair": "AK",
+                  "title": "The greatest losers in deeds, whose effort is lost while they think they are doing well",
+                  "from": 103,
+                  "to": 105
+                },
+                {
+                  "label": "AJ′",
+                  "pair": "AJ",
+                  "title": "That is their recompense, Hell, for what they denied and for taking My signs and messengers in ridicule",
+                  "from": 106,
+                  "to": 106
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "m",
+              "label": "M · Āyāt 17–18",
+              "shape": "mirror",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "M",
+                  "pair": "M",
+                  "title": "You would see the sun when it rose,",
+                  "from": 17,
+                  "to": 17,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "N",
+                  "pair": "N",
+                  "title": "inclining away from their cave on the right, and when it set, passing away from them on the left,",
+                  "from": 17,
+                  "to": 17,
+                  "words": [
+                    5,
+                    14
+                  ],
+                  "enStartsAt": "inclining away"
+                },
+                {
+                  "label": "O",
+                  "pair": "O",
+                  "title": "while they were lying within an open space. That was from the signs of Allah.",
+                  "from": 17,
+                  "to": 17,
+                  "words": [
+                    15,
+                    22
+                  ],
+                  "enStartsAt": "while they were"
+                },
+                {
+                  "label": "P",
+                  "pair": "P",
+                  "title": "He whom Allah guides is the rightly guided,",
+                  "from": 17,
+                  "to": 17,
+                  "words": [
+                    23,
+                    27
+                  ],
+                  "enStartsAt": "He whom"
+                },
+                {
+                  "label": "P′",
+                  "pair": "P",
+                  "title": "but he whom He leaves astray, never will you find for him a protecting guide.",
+                  "from": 17,
+                  "to": 17,
+                  "words": [
+                    28,
+                    34
+                  ],
+                  "enStartsAt": "but he whom"
+                },
+                {
+                  "label": "O′",
+                  "pair": "O",
+                  "title": "You would think them awake, while they were asleep.",
+                  "from": 18,
+                  "to": 18,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "N′",
+                  "pair": "N",
+                  "title": "We turned them to the right and to the left, while their dog stretched his forelegs at the entrance.",
+                  "from": 18,
+                  "to": 18,
+                  "words": [
+                    5,
+                    13
+                  ],
+                  "enStartsAt": "And We turned them"
+                },
+                {
+                  "label": "M′",
+                  "pair": "M",
+                  "title": "If you had looked at them, you would have turned from them in flight, filled with terror.",
+                  "from": 18,
+                  "to": 18,
+                  "words": [
+                    14,
+                    22
+                  ],
+                  "enStartsAt": "If you had looked"
+                }
+              ]
+            },
+            {
+              "id": "q",
+              "label": "Q · Āyāt 22–26",
+              "shape": "mirror",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "Q",
+                  "pair": "Q",
+                  "title": "They will say there were three… Say, “My Master is most knowing of their number”",
+                  "from": 22,
+                  "to": 22,
+                  "words": [
+                    1,
+                    22
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "R",
+                  "pair": "R",
+                  "title": "So do not argue about them… And never say of anything, “I will do that tomorrow,” except, “If Allah wills”",
+                  "from": 22,
+                  "to": 24,
+                  "startWord": 23,
+                  "enStartsAt": "So do not argue",
+                  "endWord": 4
+                },
+                {
+                  "label": "R′",
+                  "pair": "R",
+                  "title": "And remember your Master when you forget, and say, “Perhaps my Master will guide me nearer to right conduct”",
+                  "from": 24,
+                  "to": 24,
+                  "words": [
+                    5,
+                    17
+                  ],
+                  "enStartsAt": "And remember your Lord"
+                },
+                {
+                  "label": "Q′",
+                  "pair": "Q",
+                  "title": "They remained in their cave three hundred years and added nine. Say, “Allah is most knowing of how long they remained”",
+                  "from": 25,
+                  "to": 26
+                }
+              ]
+            }
+          ]
+        },
+        "B′": {
+          "appliesTo": [
+            "B′"
+          ],
+          "views": [
+            {
+              "id": "x",
+              "label": "X · Mūsā and his servant",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "X",
+                  "pair": "X",
+                  "title": "Mūsā said to his young servant…",
+                  "from": 60,
+                  "to": 60
+                },
+                {
+                  "label": "Y",
+                  "pair": "Y",
+                  "title": "They forgot their fish",
+                  "from": 61,
+                  "to": 61,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Z",
+                  "pair": "Z",
+                  "title": "The fish took its course",
+                  "from": 61,
+                  "to": 61,
+                  "words": [
+                    7,
+                    11
+                  ],
+                  "enStartsAt": "and it took its course"
+                },
+                {
+                  "label": "AA",
+                  "pair": "AA",
+                  "title": "They passed their destination",
+                  "from": 62,
+                  "to": 62,
+                  "words": [
+                    1,
+                    2
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "X′",
+                  "pair": "X",
+                  "title": "Mūsā said to his young servant…",
+                  "from": 62,
+                  "to": 62,
+                  "words": [
+                    3,
+                    12
+                  ],
+                  "enStartsAt": "[Moses] said to his boy"
+                },
+                {
+                  "label": "Y′",
+                  "pair": "Y",
+                  "title": "“I forgot the fish”",
+                  "from": 63,
+                  "to": 63,
+                  "words": [
+                    1,
+                    15
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Z′",
+                  "pair": "Z",
+                  "title": "The fish took its course",
+                  "from": 63,
+                  "to": 63,
+                  "words": [
+                    16,
+                    20
+                  ],
+                  "enStartsAt": "And it took its course"
+                },
+                {
+                  "label": "AA′",
+                  "pair": "AA",
+                  "title": "They retraced their steps to the original destination",
+                  "from": 64,
+                  "to": 64
+                }
+              ]
+            },
+            {
+              "id": "ab",
+              "label": "AB · Mūsā and al-Khaḍir",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "AB",
+                  "pair": "AB",
+                  "title": "They found al-Khaḍir, and Mūsā says, “May I follow you…”",
+                  "from": 65,
+                  "to": 66,
+                  "endWord": 5
+                },
+                {
+                  "label": "AC",
+                  "pair": "AC",
+                  "title": "“…so that you may teach me”",
+                  "from": 66,
+                  "to": 66,
+                  "words": [
+                    6,
+                    11
+                  ],
+                  "enStartsAt": "on [the condition]"
+                },
+                {
+                  "label": "AD",
+                  "pair": "AD",
+                  "title": "“You will not be patient”",
+                  "from": 67,
+                  "to": 70
+                },
+                {
+                  "label": "AE",
+                  "pair": "AE",
+                  "title": "The sinking of the ship",
+                  "from": 71,
+                  "to": 73
+                },
+                {
+                  "label": "AF",
+                  "pair": "AF",
+                  "title": "The killing of the boy",
+                  "from": 74,
+                  "to": 76
+                },
+                {
+                  "label": "AG",
+                  "pair": "AG",
+                  "title": "The falling wall",
+                  "from": 77,
+                  "to": 77
+                },
+                {
+                  "label": "AB′",
+                  "pair": "AB",
+                  "title": "“This is our parting of ways”",
+                  "from": 78,
+                  "to": 78,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "AC′",
+                  "pair": "AC",
+                  "title": "“I will inform you of the interpretation”",
+                  "from": 78,
+                  "to": 78,
+                  "words": [
+                    6,
+                    7
+                  ],
+                  "enStartsAt": "I will inform you"
+                },
+                {
+                  "label": "AD′",
+                  "pair": "AD",
+                  "title": "“of that about which you could not have patience”",
+                  "from": 78,
+                  "to": 78,
+                  "words": [
+                    8,
+                    12
+                  ],
+                  "enStartsAt": "of that about which"
+                },
+                {
+                  "label": "AE′",
+                  "pair": "AE",
+                  "title": "The reason for sinking the ship",
+                  "from": 79,
+                  "to": 79
+                },
+                {
+                  "label": "AF′",
+                  "pair": "AF",
+                  "title": "The reason for killing the boy",
+                  "from": 80,
+                  "to": 81
+                },
+                {
+                  "label": "AG′",
+                  "pair": "AG",
+                  "title": "The reason for fixing the wall",
+                  "from": 82,
+                  "to": 82
+                }
+              ]
+            }
+          ]
+        },
+        "C": {
+          "appliesTo": [
+            "C",
+            "C′"
+          ],
+          "views": [
+            {
+              "id": "c1",
+              "label": "C1 · Truth and choice",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "C1",
+                  "pair": "C1",
+                  "title": "The revelation of your Master",
+                  "from": 27,
+                  "to": 27
+                },
+                {
+                  "label": "C2",
+                  "pair": "C2",
+                  "title": "Follow the believers, not the disbelievers",
+                  "from": 28,
+                  "to": 28
+                },
+                {
+                  "label": "C3",
+                  "pair": "C3",
+                  "title": "The truth is from your Master, so choose wisely",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    1,
+                    10
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "C4",
+                  "pair": "C4",
+                  "title": "Punishment or reward is waiting",
+                  "from": 29,
+                  "to": 30,
+                  "startWord": 11,
+                  "enStartsAt": "Indeed, We have prepared"
+                },
+                {
+                  "label": "C5",
+                  "pair": "C5",
+                  "title": "An infinite reward in Paradise for the believers",
+                  "from": 31,
+                  "to": 31
+                },
+                {
+                  "label": "C1′",
+                  "pair": "C1",
+                  "title": "The Quran",
+                  "from": 54,
+                  "to": 54,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "C2′",
+                  "pair": "C2",
+                  "title": "Nothing is stopping people from believing",
+                  "from": 54,
+                  "to": 55,
+                  "startWord": 10,
+                  "enStartsAt": "but man has ever been"
+                },
+                {
+                  "label": "C3′",
+                  "pair": "C3",
+                  "title": "People are called to the truth, but reject it",
+                  "from": 56,
+                  "to": 57
+                },
+                {
+                  "label": "C4′",
+                  "pair": "C4",
+                  "title": "Your Master is Forgiving, but punishment is waiting",
+                  "from": 58,
+                  "to": 58
+                },
+                {
+                  "label": "C5′",
+                  "pair": "C5",
+                  "title": "Destruction in this life for the disbelievers",
+                  "from": 59,
+                  "to": 59
+                }
+              ]
+            },
+            {
+              "id": "s",
+              "label": "S · Āyāt 29–31",
+              "shape": "parallel",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "S",
+                  "pair": "S",
+                  "title": "We have prepared for the wrongdoers a fire whose walls will surround them",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    11,
+                    17
+                  ],
+                  "enStartsAt": "Indeed, We have prepared"
+                },
+                {
+                  "label": "T",
+                  "pair": "T",
+                  "title": "If they call for relief, they will be relieved with water like murky oil",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    18,
+                    24
+                  ],
+                  "enStartsAt": "And if they call for relief"
+                },
+                {
+                  "label": "U",
+                  "pair": "U",
+                  "title": "Wretched is the drink, and evil is the resting place",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    25,
+                    28
+                  ],
+                  "enStartsAt": "Wretched is the drink"
+                },
+                {
+                  "label": "S′",
+                  "pair": "S",
+                  "title": "Those who believe and do righteous deeds… will have gardens of perpetual residence, with rivers flowing beneath",
+                  "from": 30,
+                  "to": 31,
+                  "endWord": 8
+                },
+                {
+                  "label": "T′",
+                  "pair": "T",
+                  "title": "They will be adorned with bracelets of gold and wear green garments of fine silk",
+                  "from": 31,
+                  "to": 31,
+                  "words": [
+                    9,
+                    24
+                  ],
+                  "enStartsAt": "They will be adorned"
+                },
+                {
+                  "label": "U′",
+                  "pair": "U",
+                  "title": "Excellent is the reward, and good is the resting place",
+                  "from": 31,
+                  "to": 31,
+                  "words": [
+                    25,
+                    28
+                  ],
+                  "enStartsAt": "Excellent is the reward"
+                }
+              ]
+            }
+          ]
+        },
+        "D": {
+          "appliesTo": [
+            "D",
+            "D′"
+          ],
+          "views": [
+            {
+              "id": "d1",
+              "label": "D1 · The garden and this life",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "D1",
+                  "pair": "D1",
+                  "title": "The example of two gardens of fruit and vegetation, seemingly without end",
+                  "from": 32,
+                  "to": 33
+                },
+                {
+                  "label": "D2",
+                  "pair": "D2",
+                  "title": "Wealth and children",
+                  "from": 34,
+                  "to": 34
+                },
+                {
+                  "label": "D3",
+                  "pair": "D3",
+                  "title": "“This will never perish”",
+                  "from": 35,
+                  "to": 36
+                },
+                {
+                  "label": "D4",
+                  "pair": "D4",
+                  "title": "Allah created us from nothing",
+                  "from": 37,
+                  "to": 38
+                },
+                {
+                  "label": "D5",
+                  "pair": "D5",
+                  "title": "A coming calamity in this life",
+                  "from": 39,
+                  "to": 41
+                },
+                {
+                  "label": "D6",
+                  "pair": "D6",
+                  "title": "Regretting associating partners with Allah",
+                  "from": 42,
+                  "to": 42
+                },
+                {
+                  "label": "D7",
+                  "pair": "D7",
+                  "title": "No one to aid or defend us other than Allah",
+                  "from": 43,
+                  "to": 43
+                },
+                {
+                  "label": "D8",
+                  "pair": "D8",
+                  "title": "Allah is best in reward and best in outcome",
+                  "from": 44,
+                  "to": 44
+                },
+                {
+                  "label": "D1′",
+                  "pair": "D1",
+                  "title": "The example of life with its rain and vegetation, which comes to an end",
+                  "from": 45,
+                  "to": 45
+                },
+                {
+                  "label": "D2′",
+                  "pair": "D2",
+                  "title": "Wealth and children",
+                  "from": 46,
+                  "to": 46
+                },
+                {
+                  "label": "D3′",
+                  "pair": "D3",
+                  "title": "The Day when everything will perish and no one will be left behind",
+                  "from": 47,
+                  "to": 47
+                },
+                {
+                  "label": "D4′",
+                  "pair": "D4",
+                  "title": "“You have come to Us just as We created you the first time”",
+                  "from": 48,
+                  "to": 48
+                },
+                {
+                  "label": "D5′",
+                  "pair": "D5",
+                  "title": "A coming calamity in the next life",
+                  "from": 49,
+                  "to": 49
+                },
+                {
+                  "label": "D6′",
+                  "pair": "D6",
+                  "title": "No regret from the one who set himself up as a partner to Allah",
+                  "from": 50,
+                  "to": 50
+                },
+                {
+                  "label": "D7′",
+                  "pair": "D7",
+                  "title": "“Call My partners whom you claimed”",
+                  "from": 51,
+                  "to": 52
+                },
+                {
+                  "label": "D8′",
+                  "pair": "D8",
+                  "title": "The criminals will be in the Fire",
+                  "from": 53,
+                  "to": 53
+                }
+              ]
+            },
+            {
+              "id": "v",
+              "label": "V · Āyāt 50–51",
+              "shape": "ring",
+              "credit": "Sharif Randhawa",
+              "parts": [
+                {
+                  "label": "V",
+                  "pair": "V",
+                  "title": "Iblīs refused to bow to Adam; will you take him and his descendants as allies instead of Me?",
+                  "from": 50,
+                  "to": 50
+                },
+                {
+                  "label": "W",
+                  "pair": "W",
+                  "title": "I did not make them witness to the creation of the heavens and the earth, or of themselves",
+                  "from": 51,
+                  "to": 51,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "V′",
+                  "pair": "V",
+                  "title": "and I would not have taken the misguiders as assistants",
+                  "from": 51,
+                  "to": 51,
+                  "words": [
+                    9,
+                    13
+                  ],
+                  "enStartsAt": "and I would not have taken"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "[A1] / [A1′]",
+          "paragraphs": [
+            "Allah begins with the revelation He sent down to His servant, Muḥammad. The last two āyāt call back to the Quran and the Messenger’s human status: the endless ocean of Allah’s words, and the Messenger told to say, “I am only a man like you, to whom it has been revealed that your god is one God.”"
+          ]
+        },
+        "A2": {
+          "heading": "[A2] / [A2′]",
+          "paragraphs": [
+            "Good news and warnings at the start are matched by warnings and rewards at the end. The A2.1 tab shows how closely the two passages track each other."
+          ]
+        },
+        "A2.1": {
+          "heading": "[A2.1] / [A2.1′]",
+          "paragraphs": [
+            "The introduction begins with good news: the believers’ reward for good deeds is a place in Paradise forever. In contrast, the ending speaks of Hell prepared for the disbelievers who turned away from Allah’s remembrance."
+          ]
+        },
+        "A2.2": {
+          "heading": "[A2.2] / [A2.2′]",
+          "paragraphs": [
+            "Both halves blame those who attribute false qualities to Allah. In the first, they claim Allah has a son. In the second, they take guardians other than Allah. These are two sides of the same issue."
+          ]
+        },
+        "A2.3": {
+          "heading": "[A2.3] / [A2.3′]",
+          "paragraphs": [
+            "Allah next says that those who claim He has a son have no knowledge at all. Similarly, some work in this life for what they assume is a good cause, but find on Judgment Day that their deeds were for nothing."
+          ]
+        },
+        "A2.4": {
+          "heading": "[A2.4] / [A2.4′]",
+          "paragraphs": [
+            "Allah calls their lie a great blasphemy but does not immediately name its consequence. At the end of the sūrah, He describes a great punishment: their deeds will be worthless, and they will enter the Fire."
+          ]
+        },
+        "A2.5": {
+          "heading": "[A2.5] / [A2.5′]",
+          "paragraphs": [
+            "The Messenger grieves at his people’s rejection, but Allah assures him at the end that this is how disbelievers always treat their messengers. They reject Allah’s signs and mock those sent to them. The Messenger is not alone in this."
+          ]
+        },
+        "A2.6": {
+          "heading": "[A2.6] / [A2.6′]",
+          "paragraphs": [
+            "Allah made the adornments of the earth a test to see who is best in deed, without naming the prize. Only near the end does He describe it: the highest gardens of Paradise for those who believe and pass the test."
+          ]
+        },
+        "A2.7": {
+          "heading": "[A2.7] / [A2.7′]",
+          "paragraphs": [
+            "Allah reminds us that the earth and all its tests will be made barren, since this life must end. In contrast, the reward of the Afterlife is everlasting, a place no one will ever want to leave."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "The beginning clarifies the ending: the “severe punishment from Him” is for “those who say, ‘Allah has taken a son.’”"
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "Likewise, the “good news” is of “a good reward in which they will remain forever.”"
+          ]
+        },
+        "G": {
+          "heading": "[G] / [G′]",
+          "paragraphs": [
+            "The “believers” are specified as those “who do righteous deeds.”"
+          ]
+        },
+        "H": {
+          "heading": "[H] / [H′]",
+          "paragraphs": [
+            "Asserting something with no basis in knowledge is equivalent to lying."
+          ]
+        },
+        "I": {
+          "heading": "[I] / [I′]",
+          "paragraphs": [
+            "The subjects of “they speak” include both the speakers and their forefathers."
+          ]
+        },
+        "J": {
+          "heading": "[J] / [J′]",
+          "paragraphs": [
+            "The “word” described as “grave” is then described as something “that comes out of their mouths,” language that graphically fleshes out how loathsome it is."
+          ]
+        },
+        "K": {
+          "heading": "[K] / [K′]",
+          "paragraphs": [
+            "“*Innā jaʿalnā mā ʿalā* (We have made that which is on)…” is matched by “*wa-innā la-jāʿilūna mā ʿalayhā* (and We will make that which is upon it)…,” but the outcomes are opposite: “adornment for it” versus “a barren ground.”"
+          ]
+        },
+        "L": {
+          "heading": "[L], the center",
+          "paragraphs": [
+            "The center explains the purpose behind this creation [K] and destruction [K′]: to test who will do righteous deeds."
+          ]
+        },
+        "M": {
+          "heading": "[M] / [M′]",
+          "paragraphs": [
+            "“*Wa tarā* (And you would see) the sun when *ṭalaʿat* (it rose)” is matched by “*Law iṭṭalaʿta* (If you had looked at them).”"
+          ]
+        },
+        "N": {
+          "heading": "[N] / [N′]",
+          "paragraphs": [
+            "“Inclining away from their cave *dhāta al-yamīni* (on the right), and when it set, passing away from them *dhāta al-shimāli* (on the left)” is matched by “We turned them *dhāta al-yamīni wa dhāta al-shimāli* (to the right and to the left).”"
+          ]
+        },
+        "O": {
+          "heading": "[O] / [O′]",
+          "paragraphs": [
+            "Both describe the Youth and their dog lying in the open space, appearing awake, though they were in a miraculous deep sleep."
+          ]
+        },
+        "P": {
+          "heading": "[P] / [P′]",
+          "paragraphs": [
+            "Allah is ultimately in control of whether we are upon guidance or misguidance."
+          ]
+        },
+        "Q": {
+          "heading": "[Q] / [Q′]",
+          "paragraphs": [
+            "Both begin by quoting those who guessed about the people of the cave, and both end by leaving the knowledge with Allah: “*Qul* (Say), my Master *aʿlamu* (is most knowing) of their number” and “*Qul* (Say), Allah *aʿlamu* (is most knowing) of how long they remained.”"
+          ]
+        },
+        "R": {
+          "heading": "[R] / [R′]",
+          "paragraphs": [
+            "The center sets a prohibition and a command not to say something (“do not argue about them… never say…”) against an order to do something and a command to say something (“remember your Master… and say…”)."
+          ]
+        },
+        "X": {
+          "heading": "[X] / [X′]",
+          "paragraphs": [
+            "Both sections begin with Mūsā addressing “*fatāhu* (his young servant).” First, Mūsā commits to traveling as long as it takes. Then the hunger and fatigue of that journey set in."
+          ]
+        },
+        "Y": {
+          "heading": "[Y] / [Y′]",
+          "paragraphs": [
+            "They forget their fish. Later, the servant realizes the mistake and offers his excuse."
+          ]
+        },
+        "Z": {
+          "heading": "[Z] / [Z′]",
+          "paragraphs": [
+            "Allah tells us the fish “*ittakhadha sabīlahu fī al-baḥri* (took its course into the sea), slipping away.” Only later do Mūsā and his servant realize it and say it “*ittakhadha sabīlahu fī al-baḥri* (took its course into the sea), amazingly.”"
+          ]
+        },
+        "AA": {
+          "heading": "[AA] / [AA′]",
+          "paragraphs": [
+            "They pass their destination without knowing it. The passage ends with them realizing the mistake and retracing their steps to what they were seeking."
+          ]
+        },
+        "AB": {
+          "heading": "[AB] / [AB′]",
+          "paragraphs": [
+            "Both sections mark a change in how Mūsā and his companion travel together. In the first, it is subtle: the language moves from “they found…” to Mūsā saying, “May I follow you?” The later section is explicit: al-Khaḍir says, “This is parting between me and you.”"
+          ]
+        },
+        "AC": {
+          "heading": "[AC] / [AC′]",
+          "paragraphs": [
+            "Mūsā asks to follow al-Khaḍir “so that you may teach me,” and the connected section is where al-Khaḍir finally begins to “inform you of the interpretation.”"
+          ]
+        },
+        "AD": {
+          "heading": "[AD] / [AD′]",
+          "paragraphs": [
+            "Al-Khaḍir warns Mūsā that he will not be able to be patient, but Mūsā insists he will. In the linked section, after all their stops, al-Khaḍir gives the verdict: Mūsā “could not have patience.”"
+          ]
+        },
+        "AE": {
+          "heading": "[AE] / [AE′]",
+          "paragraphs": [
+            "Al-Khaḍir damages the ship, then explains why. Here he says, “I intended…”"
+          ]
+        },
+        "AF": {
+          "heading": "[AF] / [AF′]",
+          "paragraphs": [
+            "Al-Khaḍir kills the boy, then explains why. Here he says, “we intended…,” referring to Allah and himself."
+          ]
+        },
+        "AG": {
+          "heading": "[AG] / [AG′]",
+          "paragraphs": [
+            "Al-Khaḍir repairs the falling wall, then explains why. Here he says, “your Master intended…”"
+          ]
+        },
+        "AH": {
+          "heading": "[AH] / [AH′]",
+          "paragraphs": [
+            "Allah has “prepared *Jahannam* (Hell)” and will “present *Jahannam*” to the “*kāfirīn* (disbelievers).”"
+          ]
+        },
+        "AI": {
+          "heading": "[AI] / [AI′]",
+          "paragraphs": [
+            "One interpretation is that [AI] refers to the pagan Makkans and [AI′] to the Christians, since Allah would hardly call the gods of the pagans, Satan and his offspring, “My servants.” Another is that both include both groups. If [AI′] refers to the Christians, it may imply that they venerate saints because their eyes are covered from Allah’s remembrance."
+          ]
+        },
+        "AJ": {
+          "heading": "[AJ] / [AJ′]",
+          "paragraphs": [
+            "In both sections, Allah says He prepared “*Jahannam* (Hell)” for the “*kāfirīn* (disbelievers),” “*bimā kafarū* (for what they denied).”"
+          ]
+        },
+        "AK": {
+          "heading": "[AK] / [AK′]",
+          "paragraphs": [
+            "Both sections are about the pagan Makkan disbelievers."
+          ]
+        },
+        "AL": {
+          "heading": "[AL], the center",
+          "paragraphs": [
+            "The center calls back to the outer ring, though here the disbelievers threatened with Hell may be specifically the Christians, who “take My servants instead of Me as allies.”"
+          ]
+        },
+        "C1": {
+          "heading": "[C1] / [C1′]",
+          "paragraphs": [
+            "Both sections begin with the Quran (“what has been revealed to you” and “this Quran”) and the power of its words. No one can change the words of Allah, and though the Quran is limited in length, it gives us all we need to live well."
+          ]
+        },
+        "C2": {
+          "heading": "[C2] / [C2′]",
+          "paragraphs": [
+            "The first section calls for patience (*ṣabr*), in contrast to the later description of man as the most “argumentative.” In [C2], the Messenger is warned not to be distracted by the adornments of this world or follow those made heedless who follow their desires.",
+            "In [C2′], Allah says nothing prevents people from accepting guidance and repenting. When they refuse, they meet the fate described in [C2]: made heedless of Allah’s remembrance, following their desires."
+          ]
+        },
+        "C3": {
+          "heading": "[C3] / [C3′]",
+          "paragraphs": [
+            "Allah first says, “*al-Ḥaqq* (the truth) is from your Master, so whoever wills, let him believe, and whoever wills, let him disbelieve.” The connected section shows how people called to *al-Ḥaqq* dispute it with falsehood. Instead of choosing belief, they mock Allah’s signs, reject the truth, and have guidance cut off from them."
+          ]
+        },
+        "C4": {
+          "heading": "[C4] / [C4′]",
+          "paragraphs": [
+            "The first section says Hell has been prepared for the wrongdoers, but the believers’ reward will not be lost. Both may be waiting for us. The other section adds balance: Allah is “the Forgiving, full of mercy,” and it is part of His mercy that He does not take us to account right away. Still, an appointment awaits that no one can escape."
+          ]
+        },
+        "C5": {
+          "heading": "[C5] / [C5′]",
+          "paragraphs": [
+            "The sections end with a contrast. The first describes the rewards of Paradise for the believers in the Afterlife in detail. The second ends with the destruction of the disbelievers in this life."
+          ]
+        },
+        "S": {
+          "heading": "[S] / [S′]",
+          "paragraphs": [
+            "Both halves begin with what Allah has prepared for the people of Hell and of Paradise, followed by a general description of each abode."
+          ]
+        },
+        "T": {
+          "heading": "[T] / [T′]",
+          "paragraphs": [
+            "Specific tortures of Hell are paralleled with specific luxuries of Paradise."
+          ]
+        },
+        "U": {
+          "heading": "[U] / [U′]",
+          "paragraphs": [
+            "Each half ends with a matching line for its abode: “Wretched is the drink, and evil is the resting place,” and “Excellent is the reward, and good is the resting place.”"
+          ]
+        },
+        "D1": {
+          "heading": "[D1] / [D1′]",
+          "paragraphs": [
+            "The first *mathal* (example) is a man with two gardens so fruitful that neither “fell short in anything.” Opposite it is the *mathal* of this world’s life: rain brings vegetation, but it “becomes dry remnants, scattered by the winds.”"
+          ]
+        },
+        "D2": {
+          "heading": "[D2] / [D2′]",
+          "paragraphs": [
+            "The garden owner boasts that he is “greater in *mālan* (wealth) and mightier in manpower.” The later section calls “*al-mālu* (wealth) and children” nothing but “the adornment of the worldly life.”"
+          ]
+        },
+        "D3": {
+          "heading": "[D3] / [D3′]",
+          "paragraphs": [
+            "The garden owner assumes his garden will “never perish” and that the Hour will not come, adding, “even if I am brought back to my Master, I will find better than this.” In near-direct response, the matching section describes even the mountains removed on Judgment Day, and Allah “will gather them and not leave behind from them anyone.”"
+          ]
+        },
+        "D4": {
+          "heading": "[D4] / [D4′]",
+          "paragraphs": [
+            "The companion argues, “Have you disbelieved in He who *khalaqaka* (created you) from dust?” Likewise, Allah will say on the Day of Judgment, “You have come to Us just as *khalaqnākum* (We created you) the first time.”"
+          ]
+        },
+        "D5": {
+          "heading": "[D5] / [D5′]",
+          "paragraphs": [
+            "The companion warns of a coming calamity that may strike the garden in this life. Similarly, Allah warns of the calamity on the Day of Judgment, when people receive their records and realize they are headed for the Fire."
+          ]
+        },
+        "D6": {
+          "heading": "[D6] / [D6′]",
+          "paragraphs": [
+            "The garden owner ends up regretting that he associated partners with Allah. Satan shows no regret for his disobedience and instead sets himself up to be followed against Allah: “Will you take him and his descendants as allies other than Me while they are enemies to you?”"
+          ]
+        },
+        "D7": {
+          "heading": "[D7] / [D7′]",
+          "paragraphs": [
+            "The garden owner’s story ends, “there was for him no company to aid him other than Allah, nor could he defend himself.” This matches Allah’s challenge on the Day of Judgment: “Call ‘My partners’ whom you claimed,” and they call them, but they do not respond."
+          ]
+        },
+        "D8": {
+          "heading": "[D8] / [D8′]",
+          "paragraphs": [
+            "Both sections end on a similar note for opposite groups. The first gives the believers good news: “He is best in reward and best in outcome.” The last warns that “the criminals will see the Fire and be certain they are to fall into it.”"
+          ]
+        },
+        "V": {
+          "heading": "[V] / [V′]",
+          "paragraphs": [
+            "Allah commanded Iblīs to bow to Adam, and Iblīs, a jinn envious of Adam, refused. Iblīs is clearly an enemy to humanity, and it is Allah, who honored Adam, whom people should take as their ally.",
+            "Satan and his descendants are only enemies and misguiders, and the outcome of their support is “wretched for the wrongdoers as an exchange.” Allah does not take them as helpers [V′], so neither should we [V]."
+          ]
+        },
+        "W": {
+          "heading": "[W], the center",
+          "paragraphs": [
+            "Satan and his descendants did not witness the creation of the heavens and the earth, and had no role in their own creation. By implication, it is Allah, who created all of it and them, who should be worshiped. This reasoning ties [V] and [V′] together."
+          ]
+        }
+      }
+    }
+  ]
+}

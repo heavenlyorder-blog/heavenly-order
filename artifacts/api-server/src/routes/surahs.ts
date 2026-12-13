@@ -49,7 +49,7 @@ router.get("/surahs/:surahNumber", async (req, res): Promise<void> => {
         label: reading.label,
         shape: reading.shape,
         credit: reading.credit,
-        note: reading.note,
+        note: reading.note ?? "",
         sections: reading.sections.map((section) => ({
           label: section.label,
           pair: section.pair,
