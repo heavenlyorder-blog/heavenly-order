@@ -88,7 +88,7 @@ export function BottomSheet({
 
   return (
     <div
-      className="fixed inset-0 z-40 flex items-end justify-center"
+      className="fixed inset-0 z-50 flex items-end justify-center"
       style={{ background: "rgba(20, 18, 15, 0.5)" }}
     >
       <button

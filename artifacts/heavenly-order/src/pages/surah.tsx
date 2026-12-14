@@ -2186,13 +2186,13 @@ export default function SurahPage() {
               background: "var(--ho-card)",
               borderBottom: "1px solid var(--ho-line)",
             }}
-            className="flex flex-nowrap items-center justify-between pl-7 pr-3"
+            className="grid grid-cols-[1fr_auto_1fr] items-center pl-7 pr-3"
           >
-            <div className="flex min-w-0 flex-1 items-center gap-8">
+            <div className="flex min-w-0 items-center justify-self-start">
               <Link
                 href="/"
                 data-testid="link-home"
-                className="no-underline font-serif text-[20px] font-medium flex items-center gap-2.5"
+                className="no-underline font-serif text-[20px] font-medium flex items-center gap-2.5 whitespace-nowrap"
                 style={{ color: "var(--ho-ink)" }}
               >
                 <img
@@ -2203,17 +2203,18 @@ export default function SurahPage() {
                 />
                 Heavenly Order
               </Link>
+            </div>
+            <div className="justify-self-center max-w-[260px] min-w-0">
               <SurahPicker
                 currentSurah={surahNumber}
                 currentName={data.name}
-                className="w-[190px] shrink-0"
                 onBeforeOpen={() => {
                   setPopover(null);
                   setSettingsOpen(false);
                 }}
               />
             </div>
-            <div className="flex items-center gap-1">
+            <div className="flex items-center gap-1 justify-self-end">
               <SearchTriggerButton
                 onBeforeOpen={() => {
                   setPopover(null);

@@ -1,0 +1,717 @@
+{
+  "surah": 76,
+  "name": "al-Insān",
+  "englishName": "The Human Being",
+  "arabicName": "ٱلْإِنْسَان",
+  "ayahCount": 31,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 75,
+      "name": "al-Qiyāmah"
+    },
+    "next": {
+      "surah": 77,
+      "name": "al-Mursalāt"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "five",
+      "label": "Five parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Guidance, creation, and the disbelievers",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The general reward of the believers",
+          "from": 5,
+          "to": 6,
+          "innerStructure": "B"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "The characteristics of the believers",
+          "from": 7,
+          "to": 10,
+          "innerStructure": "B"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The specific reward of the believers",
+          "from": 11,
+          "to": 22,
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Guidance, creation, and the disbelievers",
+          "from": 23,
+          "to": 31
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "[A] / [A′]",
+          "paragraphs": [
+            "Allah begins and ends the sūrah with the humble beginnings of the human. There was a time when we were not even *madhkūrā* (mentioned). In contrast, we are commanded to *udhkur* (mention) Allah, and the best way to mention Him is through the Quran, described as a *tadhkirah* (reminder).",
+            "Allah *khalaqnā* (created) us from a simple drop, and it is only through Him that we were *khalaqnā* (created) and given strength. We are weak without Him, and had He willed, He could replace us with another creation entirely.",
+            "Allah guides us to the *sabīl* (way), from which we may choose to be grateful or *kafūrā* (ungrateful). In the second half, He explains that He sent the Quran to guide us, and that we should not obey the sinners or the *kafūrā* (ungrateful). The choice is ours: whoever wills may take a *sabīl* (way) to his Master.",
+            "The first section ends with the punishment of the disbelievers: “chains and shackles and a blaze.” Aptly, the sūrah ends, “He admits whom He wills into His mercy; but the wrongdoers, He has prepared for them a painful punishment.”"
+          ]
+        },
+        "B": {
+          "heading": "[B] / [B′]",
+          "paragraphs": [
+            "Allah describes the rewards of Paradise at length: clothing, climate, couches, and food, with a particular focus on drink. At first, the drink is only described as mixed and flowing from a spring. Later, we learn that the cups themselves are precious and that the spring is named Salsabīl. The greatest detail comes at the end: the One who gives them drink is their Master Himself."
+          ]
+        },
+        "C": {
+          "heading": "[C], the center",
+          "paragraphs": [
+            "The center gives the criteria that separate those in [A] from those in [B]: “They fulfill their vows and fear a Day whose evil will be widespread. And they give food, despite their love for it, to the needy, the orphan, and the captive, saying, ‘We feed you only for the face of Allah. We wish from you neither reward nor gratitude.’” Service to others, with sincerity, is the key to success."
+          ]
+        }
+      },
+      "innerStructures": {
+        "B": {
+          "appliesTo": [
+            "B",
+            "C",
+            "B′"
+          ],
+          "views": [
+            {
+              "id": "b1",
+              "label": "B1 · The reward in detail",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "title": "Reward for perseverance",
+                  "from": 11,
+                  "to": 12,
+                  "endWord": 4
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "title": "Clothing and a perfect environment",
+                  "from": 12,
+                  "to": 14,
+                  "startWord": 5,
+                  "enStartsAt": "and silk"
+                },
+                {
+                  "label": "B3",
+                  "pair": "B3",
+                  "title": "Cups and drinks",
+                  "from": 15,
+                  "to": 18
+                },
+                {
+                  "label": "B3′",
+                  "pair": "B3",
+                  "title": "Young servants",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "title": "Clothing and a perfect environment",
+                  "from": 20,
+                  "to": 21
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "title": "Reward and appreciated effort",
+                  "from": 22,
+                  "to": 22
+                }
+              ]
+            },
+            {
+              "id": "d",
+              "label": "D · The drinks of Paradise",
+              "shape": "ring",
+              "credit": "Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "title": "The righteous are given drinks",
+                  "from": 5,
+                  "to": 6
+                },
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "title": "Goodness rewarded with special garments",
+                  "from": 7,
+                  "to": 12
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "title": "Relaxation; no discomfort; shade",
+                  "from": 13,
+                  "to": 14
+                },
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "Enhanced drinks",
+                  "from": 15,
+                  "to": 19
+                },
+                {
+                  "label": "F′",
+                  "pair": "F",
+                  "title": "Comforts and a great dominion",
+                  "from": 20,
+                  "to": 20
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "title": "Special garments",
+                  "from": 21,
+                  "to": 21,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "D′",
+                  "pair": "D",
+                  "title": "Drinks; a reward for effort",
+                  "from": 21,
+                  "to": 22,
+                  "startWord": 10,
+                  "enStartsAt": "and their Lord will give them"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "B1": {
+          "heading": "[B1] / [B1′]",
+          "paragraphs": [
+            "Allah will “*jazāhum* (reward them) for what they patiently endured.” The ending says Paradise is “a *jazāʾ* (reward) for you, and your effort has been appreciated.”"
+          ]
+        },
+        "B2": {
+          "heading": "[B2] / [B2′]",
+          "paragraphs": [
+            "Paradise is first described with fine clothing, adorned couches, a temperate climate, shade, and fruit trees lowered for those who pick them. The later section describes pleasure and a great dominion, green garments of fine silk and brocade, bracelets of silver, and a purifying drink."
+          ]
+        },
+        "B3": {
+          "heading": "[B3] / [B3′]",
+          "paragraphs": [
+            "Clear vessels of silver are “*yuṭāfu ʿalayhim* (circulated among them).” In the same vein, eternal youths like scattered pearls “*yaṭūfu ʿalayhim* (circulate among them).”"
+          ]
+        },
+        "D": {
+          "heading": "[D] / [D′]",
+          "paragraphs": [
+            "The righteous are given drink at the start. At the end, their Master gives them a purifying drink."
+          ]
+        },
+        "E": {
+          "heading": "[E] / [E′]",
+          "paragraphs": [
+            "Goodness is rewarded with garments of silk. Later, green garments of fine silk and brocade."
+          ]
+        },
+        "F": {
+          "heading": "[F] / [F′]",
+          "paragraphs": [
+            "Ease in Paradise: neither burning sun nor bitter cold, and shade. Later, delights and a great dominion wherever one looks."
+          ]
+        },
+        "G": {
+          "heading": "[G], the center",
+          "paragraphs": [
+            "At the center, the enhanced drinks of Paradise: cups of silver, a drink mixed with ginger from the spring Salsabīl, served by eternal youths."
+          ]
+        }
+      }
+    },
+    {
+      "id": "six",
+      "label": "Six parts",
+      "shape": "mirror",
+      "credit": "Ammar Ljevaković",
+      "note": "Proposed by Ammar Ljevaković",
+      "sections": [
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Creation and freedom of choice",
+          "from": 1,
+          "to": 4,
+          "innerStructure": "H"
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Believers and reward",
+          "from": 5,
+          "to": 14,
+          "innerStructure": "I"
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "Description of the cups",
+          "from": 15,
+          "to": 16
+        },
+        {
+          "label": "J′",
+          "pair": "J",
+          "title": "Description of the drinks",
+          "from": 17,
+          "to": 18
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "Believers, reward, and revelation",
+          "from": 19,
+          "to": 26,
+          "innerStructure": "I"
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Creation and freedom of choice",
+          "from": 27,
+          "to": 31,
+          "innerStructure": "H"
+        }
+      ],
+      "connections": {
+        "H": {
+          "heading": "[H] / [H′]",
+          "paragraphs": [
+            "The sūrah opens and closes with human creation and the freedom to choose."
+          ]
+        },
+        "I": {
+          "heading": "[I] / [I′]",
+          "paragraphs": [
+            "The believers and their reward, with the revelation added in the second half."
+          ]
+        },
+        "J": {
+          "heading": "[J] / [J′]",
+          "paragraphs": [
+            "At the center, the cups of Paradise, then the drinks poured in them."
+          ]
+        }
+      },
+      "innerStructures": {
+        "H": {
+          "appliesTo": [
+            "H",
+            "H′"
+          ],
+          "views": [
+            {
+              "id": "h1",
+              "label": "H1 · Creation and choice",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "H1",
+                  "pair": "H1",
+                  "title": "Creation",
+                  "from": 1,
+                  "to": 2
+                },
+                {
+                  "label": "H2",
+                  "pair": "H2",
+                  "title": "Freedom of choice",
+                  "from": 3,
+                  "to": 3
+                },
+                {
+                  "label": "H3",
+                  "pair": "H3",
+                  "title": "Consequences of choice",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "H1′",
+                  "pair": "H1",
+                  "title": "Creation",
+                  "from": 27,
+                  "to": 28
+                },
+                {
+                  "label": "H2′",
+                  "pair": "H2",
+                  "title": "Freedom of choice",
+                  "from": 29,
+                  "to": 30
+                },
+                {
+                  "label": "H3′",
+                  "pair": "H3",
+                  "title": "Consequences of choice",
+                  "from": 31,
+                  "to": 31
+                }
+              ]
+            }
+          ]
+        },
+        "I": {
+          "appliesTo": [
+            "I",
+            "I′"
+          ],
+          "views": [
+            {
+              "id": "i1",
+              "label": "I1 · Believers and reward",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "I1",
+                  "pair": "I1",
+                  "title": "Believers drinking and serving others",
+                  "from": 5,
+                  "to": 11
+                },
+                {
+                  "label": "I2",
+                  "pair": "I2",
+                  "title": "Reward and silk; no burning sun nor bitter cold",
+                  "from": 12,
+                  "to": 13
+                },
+                {
+                  "label": "I3",
+                  "pair": "I3",
+                  "title": "Shade and lowered fruits",
+                  "from": 14,
+                  "to": 14
+                },
+                {
+                  "label": "I1′",
+                  "pair": "I1",
+                  "title": "Believers being served drinks",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "I2′",
+                  "pair": "I2",
+                  "title": "Delights and a great dominion; silk and reward",
+                  "from": 20,
+                  "to": 22
+                },
+                {
+                  "label": "I3′",
+                  "pair": "I3",
+                  "title": "The Quran revealed; prayer",
+                  "from": 23,
+                  "to": 26
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "H1": {
+          "heading": "[H1] / [H1′]",
+          "paragraphs": [
+            "We created the human from a mingled drop (2). We created them and strengthened their form (28)."
+          ]
+        },
+        "H2": {
+          "heading": "[H2] / [H2′]",
+          "paragraphs": [
+            "We guided him to the way, whether grateful or ungrateful (3). This is a reminder, so whoever wills may take a way to his Master (29-30)."
+          ]
+        },
+        "H3": {
+          "heading": "[H3] / [H3′]",
+          "paragraphs": [
+            "Chains, shackles, and a blaze for the disbelievers (4). A painful punishment for the wrongdoers (31)."
+          ]
+        },
+        "I1": {
+          "heading": "[I1] / [I1′]",
+          "paragraphs": [
+            "The believers drink and feed others (5-11). Later, eternal youths serve them (19)."
+          ]
+        },
+        "I2": {
+          "heading": "[I2] / [I2′]",
+          "paragraphs": [
+            "Both use *jazāʾ* (reward) and silk: “He will reward them (*jazāhum*)… with a garden and silk” (12), and silk garments followed by “a reward (*jazāʾ*) for you” (21-22).",
+            "Both also describe comfort with emphasis: no burning sun nor bitter cold, a double negative (13); and delights and a great dominion wherever you look, a double affirmation (20)."
+          ]
+        },
+        "I3": {
+          "heading": "[I3] / [I3′]",
+          "paragraphs": [
+            "In [I3], the shade is brought near *ʿalayhim* (over them), just as the Quran is sent down *ʿalayka* (upon you) to the Messenger in [I3′]. [I3] ends *dhullilat… tadhlīlā* and [I3′] ends *nazzalnā… tanzīlā*, both closing with the same emphatic verb pattern.",
+            "The fruits are humbled and lowered for the people of Paradise in [I3]. Likewise, in [I3′], the Messenger is told to humble himself in prayer and prostrate."
+          ]
+        }
+      }
+    },
+    {
+      "id": "four",
+      "label": "Four parts",
+      "shape": "parallel",
+      "credit": "Nouman Ali Khan",
+      "note": "Proposed by Nouman Ali Khan",
+      "sections": [
+        {
+          "label": "K",
+          "pair": "K",
+          "title": "Human creation and free will",
+          "from": 1,
+          "to": 3,
+          "innerStructure": "K"
+        },
+        {
+          "label": "L",
+          "pair": "L",
+          "title": "Punishment, reward, and will",
+          "from": 4,
+          "to": 26,
+          "innerStructure": "L"
+        },
+        {
+          "label": "K′",
+          "pair": "K",
+          "title": "Human creation and free will",
+          "from": 27,
+          "to": 29,
+          "innerStructure": "K"
+        },
+        {
+          "label": "L′",
+          "pair": "L",
+          "title": "Will, mercy, and punishment",
+          "from": 30,
+          "to": 31,
+          "innerStructure": "L"
+        }
+      ],
+      "connections": {
+        "K": {
+          "heading": "[K] / [K′]",
+          "paragraphs": [
+            "Each half opens with human creation and free will."
+          ]
+        },
+        "L": {
+          "heading": "[L] / [L′]",
+          "paragraphs": [
+            "Punishment, reward, and Allah’s will, with the order reversed in the second half."
+          ]
+        }
+      },
+      "innerStructures": {
+        "K": {
+          "appliesTo": [
+            "K",
+            "K′"
+          ],
+          "views": [
+            {
+              "id": "k1",
+              "label": "K1 · Creation and free will",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "K1",
+                  "pair": "K1",
+                  "title": "Humans forget the past",
+                  "from": 1,
+                  "to": 1
+                },
+                {
+                  "label": "K2",
+                  "pair": "K2",
+                  "title": "We created them",
+                  "from": 2,
+                  "to": 2
+                },
+                {
+                  "label": "K3",
+                  "pair": "K3",
+                  "title": "Free will",
+                  "from": 3,
+                  "to": 3
+                },
+                {
+                  "label": "K1′",
+                  "pair": "K1",
+                  "title": "Humans ignore the future",
+                  "from": 27,
+                  "to": 27
+                },
+                {
+                  "label": "K2′",
+                  "pair": "K2",
+                  "title": "We created them",
+                  "from": 28,
+                  "to": 28
+                },
+                {
+                  "label": "K3′",
+                  "pair": "K3",
+                  "title": "Free will",
+                  "from": 29,
+                  "to": 29
+                }
+              ]
+            }
+          ]
+        },
+        "L": {
+          "appliesTo": [
+            "L",
+            "L′"
+          ],
+          "views": [
+            {
+              "id": "l1",
+              "label": "L1 · Punishment, reward, and will",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "L1",
+                  "pair": "L1",
+                  "title": "Chains for the disbelievers",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "L2",
+                  "pair": "L2",
+                  "title": "Deserving of Paradise",
+                  "from": 5,
+                  "to": 22
+                },
+                {
+                  "label": "L3",
+                  "pair": "L3",
+                  "title": "Prophet, follow His will",
+                  "from": 23,
+                  "to": 26
+                },
+                {
+                  "label": "L3′",
+                  "pair": "L3",
+                  "title": "Only what He wills",
+                  "from": 30,
+                  "to": 30
+                },
+                {
+                  "label": "L2′",
+                  "pair": "L2",
+                  "title": "Entering His mercy",
+                  "from": 31,
+                  "to": 31,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "L1′",
+                  "pair": "L1",
+                  "title": "Pain for the wrongdoers",
+                  "from": 31,
+                  "to": 31,
+                  "words": [
+                    6,
+                    10
+                  ],
+                  "enStartsAt": "but the wrongdoers"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "K1": {
+          "heading": "[K1] / [K1′]",
+          "paragraphs": [
+            "Humans forget the time before they existed (1). Later, they ignore the heavy Day ahead of them (27)."
+          ]
+        },
+        "K2": {
+          "heading": "[K2] / [K2′]",
+          "paragraphs": [
+            "“We created the human” (2), and “We created them” (28)."
+          ]
+        },
+        "K3": {
+          "heading": "[K3] / [K3′]",
+          "paragraphs": [
+            "We guided him to the way, grateful or ungrateful (3). Whoever wills may take a way to his Master (29)."
+          ]
+        },
+        "L1": {
+          "heading": "[L1] / [L1′]",
+          "paragraphs": [
+            "Chains for the disbelievers (4). A painful punishment for the wrongdoers (31)."
+          ]
+        },
+        "L2": {
+          "heading": "[L2] / [L2′]",
+          "paragraphs": [
+            "The righteous are rewarded with Paradise (5-22). He admits whom He wills into His mercy (31)."
+          ]
+        },
+        "L3": {
+          "heading": "[L3] / [L3′]",
+          "paragraphs": [
+            "The Prophet is told to be patient for the decision of his Master (23-26). And you do not will unless Allah wills (30)."
+          ]
+        }
+      }
+    }
+  ]
+}
