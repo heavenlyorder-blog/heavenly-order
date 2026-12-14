@@ -1,0 +1,93 @@
+{
+  "surah": 75,
+  "name": "al-Qiyāmah",
+  "englishName": "The Standing",
+  "arabicName": "القيامة",
+  "ayahCount": 40,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 74,
+      "name": "al-Muddaththir"
+    },
+    "next": {
+      "surah": 76,
+      "name": "al-Insān"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "six-parts",
+      "label": "Six parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Denial of resurrection",
+          "from": 1,
+          "to": 6
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The Day of Judgment",
+          "from": 7,
+          "to": 15
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Do not rush the Quran",
+          "from": 16,
+          "to": 19
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "You love to rush",
+          "from": 20,
+          "to": 21
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The Day of Judgment",
+          "from": 22,
+          "to": 35
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Denial of resurrection",
+          "from": 36,
+          "to": 40
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "Denial of resurrection",
+          "paragraphs": [
+            "The *sūrah* begins and ends with reference to the disbelievers' attitude towards being resurrected. Allah goes into detail to demonstrate His creative ability, arguing that He has already created us before, so why should it be so difficult to do so again? In both passages, Allah asks, \"Does man think (*a-yaḥsabul insānu*)...\". The first time, He addresses their denial of resurrection, and the second time He asks if the disbelievers think they will be left alone after death."
+          ]
+        },
+        "B": {
+          "heading": "The Day of Judgment",
+          "paragraphs": [
+            "Building upon His detailed description of being resurrected, Allah paints a vivid picture of the trials of the Day of Judgment. In B, He describes the vision as \"dazzled\", the moon as \"darkened\" and the sun and the moon as \"joined\" together. Allah then gives three further illustrations of Judgment Day in B′ when He says the faces will be \"radiant\", \"looking\" at their Master, while other faces will be \"contorted\".",
+            "Both passages share the usage of the emphatic \"No (*kallā*)!\" that works to answer all the doubts the disbelievers bring forward about the reality of Judgment Day. Finally, both sections similarly state, \"to your Lord, that Day, will be (*ilā rabbika yawmaidhin*)\" the place of permanence and the procession."
+          ]
+        },
+        "C": {
+          "heading": "Rushing",
+          "paragraphs": [
+            "Finally, the *sūrah* is centered on the disapproval of rushing things for this world as opposed to the Afterlife. Allah tells the Messenger to not move his tongue in haste \"to rush (*li-taʿjala*)\" his recitation of the Quran. The Messenger is rushing it because he does not want to forget it and so that he may convey the message faster as he learns more and more about the impending Judgment. Allah assures him that the message is safe and goes on to reprimand the disbelievers who love to rush (*al-ʿājilah*) towards the things of this world while leaving off works for the Afterlife."
+          ]
+        }
+      }
+    }
+  ]
+}

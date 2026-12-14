@@ -1,0 +1,221 @@
+{
+  "surah": 72,
+  "name": "al-Jinn",
+  "englishName": "The Jinn",
+  "arabicName": "الجن",
+  "ayahCount": 28,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 71,
+      "name": "Nūḥ"
+    },
+    "next": {
+      "surah": 73,
+      "name": "al-Muzzammil"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "seventeen-parts",
+      "label": "Seventeen parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The Messenger got his message to the jinn, though they had thought that Allah would not send a messenger",
+          "from": 1,
+          "to": 7
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Heaven guarded by powerful angels",
+          "from": 8,
+          "to": 8
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Jinn attempted to eavesdrop on knowledge of the future",
+          "from": 9,
+          "to": 9
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "We do not know if ill is coming, or if the Lord intends good",
+          "from": 10,
+          "to": 10
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "There are jinn on different paths of guidance",
+          "from": 11,
+          "to": 14
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Fire for the unjust and a test for the believers",
+          "from": 15,
+          "to": 17,
+          "endWord": 2
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Turning from His mention",
+          "from": 17,
+          "to": 17,
+          "words": [
+            3,
+            10
+          ],
+          "enStartsAt": "And whoever turns away"
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Monotheism",
+          "from": 18,
+          "to": 18
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Crowd encircling the Messenger",
+          "from": 19,
+          "to": 19
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Monotheism",
+          "from": 20,
+          "to": 22
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "His messages",
+          "from": 23,
+          "to": 23,
+          "words": [
+            1,
+            5
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Whoever disobeys will be punished with fire",
+          "from": 23,
+          "to": 23,
+          "words": [
+            6,
+            16
+          ],
+          "enStartsAt": "And whoever disobeys"
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "They will know who was right and who was wrong",
+          "from": 24,
+          "to": 24
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "I do not know if the Day of Judgment is near or if Allah made it far",
+          "from": 25,
+          "to": 25
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Allah does not disclose knowledge of the future to anyone",
+          "from": 26,
+          "to": 26
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Angels keeping guard over messengers",
+          "from": 27,
+          "to": 27
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Messengers deliver Allah's message to people",
+          "from": 28,
+          "to": 28
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "The message",
+          "paragraphs": [
+            "Both ends are about the message reaching its audience. In A, a group of jinn hear the Quran. In A′, messengers deliver the messages of their Lord."
+          ]
+        },
+        "B": {
+          "heading": "Guards",
+          "paragraphs": [
+            "Heaven is filled with strong guards in B. In B′, Allah sets guards before and behind His messengers."
+          ]
+        },
+        "C": {
+          "heading": "The unseen",
+          "paragraphs": [
+            "In C, the jinn try to listen in on the heavens. C′ answers that Allah does not disclose His unseen to anyone, except a messenger He approves."
+          ]
+        },
+        "D": {
+          "heading": "Not knowing",
+          "paragraphs": [
+            "Both sections admit not knowing what is coming. In D, the jinn do not know whether harm or good is intended. In D′, the Messenger does not know whether the promised Day is near or far."
+          ]
+        },
+        "E": {
+          "heading": "Who is right",
+          "paragraphs": [
+            "In E, the jinn are divided between the righteous and others. In E′, the disbelievers will come to know who is weaker in helpers and fewer in number."
+          ]
+        },
+        "F": {
+          "heading": "Fire",
+          "paragraphs": [
+            "Both sections warn of fire. In F, the unjust become firewood for Hell. In F′, whoever disobeys Allah and His Messenger will have the fire of Hell."
+          ]
+        },
+        "G": {
+          "heading": "Remembrance",
+          "paragraphs": [
+            "Turning away from the remembrance of one's Lord in G is set against the Messenger conveying His messages in G′."
+          ]
+        },
+        "H": {
+          "heading": "Monotheism",
+          "paragraphs": [
+            "Both sections affirm the oneness of Allah. In H, the masjids belong to Allah, so no one is to be invoked with Him. In H′, the Messenger says he invokes only his Lord and associates no one with Him."
+          ]
+        },
+        "I": {
+          "heading": "The center",
+          "paragraphs": [
+            "At the center, the Messenger stands to call on Allah, and the crowd presses in around him."
+          ]
+        }
+      }
+    }
+  ]
+}

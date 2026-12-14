@@ -1,0 +1,280 @@
+{
+  "surah": 74,
+  "name": "al-Muddaththir",
+  "englishName": "The Cloaked One",
+  "arabicName": "المدثر",
+  "ayahCount": 56,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 73,
+      "name": "al-Muzzammil"
+    },
+    "next": {
+      "surah": 75,
+      "name": "al-Qiyāmah"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "twenty-two-parts",
+      "label": "Twenty-two parts",
+      "shape": "ring",
+      "credit": "Based on a proposal by Faris",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Warn and preach",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Avoid filth",
+          "from": 4,
+          "to": 5
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Do not have ulterior motives",
+          "from": 6,
+          "to": 6
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Persevere with Allah",
+          "from": 7,
+          "to": 7
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Day of Judgment is tough on the disbelievers",
+          "from": 8,
+          "to": 10
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Leave the ingrates to Allah",
+          "from": 11,
+          "to": 15
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "He chose disbelief",
+          "from": 16,
+          "to": 25
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "He will burn in Hell",
+          "from": 26,
+          "to": 29
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Nineteen angels are upon it",
+          "from": 30,
+          "to": 31,
+          "endWord": 6
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "Their number is a trial for disbelievers",
+          "from": 31,
+          "to": 31,
+          "words": [
+            7,
+            13
+          ],
+          "enStartsAt": "And We have not made their number"
+        },
+        {
+          "label": "K",
+          "pair": "K",
+          "title": "People of the Book will have full certainty and believers will increase in faith",
+          "from": 31,
+          "to": 31,
+          "words": [
+            14,
+            21
+          ],
+          "enStartsAt": "that those who were given the Scripture will be convinced"
+        },
+        {
+          "label": "K′",
+          "pair": "K",
+          "title": "People of the Book and believers will have no doubt",
+          "from": 31,
+          "to": 31,
+          "words": [
+            22,
+            27
+          ],
+          "enStartsAt": "and those who were given the Scripture and the believers"
+        },
+        {
+          "label": "J′",
+          "pair": "J",
+          "title": "Disbelievers will ask, \"What is it with this parable?\"",
+          "from": 31,
+          "to": 31,
+          "words": [
+            28,
+            46
+          ],
+          "enStartsAt": "and that those in whose hearts is hypocrisy"
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "Army of your Master",
+          "from": 31,
+          "to": 31,
+          "words": [
+            47,
+            52
+          ],
+          "enStartsAt": "And none knows the soldiers"
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Heed the reminder and warning or face Hell",
+          "from": 31,
+          "to": 36,
+          "startWord": 53,
+          "enStartsAt": "And mention of the Fire"
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "The choice is yours",
+          "from": 37,
+          "to": 37
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Accountability for what we earn",
+          "from": 38,
+          "to": 38
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Believers will be relaxed in Paradise",
+          "from": 39,
+          "to": 42
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "\"We did not pray\"",
+          "from": 43,
+          "to": 43
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "\"We did not feed the poor\"",
+          "from": 44,
+          "to": 44
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Undesirable traits",
+          "from": 45,
+          "to": 47
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Turning away from the warning and warner",
+          "from": 48,
+          "to": 56
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "Warning",
+          "paragraphs": [
+            "The *sūrah* opens with the Messenger being implored to \"arise and warn,\" and to \"declare your Master's greatness.\" In contrast, the *sūrah* concludes with the description of one who turned away from the warning and failed to fear the Afterlife. They rejected the \"reminder,\" and thus \"will not benefit from the intercession\" of the believers on Judgment Day."
+          ]
+        },
+        "B": {
+          "heading": "Purity",
+          "paragraphs": [
+            "The Messenger being commanded to \"purify\" and \"avoid filth\" is paired with the undesirable traits of one who has failed to purify their inner self."
+          ]
+        },
+        "C": {
+          "heading": "Giving",
+          "paragraphs": [
+            "We are told that we should not \"do a favor seeking more,\" which pairs nicely with the disbelievers confessing that they \"did not feed the poor.\" Feeding the poor is a unique favor which typically does not have a worldly return, thus why someone materialistic would shun it."
+          ]
+        },
+        "D": {
+          "heading": "Devotion",
+          "paragraphs": [
+            "\"Persevere for the sake of your Master,\" pairs with the disbelievers saying that they \"were not of those who prayed.\""
+          ]
+        },
+        "E": {
+          "heading": "The Day",
+          "paragraphs": [
+            "The Day of Judgment is described as a \"difficult day, far from easy on the disbelievers.\" In contrast to this is the description of the believers which shows them \"in Gardens, asking one another about the criminals, 'What has landed you in Hell?'\""
+          ]
+        },
+        "F": {
+          "heading": "Accountability",
+          "paragraphs": [
+            "Allah then changes subject and focuses on one particular disbeliever, who would act as an archetype for future deniers of the truth. Allah makes special mention of all the blessings He bestowed upon this disbeliever. In the latter half of the *sūrah*, Allah warns us all that, \"every soul will be detained for what it has done.\" Everything will be accounted for, and thus, a materially blessed disbeliever will have even more to answer for."
+          ]
+        },
+        "G": {
+          "heading": "Choice",
+          "paragraphs": [
+            "The next *āyāt* outline the process through which this disbeliever arrived at his decision to reject faith, even after it had become clear that it was the Truth. The paired *āyah* reminds us that we may choose to \"take the lead\" and accept faith, or \"lag behind\" and reject belief. The choice is ultimately ours."
+          ]
+        },
+        "H": {
+          "heading": "Hell",
+          "paragraphs": [
+            "In one of a few cases in the Quran, Allah condemns a disbeliever to Hell while they are still alive. In the condemnation, Allah says that the Fire will scorch his \"*bashar*\" (skin). In a seeming play on words, Allah says in the connected *āyāt* that the Quran is nothing but a reminder for \"*al-bashar*\" (humanity) and that Hell is a warning for \"*al-bashar*\" (humanity)."
+          ]
+        },
+        "I": {
+          "heading": "The unseen",
+          "paragraphs": [
+            "Allah informs us of nineteen angels that oversee Hell, a detail we could never have known without Him revealing it. In the related section, Allah appropriately says, \"No one knows the soldiers of your Master, except Him.\""
+          ]
+        },
+        "J": {
+          "heading": "A trial",
+          "paragraphs": [
+            "Allah only told us their number to act as a trial for those who disbelieved. The corresponding section explains that those with the disease of hypocrisy in their heart, as well as the disbelievers, will say, \"What did Allah intend by this example?\" In this way Allah leaves whoever He wills to stray and guides whoever He wills."
+          ]
+        },
+        "K": {
+          "heading": "Certainty",
+          "paragraphs": [
+            "After all the surrounding text focused on the disbelievers and their doubts, Allah appears to center the *sūrah* on the characteristics of the people of faith. They will be certain, increased in faith by way of this revelation, and will have no doubts in it whatsoever."
+          ]
+        }
+      }
+    }
+  ]
+}

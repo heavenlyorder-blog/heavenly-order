@@ -1,0 +1,374 @@
+{
+  "surah": 73,
+  "name": "al-Muzzammil",
+  "englishName": "The Wrapped Up One",
+  "arabicName": "المزمل",
+  "ayahCount": 20,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 72,
+      "name": "al-Jinn"
+    },
+    "next": {
+      "surah": 74,
+      "name": "al-Muddaththir"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "three-parts",
+      "label": "Three parts",
+      "shape": "ring",
+      "credit": "With help from Hasan Mangrio",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Dedicate yourself to prayer at night",
+          "from": 1,
+          "to": 8,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Trust yourself to Allah or face the consequences",
+          "from": 9,
+          "to": 19,
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Prayer at night can be difficult",
+          "from": 20,
+          "to": 20,
+          "innerStructure": "A′"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "The night prayer",
+          "paragraphs": [
+            "The *sūrah* opens with the command to pray at night and closes by easing that same command. Both sections speak of standing for half the night, or a little less or more, and both tell the Messenger to recite the Quran."
+          ]
+        },
+        "B": {
+          "heading": "Trust in Allah",
+          "paragraphs": [
+            "At the center, the night prayer gives way to its purpose: taking Allah as the Disposer of one's affairs, being patient with the deniers, and remembering what became of Pharaoh."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "a-ring",
+              "label": "Ring",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "C",
+                  "pair": "C",
+                  "title": "Stand at night",
+                  "from": 1,
+                  "to": 4,
+                  "endWord": 3
+                },
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "title": "Recite the Quran",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    4,
+                    6
+                  ],
+                  "enStartsAt": "and recite"
+                },
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "title": "A weighty revelation",
+                  "from": 5,
+                  "to": 5
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "title": "The night is best for worship",
+                  "from": 6,
+                  "to": 6
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "title": "Long work by day",
+                  "from": 7,
+                  "to": 7
+                },
+                {
+                  "label": "D′",
+                  "pair": "D",
+                  "title": "Remember your Lord",
+                  "from": 8,
+                  "to": 8,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "C′",
+                  "pair": "C",
+                  "title": "Devote yourself to Him",
+                  "from": 8,
+                  "to": 8,
+                  "words": [
+                    4,
+                    6
+                  ],
+                  "enStartsAt": "and devote yourself"
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "b-ring",
+              "label": "Ring",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "Lord of the East and the West",
+                  "from": 9,
+                  "to": 9
+                },
+                {
+                  "label": "H",
+                  "pair": "H",
+                  "title": "Be patient; punishment awaits the deniers",
+                  "from": 10,
+                  "to": 14
+                },
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "A messenger, as to Pharaoh",
+                  "from": 15,
+                  "to": 15
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "Pharaoh disobeyed",
+                  "from": 16,
+                  "to": 16
+                },
+                {
+                  "label": "H′",
+                  "pair": "H",
+                  "title": "A Day that turns children white-haired",
+                  "from": 17,
+                  "to": 18
+                },
+                {
+                  "label": "G′",
+                  "pair": "G",
+                  "title": "A way to his Lord",
+                  "from": 19,
+                  "to": 19
+                }
+              ]
+            }
+          ]
+        },
+        "A′": {
+          "appliesTo": [
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "a2-ring",
+              "label": "Ring",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "Allah lightens the night prayer",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    1,
+                    25
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "K",
+                  "pair": "K",
+                  "title": "Recite what is easy",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    26,
+                    30
+                  ],
+                  "enStartsAt": "so recite what is easy [for you]"
+                },
+                {
+                  "label": "L",
+                  "pair": "L",
+                  "title": "The ill, the traveller and the fighter",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    31,
+                    48
+                  ],
+                  "enStartsAt": "He has known that there will be"
+                },
+                {
+                  "label": "M",
+                  "pair": "M",
+                  "title": "Recite what is easy from it",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    49,
+                    52
+                  ],
+                  "enStartsAt": "So recite what is easy from it"
+                },
+                {
+                  "label": "L′",
+                  "pair": "L",
+                  "title": "Prayer, alms and a goodly loan",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    53,
+                    60
+                  ],
+                  "enStartsAt": "and establish prayer"
+                },
+                {
+                  "label": "K′",
+                  "pair": "K",
+                  "title": "The good you send ahead",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    61,
+                    72
+                  ],
+                  "enStartsAt": "And whatever good"
+                },
+                {
+                  "label": "J′",
+                  "pair": "J",
+                  "title": "Seek forgiveness",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    73,
+                    78
+                  ],
+                  "enStartsAt": "And seek forgiveness"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "C": {
+          "heading": "Devotion",
+          "paragraphs": [
+            "The *sūrah* begins with Allah commanding the Messenger to pray in the middle of the night when he can be alone, without distraction. The section ends with Allah telling the Messenger to devote himself to Allah, wholeheartedly. What better time to focus on Allah than at night when all obligations to people are on hold?"
+          ]
+        },
+        "D": {
+          "heading": "Recitation",
+          "paragraphs": [
+            "This section begins with the command to recite Quran and ends with the command to \"remember the name of your Lord\". What better way to mention Allah than with the Quran?"
+          ]
+        },
+        "E": {
+          "heading": "Weight",
+          "paragraphs": [
+            "Allah says He sent down a \"weighty revelation\" upon the Messenger. The information and news the Messenger learns through this revelation is what keeps him busy all day long."
+          ]
+        },
+        "F": {
+          "heading": "The night",
+          "paragraphs": [
+            "This entire ring centers on the idea that night is the best time for prayer and focusing on Allah."
+          ]
+        },
+        "G": {
+          "heading": "Entrusting",
+          "paragraphs": [
+            "The section begins by imploring us to entrust ourselves to the one true God, and ends by reminding us that anyone may go to Him if they so will."
+          ]
+        },
+        "H": {
+          "heading": "Warning",
+          "paragraphs": [
+            "Both sections provide stern words against the enemies of Islam. Allah mentions the threats of Hell (\"shackles\", \"burning fire\", \"food that chokes\", a day so terrifying it makes children's hair go white, etc.), but says that these warnings will not affect those who disbelieve."
+          ]
+        },
+        "I": {
+          "heading": "Pharaoh",
+          "paragraphs": [
+            "I begins by mentioning the archetype disbeliever, Pharaoh, and how he also received a messenger from Allah. Unfortunately, Pharaoh rejected the messenger which led to his destruction. This acted as a subtle warning to those who also had a messenger, Muhammad, living in their midst as well as for us who have his detailed biography and teachings preserved."
+          ]
+        },
+        "J": {
+          "heading": "Mercy",
+          "paragraphs": [
+            "The final ring begins with Allah acknowledging that praying in the middle of the night, every single day, is a difficult task so Allah pardons those who cannot commit to it. The section ends with Allah telling us to seek His forgiveness. What better time to ask for forgiveness than during the night prayer when one is most sincere and focused on their worship? It begins with mercy (removing the obligation of the night prayer) and forgiveness and ends with Allah's two names, the \"Forgiving\" and \"Merciful\"."
+          ]
+        },
+        "K": {
+          "heading": "Reward",
+          "paragraphs": [
+            "The ring continues with Allah asking us to recite what little we can, again, because it is difficult to leave the comfort of one's bed to pray at night. The corresponding section acts as encouragement as Allah tells us that those efforts will be rewarded beyond our expectations."
+          ]
+        },
+        "L": {
+          "heading": "Three groups",
+          "paragraphs": [
+            "L presents three groups of people and matches them to three actions in L′. Sick people will struggle to pray at night, but Allah reminds them to stick to their five obligatory ritual prayers. Those going out to make money are reminded to give their *zakāt* (alms). And those going out to fight are reminded to loan what they can to strengthen the army."
+          ]
+        },
+        "M": {
+          "heading": "Recite what you can",
+          "paragraphs": [
+            "The entire ring centers on M, which reminds us to recite what little we can despite the duties and obstacles around us (and around these words in the ring)."
+          ]
+        }
+      }
+    }
+  ]
+}
