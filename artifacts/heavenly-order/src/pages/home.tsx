@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "wouter";
 import { ChevronRight } from "lucide-react";
 import { useListSurahs } from "@workspace/api-client-react";
@@ -6,6 +7,15 @@ import { getSurahMeta } from "@/lib/surah-names";
 
 export default function Home() {
   const { data, isLoading, isError, refetch } = useListSurahs();
+  const [surahFilter, setSurahFilter] = useState<"all" | "with-structures">(
+    "all",
+  );
+  const visibleSurahs =
+    data?.filter(
+      (surah) =>
+        surahFilter === "all" || surah.hasStructure,
+    ) ?? [];
+
   return (
     <Shell>
       <section className="relative rise pt-14 pb-10">
@@ -52,9 +62,38 @@ export default function Home() {
       </section>
 
       <section className="rise" style={{ animationDelay: "120ms" }}>
-        <h2 className="mb-3 text-[13px] font-medium uppercase tracking-[0.14em] text-[#5E574B]">
-          Available <em>sūrahs</em>
-        </h2>
+        <div
+          role="group"
+          aria-label="Filter sūrahs"
+          className="mb-4 inline-flex rounded-full bg-[#E3EEEC] p-1"
+        >
+          <button
+            type="button"
+            aria-pressed={surahFilter === "all"}
+            data-testid="filter-surahs-all"
+            onClick={() => setSurahFilter("all")}
+            className={`min-h-10 rounded-full px-5 text-sm font-medium transition-colors ${
+              surahFilter === "all"
+                ? "bg-[#2B6468] text-white shadow-sm"
+                : "text-[#435D5A] hover:bg-white/60"
+            }`}
+          >
+            All
+          </button>
+          <button
+            type="button"
+            aria-pressed={surahFilter === "with-structures"}
+            data-testid="filter-surahs-structures"
+            onClick={() => setSurahFilter("with-structures")}
+            className={`min-h-10 rounded-full px-4 text-sm font-medium transition-colors ${
+              surahFilter === "with-structures"
+                ? "bg-[#2B6468] text-white shadow-sm"
+                : "text-[#435D5A] hover:bg-white/60"
+            }`}
+          >
+            With structures
+          </button>
+        </div>
         {isLoading && (
           <div className="space-y-3">
             {[0, 1, 2].map((i) => (
@@ -84,9 +123,16 @@ export default function Home() {
             </p>
           </div>
         )}
-        {data && data.length > 0 && (
+        {data && visibleSurahs.length === 0 && surahFilter === "with-structures" && (
+          <div className="rounded-xl border border-dashed border-[#E4DCCB] bg-[#FFFDF8] p-8 text-center">
+            <p className="font-serif text-lg">No structures are available yet.</p>
+          </div>
+        )}
+        {data && visibleSurahs.length > 0 && (
           <ul className="space-y-3">
-            {data.map((s) => (
+            {visibleSurahs.map((s) => {
+              const displayName = getSurahMeta(s.surah)?.name ?? s.name;
+              return (
               <li key={s.surah}>
                 <Link
                   href={`/${s.surah}`}
@@ -97,11 +143,20 @@ export default function Home() {
                     {s.surah}
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block font-serif text-[20px] leading-tight">
-                      {getSurahMeta(s.surah)?.name ?? s.name}
+                    <span
+                      className={`block font-serif text-[20px] leading-tight ${
+                        /[ʿʾ]/u.test(displayName) ? "quran-name-diacritics" : ""
+                      }`}
+                    >
+                      {displayName}
                     </span>
                     <span className="mt-0.5 block text-[13px] text-[#5E574B]">
                       {s.englishName} · {s.ayahCount} āyāt · {s.revelation}
+                      {s.hasStructure && (
+                        <span className="ml-1.5 inline-flex whitespace-nowrap rounded-[4px] bg-[#E3EEEC] px-1.5 py-0.5 text-[11px] leading-none text-[#2B6468]">
+                          Structure
+                        </span>
+                      )}
                     </span>
                   </span>
                   <span
@@ -114,7 +169,8 @@ export default function Home() {
                   <ChevronRight className="h-4 w-4 shrink-0 text-[#5E574B] transition-transform group-hover:translate-x-0.5" />
                 </Link>
               </li>
-            ))}
+              );
+            })}
           </ul>
         )}
       </section>

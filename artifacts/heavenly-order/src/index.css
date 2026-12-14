@@ -440,6 +440,11 @@
   font-style: italic;
   font-synthesis: none;
 }
+.quran-name-diacritics {
+  font-family: 'Gentium Plus', 'Newsreader', serif;
+  font-synthesis: none;
+  font-kerning: normal;
+}
 .quranic-honorific {
   display: inline-block;
   font-family: 'Amiri', serif;

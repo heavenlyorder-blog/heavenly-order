@@ -1,0 +1,245 @@
+{
+  "surah": 71,
+  "name": "Nūḥ",
+  "englishName": "Noah",
+  "arabicName": "نوح",
+  "ayahCount": 28,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 70,
+      "name": "al-Maʿārij"
+    },
+    "next": {
+      "surah": 72,
+      "name": "al-Jinn"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "six-parts",
+      "label": "Six parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Noah was sent to warn of a punishment",
+          "from": 1,
+          "to": 2,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The call to faith",
+          "from": 3,
+          "to": 14
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Heavens",
+          "from": 15,
+          "to": 16
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Earth",
+          "from": 17,
+          "to": 20
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The rejection of faith",
+          "from": 21,
+          "to": 25
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Noah asks Allah to send the punishment",
+          "from": 26,
+          "to": 28,
+          "innerStructure": "A′"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "The punishment",
+          "paragraphs": [
+            "The *sūrah* begins with Nūḥ warning his people of a painful punishment that could come their way if they don't believe in Allah. The *sūrah* ends with Nūḥ himself calling the punishment down on his people. He begs Allah to destroy his own nation after their years of rejection."
+          ]
+        },
+        "B": {
+          "heading": "Faith",
+          "paragraphs": [
+            "The next section outlines Nūḥ's call to faith. He exhorted his people to worship and \"obey\" Allah, and in exchange they would have been forgiven their sins, given provisions from the sky, granted \"wealth\" and blessed with \"children,\" amongst other favors. The corresponding section informs us of how Nūḥ's people rejected the invitation to believe. They \"disobeyed\" Nūḥ and instead followed those who could not give them \"wealth\" nor \"child,\" except in terms of loss."
+          ]
+        },
+        "C": {
+          "heading": "Heaven and earth",
+          "paragraphs": [
+            "The center is a juxtaposition between the sky and its heavenly bodies, and the Earth and its spacious lands. It also represents the transition between the otherworldly and the worldly messaging of the *sūrah*. The first half is about Nūḥ calling his people to worship Allah in order to benefit their afterlife. The second half embodies the rejection of the hereafter in preference for this earthly life. In return, the disbelievers are punished through means of this world and therefore lose in both this life and the next."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "a-ring",
+              "label": "Ring",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "Warn your people",
+                  "from": 1,
+                  "to": 1,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "A painful punishment",
+                  "from": 1,
+                  "to": 1,
+                  "words": [
+                    9,
+                    14
+                  ],
+                  "enStartsAt": "before there comes"
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "A clear warner",
+                  "from": 2,
+                  "to": 2
+                }
+              ]
+            }
+          ]
+        },
+        "A′": {
+          "appliesTo": [
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "a2-ring",
+              "label": "Ring",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "title": "Leave no disbeliever on the earth",
+                  "from": 26,
+                  "to": 27,
+                  "endWord": 5
+                },
+                {
+                  "label": "A4",
+                  "pair": "A4",
+                  "title": "They will bear only the wicked",
+                  "from": 27,
+                  "to": 27,
+                  "words": [
+                    6,
+                    10
+                  ],
+                  "enStartsAt": "and not beget"
+                },
+                {
+                  "label": "A5",
+                  "pair": "A5",
+                  "title": "My Lord, forgive me",
+                  "from": 28,
+                  "to": 28,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A4′",
+                  "pair": "A4",
+                  "title": "My parents and the believers",
+                  "from": 28,
+                  "to": 28,
+                  "words": [
+                    4,
+                    10
+                  ],
+                  "enStartsAt": "and my parents"
+                },
+                {
+                  "label": "A3′",
+                  "pair": "A3",
+                  "title": "Increase the wrongdoers in destruction",
+                  "from": 28,
+                  "to": 28,
+                  "words": [
+                    11,
+                    15
+                  ],
+                  "enStartsAt": "And do not increase"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A1": {
+          "heading": "The warning",
+          "paragraphs": [
+            "Section A begins and concludes with the warning (*andhir*/*nadhīr*) from both Allah and Nūḥ."
+          ]
+        },
+        "A2": {
+          "heading": "The center",
+          "paragraphs": [
+            "The center answers what is being warned about."
+          ]
+        },
+        "A3": {
+          "heading": "Destruction",
+          "paragraphs": [
+            "The concluding section of the *sūrah* has at its beginning and ending a prayer for the total destruction of the disbelievers."
+          ]
+        },
+        "A4": {
+          "heading": "Parents and children",
+          "paragraphs": [
+            "We see a contrast between the wickedness of the parents being so powerful that it is a vehicle through which disbelief is passed down through the kids for generations, and the apparent goodness of Nūḥ's parents (such that he prays for their forgiveness), those believers in his family, as well as the general community of believers."
+          ]
+        },
+        "A5": {
+          "heading": "The center",
+          "paragraphs": [
+            "The center is Nūḥ's prayer for himself. He doesn't neglect his own spiritual state even with the depravity on display around him."
+          ]
+        }
+      }
+    }
+  ]
+}

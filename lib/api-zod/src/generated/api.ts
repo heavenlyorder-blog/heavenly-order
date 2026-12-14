@@ -27,7 +27,8 @@ export const ListSurahsResponseItem = zod.object({
   "englishName": zod.string(),
   "arabicName": zod.string(),
   "ayahCount": zod.int(),
-  "revelation": zod.string()
+  "revelation": zod.string(),
+  "hasStructure": zod.boolean()
 })
 export const ListSurahsResponse = zod.array(ListSurahsResponseItem)
 

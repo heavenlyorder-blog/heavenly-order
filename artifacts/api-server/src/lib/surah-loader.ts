@@ -108,6 +108,32 @@ export interface SurahSummaryData {
   arabicName: string;
   ayahCount: number;
   revelation: string;
+  hasStructure: boolean;
+}
+
+type SurahCatalogSummary = Omit<SurahSummaryData, "hasStructure">;
+
+function normalizeRevelationPlace(value: string, fallback?: string): string {
+  const normalized = value.trim().toLowerCase();
+  if (
+    normalized.includes("makkan") ||
+    normalized.includes("meccan") ||
+    normalized.includes("makkah")
+  ) {
+    return "Makkan";
+  }
+  if (
+    normalized.includes("madinan") ||
+    normalized.includes("medinan") ||
+    normalized.includes("madinah") ||
+    normalized.includes("medina")
+  ) {
+    return "Madinan";
+  }
+  if (fallback && fallback !== value) {
+    return normalizeRevelationPlace(fallback);
+  }
+  throw new Error(`Unrecognized revelation place: ${value}`);
 }
 
 function resolveSurahsDir(): string {
@@ -169,19 +195,28 @@ function readAllSurahFiles(): SurahFileData[] {
 }
 
 export function listAvailableSurahs(
-  catalog: SurahSummaryData[] = [],
+  catalog: SurahCatalogSummary[] = [],
 ): SurahSummaryData[] {
   const bySurah = new Map<number, SurahSummaryData>(
-    catalog.map((item) => [item.surah, item]),
+    catalog.map((item) => [
+      item.surah,
+      {
+        ...item,
+        revelation: normalizeRevelationPlace(item.revelation),
+        hasStructure: false,
+      },
+    ]),
   );
   for (const item of readAllSurahFiles()) {
+    const catalogRevelation = bySurah.get(item.surah)?.revelation;
     bySurah.set(item.surah, {
       surah: item.surah,
       name: item.name,
       englishName: item.englishName,
       arabicName: item.arabicName,
       ayahCount: item.ayahCount,
-      revelation: item.revelation,
+      revelation: normalizeRevelationPlace(item.revelation, catalogRevelation),
+      hasStructure: true,
     });
   }
   return [...bySurah.values()].sort((a, b) => a.surah - b.surah);

@@ -20,6 +20,7 @@ export interface SurahSummary {
   arabicName: string;
   ayahCount: number;
   revelation: string;
+  hasStructure: boolean;
 }
 
 export interface SurahNeighbor {

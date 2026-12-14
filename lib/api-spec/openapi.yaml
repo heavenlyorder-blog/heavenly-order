@@ -188,6 +188,8 @@ components:
           type: integer
         revelation:
           type: string
+        hasStructure:
+          type: boolean
       required:
         - surah
         - name
@@ -195,6 +197,7 @@ components:
         - arabicName
         - ayahCount
         - revelation
+        - hasStructure
     SurahNeighbor:
       type: object
       properties:

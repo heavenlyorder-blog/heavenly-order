@@ -1,0 +1,135 @@
+{
+  "surah": 70,
+  "name": "al-Maʿārij",
+  "englishName": "The Ways of Ascent",
+  "arabicName": "المعارج",
+  "ayahCount": 44,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 69,
+      "name": "al-Ḥāqqah"
+    },
+    "next": {
+      "surah": 71,
+      "name": "Nūḥ"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "ten-parts",
+      "label": "Ten parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The Inevitable Judgment will overwhelm the disbelievers",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Angels travel to Allah at pace",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Judgment and Hell will be here soon",
+          "from": 5,
+          "to": 18
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Mankind was created anxious and fickle",
+          "from": 19,
+          "to": 21
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Except for those who... They will have Paradise",
+          "from": 22,
+          "to": 35
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "What's wrong with the disbelievers... They think they'll have Paradise",
+          "from": 36,
+          "to": 38
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Allah created mankind and can replace them",
+          "from": 39,
+          "to": 41
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Leave them distracted until the Promised Day",
+          "from": 42,
+          "to": 42
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Disbelievers will come out of their graves as if rushing to their idols",
+          "from": 43,
+          "to": 43
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Disbelievers will be humbled and humiliated on the Promised Day",
+          "from": 44,
+          "to": 44
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "The promised Day",
+          "paragraphs": [
+            "Allah begins the *sūrah* by mentioning a challenge issued by a disbeliever. He demanded that an immediate punishment strike him if the Messenger was telling the truth, while not knowing that his punishment was inevitably coming. The *sūrah* concludes with Allah describing disbelievers on the Day of Judgement as humbled and humiliated. The inevitable day Allah described in the opening is referenced again, but this time it is called \"the Day that they were constantly promised.\""
+          ]
+        },
+        "B": {
+          "heading": "Speed",
+          "paragraphs": [
+            "The *sūrah* continues and relates how the angels will ascend to Allah at such a pace that one day (*yawm*) for them would equate to 50,000 years for us. In contrast to this is the description of the disbelievers towards the end of the *sūrah* wherein they are described as coming out of their graves on the Day (*yawm*) so quickly that it is as if they are hastening towards their idols as they did in this life."
+          ]
+        },
+        "C": {
+          "heading": "Delusion",
+          "paragraphs": [
+            "The next section is a lengthy passage describing the Day of Judgment and the punishments therein. The disbelievers erroneously perceive death and judgment to be far away, but Allah assures us that it is near. Allah uses illustrative language to help us visualize the events of that day while we are still alive. The sky will be like molten brass, the mountains will be like tufts of wool, and no one will ask about anyone else, not even their close friends. The criminal on that day would go as far as attempting to ransom everyone he ever knew to avoid his place in the Flame of Hell.",
+            "The delusion of the disbeliever is contrasted nicely with the linked *āyah* where Allah tells the Messenger to leave the disbelievers \"conversing vainly and amusing themselves until they meet their Day which they are promised.\""
+          ]
+        },
+        "D": {
+          "heading": "Creation",
+          "paragraphs": [
+            "After describing the disbelievers as arrogant and deluded in the previous *āyāt*, Allah informs us that mankind was created impatient and anxious. We are easily distressed when touched with evil and we just as easily withhold our blessings from others when *khayr* (good) touches us.",
+            "To complement this, Allah reminds us that He created us in the first place, and that He can replace us with *khayran min* (better than) us."
+          ]
+        },
+        "E": {
+          "heading": "Believers and disbelievers",
+          "paragraphs": [
+            "The *sūrah* appears to center on a topic which has been touched on in many, many *suwar* we have explored thus far; believers versus disbelievers. This time, the righteous actions and reward of the believer is juxtaposed with the false claims and fantasy of the disbeliever.",
+            "The believer prays consistently, gives to charity, affirms Judgment Day, fears the Punishment, guards their private parts, fulfills their promises and is honest in their testimony. Through all that, and Allah's mercy, they will be in Gardens, honored. On the other hand, the disbeliever mocks the Messenger and still expects to enter a garden of bliss based on their worldly, material status. Allah shuts down their delusions with a simple, emphatic, \"No!\""
+          ]
+        }
+      }
+    }
+  ]
+}

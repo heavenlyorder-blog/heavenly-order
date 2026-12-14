@@ -1,0 +1,460 @@
+{
+  "surah": 68,
+  "name": "al-Qalam",
+  "englishName": "The Pen",
+  "arabicName": "القلم",
+  "ayahCount": 52,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 67,
+      "name": "al-Mulk"
+    },
+    "next": {
+      "surah": 69,
+      "name": "al-Ḥāqqah"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "nine-parts",
+      "label": "Nine parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Defense of the Messenger",
+          "from": 1,
+          "to": 6
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Allah knows who is misguided and who is guided",
+          "from": 7,
+          "to": 7
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Do not follow those who deny faith",
+          "from": 8,
+          "to": 16
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Bad decisions leading to regret in this life",
+          "from": 17,
+          "to": 33
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Gardens of Bliss for the God-conscious",
+          "from": 34,
+          "to": 34
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Bad decisions leading to regret in the afterlife",
+          "from": 35,
+          "to": 43
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Leave those who deny faith to Allah",
+          "from": 44,
+          "to": 47
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Jonah mistakenly thought he knew who was misguided and who was guided",
+          "from": 48,
+          "to": 50
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Defense of the Messenger",
+          "from": 51,
+          "to": 52
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "Defending the Messenger",
+          "paragraphs": [
+            "The *sūrah* both begins and ends by defending the honor of the Messenger. His character is greater than great and his reward is without bound. In contrast, the disbelievers could not rationally argue against the message, so they acted poorly and declared the Messenger \"*majnūn*\" in an attempt to disparage him. Allah emphatically declares that he is not \"*majnūn*\" (crazy) in the beginning of the *sūrah*, which preemptively defends him from the accusation when it comes in the conclusion."
+          ]
+        },
+        "B": {
+          "heading": "Who is guided",
+          "paragraphs": [
+            "Allah informs us that He alone knows who is misguided and who is guided. This is an important lesson for the Messenger, especially early in his mission. Allah gives him an example of another prophet, Jonah, that mistakenly thought he knew the fate of his people. He left them, believing them to be destined for punishment, but they all repented and accepted faith. As such, Jonah was reprimanded by Allah and eaten by the whale. He was only saved when he praised Allah and asked for forgiveness."
+          ]
+        },
+        "C": {
+          "heading": "The deniers",
+          "paragraphs": [
+            "Allah commands the Messenger (and all of us, by extension) to not follow \"*al-mukadhdhibīn*\" (the deniers [of faith]). They only want us to compromise on our faith so that we water down our religion. Allah describes an archetype of these disbelievers (many believe these *āyāt* relate to al-Walīd ibn al-Mughīrah, a known enemy of the Messenger) as worthless, transgressing, ungrateful, cruel, sinful, and a preventer of good. Remember that this is an early Makkan revelation, when the group of believers were few and relatively weak, so it makes sense that Allah would take personal responsibility for dealing with the disbelievers. He says in the complementary section, \"Leave me with whoever *yukadhdhibu* (denies) this message (i.e., the Quran).\" Allah then goes on to inform us of how He punishes them and of the excuses they come up with."
+          ]
+        },
+        "D": {
+          "heading": "Regret",
+          "paragraphs": [
+            "The \"people of the garden\" are said to be a group of three brothers who inherited a large garden of fruits from their father. Their father was a generous man who would give much of his produce in charity. The sons, however, were selfish and attempted to hoard the wealth for themselves. D retells their story and the destruction Allah unleashed on their garden for their ungratefulness. Thankfully, the brothers saw the error of their ways in this life and repented for their actions. In contrast, D′ outlines the steps those in misguidance took, but they did not repent in this life. Instead, they will be invited to bow down on the Day of Judgment, but they will not be able to. Why? Because they had a chance to submit while alive, but refused to do so. As a result, \"their eyes will be humbled and humiliation will cover them.\""
+          ]
+        },
+        "E": {
+          "heading": "The center",
+          "paragraphs": [
+            "At the center lies the reward for those who defend the honor of the Messenger, humble themselves to Allah's knowledge, stay away from those who deny faith, and repent in this life as opposed to feeling regretful in the next life: Gardens of Bliss."
+          ]
+        }
+      }
+    },
+    {
+      "id": "thirty-one-parts",
+      "label": "Thirty-one parts",
+      "shape": "ring",
+      "credit": "Proposed by The Gold Mine Initiative (2018), with slight modifications",
+      "note": null,
+      "sections": [
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "By the pen",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Not a madman, by the favor of your Lord",
+          "from": 2,
+          "to": 2
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "An unending reward and a great character",
+          "from": 3,
+          "to": 4
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "You will see and they will see",
+          "from": 5,
+          "to": 6
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "Your Lord knows who is guided",
+          "from": 7,
+          "to": 7
+        },
+        {
+          "label": "K",
+          "pair": "K",
+          "title": "Do not obey the deniers",
+          "from": 8,
+          "to": 8
+        },
+        {
+          "label": "L",
+          "pair": "L",
+          "title": "They wish you would compromise",
+          "from": 9,
+          "to": 9
+        },
+        {
+          "label": "M",
+          "pair": "M",
+          "title": "Every worthless swearer",
+          "from": 10,
+          "to": 13
+        },
+        {
+          "label": "N",
+          "pair": "N",
+          "title": "Because of his wealth and children",
+          "from": 14,
+          "to": 14
+        },
+        {
+          "label": "O",
+          "pair": "O",
+          "title": "\"Legends of the former peoples\"",
+          "from": 15,
+          "to": 15
+        },
+        {
+          "label": "P",
+          "pair": "P",
+          "title": "Branded upon the snout",
+          "from": 16,
+          "to": 16
+        },
+        {
+          "label": "Q",
+          "pair": "Q",
+          "title": "The companions of the garden",
+          "from": 17,
+          "to": 18
+        },
+        {
+          "label": "R",
+          "pair": "R",
+          "title": "An affliction on the garden",
+          "from": 19,
+          "to": 20
+        },
+        {
+          "label": "S",
+          "pair": "S",
+          "title": "Setting out together",
+          "from": 21,
+          "to": 25
+        },
+        {
+          "label": "T",
+          "pair": "T",
+          "title": "\"We have been deprived\"",
+          "from": 26,
+          "to": 27
+        },
+        {
+          "label": "U",
+          "pair": "U",
+          "title": "The most moderate of them",
+          "from": 28,
+          "to": 28
+        },
+        {
+          "label": "T′",
+          "pair": "T",
+          "title": "\"We were wrongdoers\"",
+          "from": 29,
+          "to": 29
+        },
+        {
+          "label": "S′",
+          "pair": "S",
+          "title": "Blaming one another",
+          "from": 30,
+          "to": 32
+        },
+        {
+          "label": "R′",
+          "pair": "R",
+          "title": "Such is the punishment",
+          "from": 33,
+          "to": 33
+        },
+        {
+          "label": "Q′",
+          "pair": "Q",
+          "title": "Gardens of Pleasure for the righteous",
+          "from": 34,
+          "to": 34
+        },
+        {
+          "label": "P′",
+          "pair": "P",
+          "title": "How do you judge?",
+          "from": 35,
+          "to": 36
+        },
+        {
+          "label": "O′",
+          "pair": "O",
+          "title": "Do you have a scripture?",
+          "from": 37,
+          "to": 37
+        },
+        {
+          "label": "N′",
+          "pair": "N",
+          "title": "Whatever you choose",
+          "from": 38,
+          "to": 38
+        },
+        {
+          "label": "M′",
+          "pair": "M",
+          "title": "Do you have oaths upon Us?",
+          "from": 39,
+          "to": 41
+        },
+        {
+          "label": "L′",
+          "pair": "L",
+          "title": "Invited to prostrate, but unable",
+          "from": 42,
+          "to": 43
+        },
+        {
+          "label": "K′",
+          "pair": "K",
+          "title": "Leave Me with whoever denies",
+          "from": 44,
+          "to": 44,
+          "words": [
+            1,
+            5
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "J′",
+          "pair": "J",
+          "title": "Led on from where they do not know",
+          "from": 44,
+          "to": 44,
+          "words": [
+            6,
+            10
+          ],
+          "enStartsAt": "We will progressively"
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "I will give them time",
+          "from": 45,
+          "to": 45
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Payment, the unseen, and patience",
+          "from": 46,
+          "to": 48
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "A favor from his Lord",
+          "from": 49,
+          "to": 51
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "A reminder to the worlds",
+          "from": 52,
+          "to": 52
+        }
+      ],
+      "connections": {
+        "F": {
+          "heading": "Writing and reminding",
+          "paragraphs": [
+            "The writing down of things with the pen is linked with mentioning and remembering."
+          ]
+        },
+        "G": {
+          "heading": "The favor of the Lord",
+          "paragraphs": [
+            "The Messenger is told that he is not \"*bi-naʿmati rabbika bi-majnūn*\" (by the favor of your Lord, insane). Similarly, Prophet Jonah, in the linked passage, is saved because of \"*niʿmatun min rabbi-hi*\" (a favor from his Lord). And the disbelievers are quoted as calling the Messenger \"*majnūn*\" (insane)."
+          ]
+        },
+        "H": {
+          "heading": "Character and reward",
+          "paragraphs": [
+            "Both speak of the character and *ʾajr* (reward) of the Messenger."
+          ]
+        },
+        "I": {
+          "heading": "A warning",
+          "paragraphs": [
+            "Both ominously warn of an impending punishment."
+          ]
+        },
+        "J": {
+          "heading": "Knowledge",
+          "paragraphs": [
+            "Allah's knowledge is contrasted with people's ignorance."
+          ]
+        },
+        "K": {
+          "heading": "The deniers",
+          "paragraphs": [
+            "\"*Al-mukadhdhibīn*\" (the deniers) versus \"*yukadhdhibu*\" (to deny)."
+          ]
+        },
+        "L": {
+          "heading": "Compromise",
+          "paragraphs": [
+            "The pagans asked the Messenger to compromise on his message of submitting to one God, which he never did. On the Day of Judgment, they will be commanded to bow down to Allah, but will not be allowed to because they never did in this life."
+          ]
+        },
+        "M": {
+          "heading": "False oaths",
+          "paragraphs": [
+            "The arrogance and false swearing [to do something] of a particular disbeliever is expanded and generalized to the arrogance and false oaths of the disbelieving population."
+          ]
+        },
+        "N": {
+          "heading": "Wealth and power",
+          "paragraphs": [
+            "People think wealth and power gives them the authority to act as they choose."
+          ]
+        },
+        "O": {
+          "heading": "Revelation",
+          "paragraphs": [
+            "Allah's *āyāt* and revelation is contrasted with the lack of revelation and scripture that the pagans act with."
+          ]
+        },
+        "P": {
+          "heading": "Judgment",
+          "paragraphs": [
+            "The punishment is linked with Allah questioning the disbelievers on how they judge and mete out treatment."
+          ]
+        },
+        "Q": {
+          "heading": "Gardens",
+          "paragraphs": [
+            "The *jannah* (garden) of the sinful brothers is contrasted with the *jannāt* (gardens) of the God-conscious."
+          ]
+        },
+        "R": {
+          "heading": "The punishment",
+          "paragraphs": [
+            "The punishment."
+          ]
+        },
+        "S": {
+          "heading": "The brothers together",
+          "paragraphs": [
+            "At first the brothers are conspiring together. Later, they are blaming each other before eventually repenting together as well."
+          ]
+        },
+        "T": {
+          "heading": "What and why",
+          "paragraphs": [
+            "What happened versus why it happened."
+          ]
+        },
+        "U": {
+          "heading": "The middle",
+          "paragraphs": [
+            "In this reading, the *sūrah* appears to center on the speech of the brother who was \"*ʾawsaṭa-hum*\" (most moderate of them). He asks why they did not take his advice to praise and remember Allah.",
+            "Interestingly, the Arabic word *ʾawsaṭa*, translated as \"moderate\", also contains the meaning of \"middle.\" So, *Sūrat al-Qalam* appears to mention the idea of being \"middle\" in the center of its structure."
+          ]
+        }
+      }
+    }
+  ]
+}
