@@ -1,0 +1,121 @@
+{
+  "surah": 66,
+  "name": "at-Taḥrīm",
+  "englishName": "The Prohibition",
+  "arabicName": "التحريم",
+  "ayahCount": 12,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 65,
+      "name": "aṭ-Ṭalāq"
+    },
+    "next": {
+      "surah": 67,
+      "name": "al-Mulk"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "eight-parts",
+      "label": "Eight parts",
+      "shape": "mirror",
+      "credit": "Proposed by Nouman Ali Khan",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The Messenger is directly addressed; lessons from women",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Encouragement to repent",
+          "from": 4,
+          "to": 4,
+          "words": [
+            1,
+            7
+          ]
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Warning against opposing the Messenger",
+          "from": 4,
+          "to": 4,
+          "words": [
+            8,
+            21
+          ],
+          "enStartsAt": "But if you cooperate against him"
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Good character qualities",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Encouragement to protect oneself and family from Hell",
+          "from": 6,
+          "to": 6
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Disbelievers being reprimanded",
+          "from": 7,
+          "to": 7
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Encouragement to repent",
+          "from": 8,
+          "to": 8
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The Messenger is directly addressed; lessons from women",
+          "from": 9,
+          "to": 12
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "Lessons from women",
+          "paragraphs": [
+            "Both passages address the Messenger directly and describe lessons that we can learn from women. In the first instance, the women being described are the wives of the Prophet. In the latter passage, the women we are taught lessons through are the wives of two prophets, the wife of an oppressor, and Maryam."
+          ]
+        },
+        "B": {
+          "heading": "Sincere repentance",
+          "paragraphs": [
+            "Both passages encourage us to repent sincerely to Allah."
+          ]
+        },
+        "C": {
+          "heading": "Opposing the Messenger",
+          "paragraphs": [
+            "The passage warning us not to oppose the Messenger is paired with the passage addressing the disbelievers on the Day of Judgment. To be labeled a disbeliever on the Day of Judgment would mean one either rejected or directly opposed a prophet of Allah."
+          ]
+        },
+        "D": {
+          "heading": "Protection from Hell",
+          "paragraphs": [
+            "The center passages focus on praiseworthy qualities, those which, if embodied, would presumably protect one from Hell."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+- [Reciter preferences](reciter-preferences.md) — default to Mahmoud Khalil Al-Husary (Murattal, ID 6) and never include Mishary.
+- [API image-renderer dependencies](api-image-renderer.md) — keep Resvg and fontkit external to esbuild so package-native and font data resolve correctly.
+- [Quran text typography](typography-rendering.md) — keep transliteration words in one extended-coverage italic font; isolate honorific marks in Amiri at line-fitting size.

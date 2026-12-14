@@ -1,0 +1,313 @@
+{
+  "surah": 65,
+  "name": "aṭ-Ṭalāq",
+  "englishName": "Divorce",
+  "arabicName": "الطلاق",
+  "ayahCount": 12,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 64,
+      "name": "at-Taghābun"
+    },
+    "next": {
+      "surah": 66,
+      "name": "at-Taḥrīm"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "ten-parts",
+      "label": "Ten parts",
+      "shape": "parallel",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Divorce, wait, fear Allah",
+          "from": 1,
+          "to": 1,
+          "words": [
+            1,
+            12
+          ]
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Don't kick them out of your home",
+          "from": 1,
+          "to": 1,
+          "words": [
+            13,
+            41
+          ],
+          "enStartsAt": "Do not turn them out"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Keep or divorce them in a proper way",
+          "from": 2,
+          "to": 2,
+          "words": [
+            1,
+            15
+          ]
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Believe and fear Allah for a way out",
+          "from": 2,
+          "to": 3,
+          "startWord": 16,
+          "enStartsAt": "That is instructed",
+          "endWord": 5
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Allah is enough and in control",
+          "from": 3,
+          "to": 3,
+          "words": [
+            6,
+            21
+          ],
+          "enStartsAt": "And whoever relies upon Allāh"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Detailed timelines and fear Allah",
+          "from": 4,
+          "to": 5
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "House them",
+          "from": 6,
+          "to": 6,
+          "words": [
+            1,
+            6
+          ]
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "The proper way to divorce",
+          "from": 6,
+          "to": 7,
+          "startWord": 7,
+          "enStartsAt": "and do not harm them",
+          "endWord": 5
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Believe and fear Allah for His perfect reward",
+          "from": 7,
+          "to": 11,
+          "startWord": 6,
+          "enStartsAt": "and he whose provision is restricted",
+          "innerStructure": "D"
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Allah is in complete control",
+          "from": 12,
+          "to": 12,
+          "innerStructure": "E"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "Keeping the count",
+          "paragraphs": [
+            "The first half briefly mentions that when one divorces, they should \"keep count,\" but does not go into detail. The second half goes into further details, outlining the different time periods for women depending on what stage they are at. And, like most passages throughout this *sūrah*, both sections end imploring us to have *taqwā Allāh* (consciousness of Allah)."
+          ]
+        },
+        "B": {
+          "heading": "Housing the divorcee",
+          "paragraphs": [
+            "The next rule Allah gives is to not expel the divorcee from the home except in extreme circumstances. Similarly, the corresponding section commands men to house the divorcee out of their means."
+          ]
+        },
+        "C": {
+          "heading": "The proper way",
+          "paragraphs": [
+            "Again, the first half of the *sūrah* mentions something in brief which gets elaborated on in the second half. In this case, Allah simply states to keep or divorce women in a proper way, but not many details are added. Later, Allah informs us of the proper way to divorce; do not harm them, if they are pregnant then spend on them until birth, if they breastfeed then pay them from what Allah has provided you. All this to ensure that one does not \"constrict\" (i.e., oppress) upon the divorcee."
+          ]
+        },
+        "D": {
+          "heading": "Belief, mindfulness and provision",
+          "paragraphs": [
+            "Both sections give multiple commands to be mindful of Allah and make mention of belief and faith as a means of attaining reward. In the earlier half, Allah links belief and God-consciousness to receiving relief and being provided (*yarzuq*) for through means we could never imagine. In the later half, He says in a similar vein, \"he whose provision is restricted - let him spend from what Allah has given him... Allah will bring about, after hardship, ease.\" And, \"And whoever believes in Allah and does righteousness - He will admit him into gardens beneath which rivers flow to abide therein forever. Allah will have perfected for him a provision (*rizq*).\""
+          ]
+        },
+        "E": {
+          "heading": "Allah is in control",
+          "paragraphs": [
+            "Both halves end emphasizing how Allah is enough for us since He is in complete control. \"He will accomplish His purpose. Allah has already set for everything a [decreed] extent.\" And, \"It is Allah who has created seven heavens and of the earth, the like of them. [His] command descends among them so you may know that Allah is over all things competent and that Allah has encompassed all things in knowledge.\""
+          ]
+        }
+      },
+      "innerStructures": {
+        "D": {
+          "appliesTo": [
+            "D′"
+          ],
+          "views": [
+            {
+              "id": "nations-parallel",
+              "label": "Six parts",
+              "shape": "parallel",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh)",
+              "parts": [
+                {
+                  "label": "H1",
+                  "pair": "H1",
+                  "title": "Nations defying Allah's Decision, including His Messenger",
+                  "from": 8,
+                  "to": 8
+                },
+                {
+                  "label": "H2",
+                  "pair": "H2",
+                  "title": "They tasted the consequences of their choice and the outcome",
+                  "from": 9,
+                  "to": 9
+                },
+                {
+                  "label": "H3",
+                  "pair": "H3",
+                  "title": "Allah has already sent down a reminder to all of you",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "H1′",
+                  "pair": "H1",
+                  "title": "You all are also a nation that has a final Messenger, so beware",
+                  "from": 11,
+                  "to": 11,
+                  "words": [
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "label": "H2′",
+                  "pair": "H2",
+                  "title": "The consequences of the outcome of the one in Light",
+                  "from": 11,
+                  "to": 11,
+                  "words": [
+                    7,
+                    29
+                  ],
+                  "enStartsAt": "that He may bring out"
+                },
+                {
+                  "label": "H3′",
+                  "pair": "H3",
+                  "title": "Allah has already excelled and perfected provision for us",
+                  "from": 11,
+                  "to": 11,
+                  "words": [
+                    30,
+                    34
+                  ],
+                  "enStartsAt": "Allāh will have perfected"
+                }
+              ]
+            }
+          ]
+        },
+        "E": {
+          "appliesTo": [
+            "E′"
+          ],
+          "views": [
+            {
+              "id": "final-ayah-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh)",
+              "parts": [
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "It is Allah who has created seven heavens and of the earth, the like of them",
+                  "from": 12,
+                  "to": 12,
+                  "words": [
+                    1,
+                    8
+                  ]
+                },
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "His command descends among them",
+                  "from": 12,
+                  "to": 12,
+                  "words": [
+                    9,
+                    11
+                  ],
+                  "enStartsAt": "[His] command descends"
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "So you may know that Allah is over all things competent and that Allah has encompassed all things in knowledge",
+                  "from": 12,
+                  "to": 12,
+                  "words": [
+                    12,
+                    25
+                  ],
+                  "enStartsAt": "so you may know"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "H1": {
+          "heading": "Nations and their messengers",
+          "paragraphs": [
+            "Past nations defied Allah's command and His messengers. This nation has also been sent a Messenger, so it should take heed."
+          ]
+        },
+        "H2": {
+          "heading": "The outcome",
+          "paragraphs": [
+            "Those nations tasted the outcome of their choice. Those who believe and do righteous deeds are brought out into the light and admitted into gardens forever."
+          ]
+        },
+        "H3": {
+          "heading": "What Allah has given",
+          "paragraphs": [
+            "Allah has sent down a reminder, and He has perfected the provision of those who act on it."
+          ]
+        },
+        "I": {
+          "heading": "Creation and knowledge",
+          "paragraphs": [
+            "Allah created seven heavens and earths like them. The purpose is that we come to know His power over all things and His knowledge of all things."
+          ]
+        }
+      }
+    }
+  ]
+}

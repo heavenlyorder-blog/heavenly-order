@@ -1,0 +1,178 @@
+{
+  "surah": 61,
+  "name": "aṣ-Ṣaff",
+  "englishName": "The Ranks",
+  "arabicName": "الصف",
+  "ayahCount": 14,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 60,
+      "name": "al-Mumtaḥanah"
+    },
+    "next": {
+      "surah": 62,
+      "name": "al-Jumuʿah"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "eight-parts",
+      "label": "Eight parts",
+      "shape": "parallel",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The power of words",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Allah loves fighters",
+          "from": 4,
+          "to": 4
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Consequences of rejecting guidance",
+          "from": 5,
+          "to": 5
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Jesus' people reject him",
+          "from": 6,
+          "to": 6
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The power of words",
+          "from": 7,
+          "to": 8
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Fight with all you have",
+          "from": 9,
+          "to": 11
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Consequences of accepting guidance",
+          "from": 12,
+          "to": 13
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Be like the Disciples of Jesus",
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "What we say matters",
+          "paragraphs": [
+            "Both sections work to highlight the power inherent in the words we speak. The opening *āyāt* remind us that everything in the heavens and earth declares the perfection of Allah. This is immediately followed by Allah reprimanding believers, \"Why do you say what you do not do? Great is hatred in the sight of Allāh that you say what you do not do.\" In other words, what we say matters.",
+            "The *āyāt* in the middle of the *sūrah* teach us a similar lesson. \"And who is more unjust than one who invents about Allāh untruth while he is being invited to Islām?\" He continues, \"They want to extinguish the light of Allah with their mouths, but Allah will perfect His light, although the disbelievers dislike it.\" In both examples, the disbeliever is trying to lie and counter the guidance sent by Allah, but Allah concludes this section saying, \"It is He who sent His Messenger with guidance and the religion of truth to manifest it over all religion, although those who associate others with Allah dislike it.\" In conclusion, their words will not affect Allah's decree."
+          ]
+        },
+        "B": {
+          "heading": "Fighting in His cause",
+          "paragraphs": [
+            "Allah declares His love for those who \"fight in His cause.\" This is directly correlated to the related section where He adds, when speaking of virtues that can save one from Hell, \"strive in the cause of Allah with your wealth and your lives.\" Allah loves those who fight for Him, and He especially rewards those who put their all into that fighting."
+          ]
+        },
+        "C": {
+          "heading": "Rejecting and accepting guidance",
+          "paragraphs": [
+            "Allah gives the case study of the people of Moses when they rejected his messaging. In response, Allah teaches us what happens, \"And when they deviated, Allah caused their hearts to deviate. And Allah does not guide the defiantly disobedient people.\"",
+            "In contrast, towards the end of the *sūrah*, we learn what happens if we accept faith. \"He will forgive for you your sins and admit you to gardens beneath which rivers flow and pleasant dwellings in gardens of perpetual residence. That is the great attainment.\""
+          ]
+        },
+        "D": {
+          "heading": "Jesus and the Children of Israel",
+          "paragraphs": [
+            "Both halves of the *sūrah* end with Jesus and his call to the Children of Israel. In the first case, his invitation is rejected, and they instead accuse him of performing magic. The final *āyah* records Jesus making a personal plea to a certain group from the Children of Israel. He asks, \"Who are my supporters for Allah?\" Instead of total rejection as he received in the earlier *āyah*, Jesus gets the reply of the disciples, \"We are supporters of Allah.\" Allah concludes the entire *sūrah* with a summary of both sections, \"And a faction of the Children of Israel believed and a faction disbelieved. So, We supported those who believed against their enemy, and they became dominant.\""
+          ]
+        }
+      }
+    },
+    {
+      "id": "five-parts",
+      "label": "Five parts",
+      "shape": "ring",
+      "credit": "Proposed by S. Kiradoh (@suudkiradoh)",
+      "note": null,
+      "sections": [
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "It is not just words",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "What you should not say nor do",
+          "from": 5,
+          "to": 6
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Injustice",
+          "from": 7,
+          "to": 9
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "What you should say and do",
+          "from": 10,
+          "to": 13
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Those that said and did",
+          "from": 14,
+          "to": 14
+        }
+      ],
+      "connections": {
+        "E": {
+          "heading": "Saying and doing",
+          "paragraphs": [
+            "The beginning of the *sūrah* reprimands believers for \"saying what you do not do.\" Additionally, Allah mentions His love of discipline, especially in the ranks of the believers during battle. The *sūrah* ends on a similar note. Believers are told to be like the disciples of Jesus, who were not only disciplined, but did what they said they would do."
+          ]
+        },
+        "F": {
+          "heading": "Two failures and the right balance",
+          "paragraphs": [
+            "The next section gives two case studies of nations which failed to enact the lessons of the previous paired sections. The nation of Moses committed the crime of doing what they did *not* say. They professed faith to Moses, but betrayed that faith through their actions against him. The nation of Jesus failed when they openly expressed their feelings (\"this is obvious magic\") and rejected Jesus' signs. The complementing section gives the opposite example. The nation of the Messenger is told how to enact faith appropriately through the proper balance of speech (their declaration of faith) and action (fighting in the cause of Allah)."
+          ]
+        },
+        "G": {
+          "heading": "The injustice of the disbelievers",
+          "paragraphs": [
+            "The *sūrah* centers on the injustice of the disbelievers, whom Allah ends every *āyah* calling them by a different attribute. They are \"oppressors,\" \"disbelievers,\" and \"polytheists.\" They make up lies and try to \"extinguish the Light of Allah with their mouths,\" but Allah counters and lets us know that He always perfects His Light, no matter how much they hate it. In the end, their words will never overcome the actions of the Messenger who came with \"guidance and the religion of truth to manifest it over all religion.\""
+          ]
+        }
+      }
+    }
+  ]
+}

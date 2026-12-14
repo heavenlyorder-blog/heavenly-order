@@ -1,0 +1,126 @@
+{
+  "surah": 59,
+  "name": "al-Ḥashr",
+  "englishName": "The Gathering",
+  "arabicName": "الحشر",
+  "ayahCount": 24,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 58,
+      "name": "al-Mujādilah"
+    },
+    "next": {
+      "surah": 60,
+      "name": "al-Mumtaḥanah"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "eight-parts",
+      "label": "Eight parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Praise of Allah",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Power and might of Allah",
+          "from": 2,
+          "to": 4
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "The authority of the Messenger comes through Allah",
+          "from": 5,
+          "to": 7
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Description of the Messenger's followers: *Muhājirūn* and *Anṣār*",
+          "from": 8,
+          "to": 10
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Description of the disbelievers' followers: Hypocrites",
+          "from": 11,
+          "to": 17
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Respect the station of Allah",
+          "from": 18,
+          "to": 21
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Power and might of Allah",
+          "from": 22,
+          "to": 24,
+          "endWord": 8
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Praise of Allah",
+          "from": 24,
+          "to": 24,
+          "words": [
+            9,
+            17
+          ],
+          "enStartsAt": "Whatever is in the heavens"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "The same praise",
+          "paragraphs": [
+            "The *sūrah* begins and ends praising Allah with almost the exact same wording. The opening praises Him in the past tense (*sabbaḥa*) and the closing uses the present tense (*yusabbiḥu*). Together, Allah always has been, and always is, praised by *mā fī as-samāwāti* (whatever is in the heavens) and whatever is in *al-arḍi* (the earth), and He is *al-ʿAzīzu al-Ḥakīm* (the Almighty, the Wise)."
+          ]
+        },
+        "B": {
+          "heading": "Power and might",
+          "paragraphs": [
+            "The *sūrah* continues with Allah describing the exile of *Banu an-Naḍīr*. Allah expelled them from their homes for their betrayal even though, to the Muslims, they \"thought they would never be kicked out\" on account of *Banu an-Naḍīr*'s fortresses. Allah took them \"from where they did not anticipate\" and \"struck terror into their hearts.\" The linked section lists out many names and attributes of Allah, each highlighting a different dimension of His power and might. Each name can also be shown to relate to the expulsion narrative in some regard.",
+            "After reaffirming His oneness, Allah says that He is \"the Knower of the unseen and seen,\" which relates to Allah exposing the treachery and assassination attempt of *Banu an-Naḍīr*. He continues, saying that He is \"the Most Merciful, the Infinitely Merciful,\" which is demonstrated in the Muslims sparing the tribe and instead only exiling them.",
+            "Again, Allah establishes His oneness and continues, \"He is the Sovereign,\" which is established in His ownership of the land *Banu an-Naḍīr* occupied until He removed them. He controls the entire dominion and thus can control who lives on His earth, and who does not.",
+            "He is the \"Grantor of blessings, the Perfect, the Provider of safety, the Protector.\" Though He is perfect and has no needs, He still aided the Muslims in banishing *Banu an-Naḍīr* without want of repayment. He established peace, safety, and protection by removing those who were sowing the seeds of rebellion.",
+            "He is the \"Authority, the Compeller, the Supreme\" in that He evicted *Banu an-Naḍīr* against their will and they had no recourse to action.",
+            "Finally, He is the \"Creator, Inventor, and the Fashioner.\" He took the fortress *Banu an-Naḍīr* worked so hard to create and made it so that they refashioned it and destroyed it \"by their hands and the hands of the believers.\" In the end, the fortresses changed hands from the Jewish tribe over to the Muslims."
+          ]
+        },
+        "C": {
+          "heading": "The Messenger's authority and Allah's station",
+          "paragraphs": [
+            "The next section focuses heavily on the authority afforded to the Messenger. He commanded the cutting down of some trees for a tactical purpose and to disgrace the \"defiantly disobedient\" (*fāsiqīn*). Some people questioned the permissibility of cutting the trees, and in response Allah revealed that the issue of the trees was all through \"the permission of Allah.\" In other words, what the Messenger decrees comes through the authority of Allah, so it needs to be respected. Allah says as much later in the same section when He declares, \"what the Messenger gives you, take it! And what he prevents you from, stay away from it!\"",
+            "The parallel section reminds us to give Allah His due respect. Twice in the same *āyah*, believers are commanded to \"be conscious of Allah!\" We are warned to not be like those who forgot Allah, and as a result, Allah made them forget themselves! Such people are labeled as the \"defiantly disobedient\" (*fāsiqūn*). Instead, we should be like the creation which venerates Allah as He deserves. If the mountains were to have received the revelation they would have \"humbled and torn apart from the fear of Allah.\" That is a taste of the level of honor and esteem we should be holding Allah to."
+          ]
+        },
+        "D": {
+          "heading": "True allies and false allies",
+          "paragraphs": [
+            "Finally, the center is a contrast between those who ally the believers and those who ally the disbelievers. The *Muhājirūn* are described as those who have been kicked out (*ʾukhrijū*) of their homes in pursuit of Allah's favors and pleasure. They aid (*yanṣurūna*) Allah and His Messenger and are labeled as \"truthful.\" Using similar phrasing, Allah describes the hypocrites as promising *Banu an-Naḍīr*, \"If you are kicked out (*ʾukhrij-tum*), we will go out with you. And if you fight, we will definitely aid you (*la-nanṣuranna-kum*).\" Despite all their pledges, Allah bears witness that they are undoubtedly \"liars.\"",
+            "Allah also praises the *Anṣār*, telling us that they were happy to accept the *Muhājirūn* and in doing so they \"did not find any envy in their chests (*fī ṣudūri-him*) on account of what they gave\" the immigrants. Contrast this with the hypocrites who were filled with the incorrect feelings. They have more fear of the Muslims than Allah \"in their chests (*fī ṣudūri-him*).\"",
+            "Allah also praises the later Muslims for their prayer. They ask, \"Our Master, forgive us and for our brothers (*ʾikhwāni-nā*) who preceded us in faith. And do not place in our hearts (*qulūbi-nā*) animosity for those who believed.\" Again, the hypocrites are shown to misappropriate the same terms used for believers. Allah informs us that their \"brothers\" (*ʾikhwāni-him*) are \"those who disbelieved, that is to say, the People of the Book.\" Additionally, instead of tranquil hearts free of animosity, we are told that \"their hearts (*qulūbu-hum*) are separated.\" In other words, they are not aligned with their supposed ally."
+          ]
+        }
+      }
+    }
+  ]
+}

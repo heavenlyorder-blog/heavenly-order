@@ -1,0 +1,1192 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "XKZJNrJF8M5W_XkCUe3kO"
+uri = "file://generated-artifacts/share-images/surah-080-abasa.png"
+type = "image"
+title = "Sūrah 80 — ʿAbasa"
+description = "Server-rendered 1080×1350 share image · Mirror reading"
+logical_id = "64547af4-e650-4434-b6d1-46d0daa148c8"
+content_hash = "sha256:fce4fa38a86ced61ed8ca1e0ea8428b70f6403d407abe19726aebb12c159387c"
+size = 104141
+mtime_ms = 1796977133738
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/64547af4-e650-4434-b6d1-46d0daa148c8/cd3dca00-8c0c-41d8-8ef8-b4506ca7198c"
+storage_version_token = "1796977276605385"
+content_type = "image/png"
+
+[[outputs]]
+id = "ZIbqOgHugWLiPNnPN5089"
+uri = "file://generated-artifacts/share-images/surah-114-an-nas.png"
+type = "image"
+title = "Sūrah 114 — an-Nās"
+description = "Server-rendered 1080×1350 share image · Parallel reading"
+logical_id = "cdd1efdc-b119-41fc-98d7-6d3ecac0a100"
+content_hash = "sha256:74f9f6459e048f7d07a6753e6fe05a34430d59d6639caa6a745e60bcefa484bb"
+size = 90536
+mtime_ms = 1796977133893
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/cdd1efdc-b119-41fc-98d7-6d3ecac0a100/93831c9a-cd0c-4360-bf38-86bd2bd18cf1"
+storage_version_token = "1796977277164131"
+content_type = "image/png"
+
+[[outputs]]
+id = "gxQtlHIL0iK58mladneVR"
+uri = "file://generated-artifacts/share-images/surah-085-al-buruj.png"
+type = "image"
+title = "Sūrah 85 — al-Burūj"
+description = "Server-rendered 1080×1350 compact share image · Mirror reading"
+logical_id = "7131b81f-7aee-43e9-a6f0-7f9c9e9fcfa6"
+content_hash = "sha256:3587c69473dca28ae91caa3d4f1dde305ac39c23216be9bae6ec3713a5392f8b"
+size = 179806
+mtime_ms = 1796977134231
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/7131b81f-7aee-43e9-a6f0-7f9c9e9fcfa6/5d708970-a663-42df-8ecb-5074ae80e057"
+storage_version_token = "1796977277781700"
+content_type = "image/png"
+
+[[outputs]]
+id = "HPxJXtrF5Ak19257jKiAB"
+uri = "file://generated-artifacts/share-images/surah-092-al-layl.png"
+type = "image"
+title = "Sūrah 92 — al-Layl"
+description = "Server-rendered 1080×1350 share image · Opening and ring reading"
+logical_id = "60bcf62f-d00b-4bea-b8cd-8d887a548f79"
+content_hash = "sha256:6bd2939d0e1bd42e3a486c541f79691ed13a38e2db06c3855aa46152e983a4fe"
+size = 118317
+mtime_ms = 1796977134415
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/60bcf62f-d00b-4bea-b8cd-8d887a548f79/d4fd0c8b-c43f-4d36-a705-29076aeec34e"
+storage_version_token = "1796977278343238"
+content_type = "image/png"
+
+[[outputs]]
+id = "QeuySdKaJt5KxwcpZRvzm"
+uri = "file://generated-artifacts/share-images/surah-001-al-fatihah.png"
+type = "image"
+title = "Sūrah 1 — al-Fātiḥah"
+description = "Server-rendered 1080×1350 compact share image · Nine-parts reading with split āyāt"
+logical_id = "af57b3da-3dd3-4241-89e4-6e3a77b75e9a"
+content_hash = "sha256:7f511de8b5f6c0616343ca5c7fe578b40b3496cc039d59c4bc109421707409a7"
+size = 102134
+mtime_ms = 1796977134631
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/af57b3da-3dd3-4241-89e4-6e3a77b75e9a/dcbddd8d-9452-4ad3-b94a-b1d3ca357594"
+storage_version_token = "1796977278908150"
+content_type = "image/png"
+
+[[outputs]]
+id = "ETTOT3oEy_gpFtCW8phX8"
+uri = "file://generated-artifacts/share-images-revision/surah-001-three-parts.png"
+type = "image"
+title = "Sūrah 1 — Three parts"
+description = "Updated share image for the Three parts reading."
+logical_id = "42268987-d95a-4f95-8036-673f016c6785"
+content_hash = "sha256:8d80a2c81a0e095ce695ce901392226a38ad3e63032b679ba3e418ea772719ed"
+size = 86187
+mtime_ms = 1797030697249
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/42268987-d95a-4f95-8036-673f016c6785/ed713348-b0b5-4c45-b1ef-b3563682bdc0"
+storage_version_token = "1797030948041248"
+content_type = "image/png"
+
+[[outputs]]
+id = "ne0axdoVrcsMnPDQkq4A9"
+uri = "file://generated-artifacts/share-images-revision/surah-001-nine-parts.png"
+type = "image"
+title = "Sūrah 1 — Nine parts"
+description = "Updated share image for the Nine parts reading."
+logical_id = "3578988c-d1bd-4402-87d4-5246791c5bd8"
+content_hash = "sha256:92e5c1ee7470b2a16eeb8e5a2543bbacbd9ba9e8145a46612bdbb3e3246a3d0e"
+size = 145705
+mtime_ms = 1797030697674
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/3578988c-d1bd-4402-87d4-5246791c5bd8/73c1ab4a-0a58-49e2-9fc2-51095c7890a4"
+storage_version_token = "1797030948598652"
+content_type = "image/png"
+
+[[outputs]]
+id = "43lUodDHYNFYKaQsQbQmN"
+uri = "file://generated-artifacts/share-images-revision/surah-085-al-buruj.png"
+type = "image"
+title = "Sūrah 85 — al-Burūj"
+description = "Updated compact share image."
+logical_id = "7c8bce01-ba8e-474e-b876-98a36f66ba1e"
+content_hash = "sha256:fb19f7dddecd76880da442b9e23dae93b1ffbde173aba878f409ec02c7b3fcbf"
+size = 185344
+mtime_ms = 1797030698461
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/7c8bce01-ba8e-474e-b876-98a36f66ba1e/0dd16e12-5e3e-4214-a35b-e9457ff53121"
+storage_version_token = "1797030949161176"
+content_type = "image/png"
+
+[[outputs]]
+id = "3n3f1FiEg5NoAOiDkn3uz"
+uri = "file://generated-artifacts/share-images-revision/surah-114-an-nas.png"
+type = "image"
+title = "Sūrah 114 — an-Nās"
+description = "Updated parallel-reading share image."
+logical_id = "9d95c640-82a9-4ebe-8c74-8de859c548a9"
+content_hash = "sha256:08c7e8a30f9e88083793ec300b422c297ca7049213735a42491df0572daf24fb"
+size = 90029
+mtime_ms = 1797030699158
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/9d95c640-82a9-4ebe-8c74-8de859c548a9/1cbc8f4a-439c-4609-99b2-720809b2b6b3"
+storage_version_token = "1797030949728229"
+content_type = "image/png"
+
+[[outputs]]
+id = "kzwPVQwvrJrsCkkFTC5AR"
+uri = "file://generated-artifacts/share-images-revision/surah-092-opening-ring.png"
+type = "image"
+title = "Sūrah 92 — Opening and ring"
+description = "Updated share image including the unpaired Opening section."
+logical_id = "5dc6dff0-3f68-4d28-b7d4-64e5a17273c9"
+content_hash = "sha256:c3c0840af3a8cee00967fb4dc7d570282b6685caa1fe3d27551f6f169216f758"
+size = 107783
+mtime_ms = 1797030699459
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/5dc6dff0-3f68-4d28-b7d4-64e5a17273c9/9c8bab24-e2b1-4684-982d-67dc63d90cfb"
+storage_version_token = "1797030950283896"
+content_type = "image/png"
+
+[[outputs]]
+id = "MOBxddYLsg5M1DASjga-t"
+uri = "file://generated-artifacts/share-images-review-2/surah-001-three.png"
+type = "image"
+title = "Sūrah 1 — Three parts"
+description = "Updated share card with the requested credit text."
+logical_id = "d661a18e-ad78-474b-b046-d44386160393"
+content_hash = "sha256:66d682d4d7e1fe359c228911406ca956e65fe2b3d23608683ca1e68c802426c1"
+size = 85909
+mtime_ms = 1797031708693
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/d661a18e-ad78-474b-b046-d44386160393/df2d6e17-f11d-4efe-ac55-14986ed80dc7"
+storage_version_token = "1797031724974986"
+content_type = "image/png"
+
+[[outputs]]
+id = "074R2Nsgwz9CeT0_9Yll1"
+uri = "file://generated-artifacts/share-images-review-2/surah-001-nine.png"
+type = "image"
+title = "Sūrah 1 — Nine parts"
+description = "Updated share card with A–E / D′–A′ labels and normal header spacing."
+logical_id = "eb776d14-adf4-4284-8530-f7ba51b2a5f2"
+content_hash = "sha256:8f8c61f4362d4e59081e2357855378ca3d02bbef2e2cd989f9e3f86fe95d9ce8"
+size = 142293
+mtime_ms = 1797031709114
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/eb776d14-adf4-4284-8530-f7ba51b2a5f2/310dcc39-534d-4c7a-bb2e-7e37b2961c6b"
+storage_version_token = "1797031725510194"
+content_type = "image/png"
+
+[[outputs]]
+id = "D7WLCfiWeDQnKLKirk6YC"
+uri = "file://generated-artifacts/share-images-review-2/surah-092-opening.png"
+type = "image"
+title = "Sūrah 92 — Opening and ring"
+description = "Updated share card with Opening preserved and pairs relabeled A–C–B′–A′."
+logical_id = "0731ef7c-871a-4c24-8300-755f200cf9e6"
+content_hash = "sha256:c7ab7063dad07749d87c8cc7dd32369ebe219d80ca9952e4e10ccfba4373b59b"
+size = 119336
+mtime_ms = 1797031709382
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/0731ef7c-871a-4c24-8300-755f200cf9e6/57ffabb0-e790-4bea-8e82-d0d479a55aa5"
+storage_version_token = "1797031726053081"
+content_type = "image/png"
+
+[[outputs]]
+id = "FgVdnPBLj_BB_2J7WTanz"
+uri = "file://generated-artifacts/share-images-review-2/surah-001-three-centered.png"
+type = "image"
+title = "Sūrah 1 — Three-part reading"
+description = "Share image with the three bands centered between the header divider and footer."
+logical_id = "35ae3cdb-c276-4cb9-8b70-56b85de43cdd"
+content_hash = "sha256:c29b21c9789821115caa5bb3aacc7f1ac9ee0c313652f9cfc7bfe1f881a9455c"
+size = 85986
+mtime_ms = 1797035075732
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/35ae3cdb-c276-4cb9-8b70-56b85de43cdd/bf43f49d-871a-44e6-a6de-a6d8eb4f8a66"
+storage_version_token = "1797035095049319"
+content_type = "image/png"
+
+[[outputs]]
+id = "q9vF6hT2y7x9rs2cgKzK2"
+uri = "file://generated-artifacts/share-images-review-2/surah-114-parallel-centered.png"
+type = "image"
+title = "Sūrah 114 — Parallel reading"
+description = "Share image with the parallel ladder vertically centered."
+logical_id = "81a7d42a-f3b7-4a0e-823a-be4cba4626f6"
+content_hash = "sha256:72a66c993a31c88fd6cffd31ba7d2c732441cfdf934ec02a38cf5729f6bb85b5"
+size = 90022
+mtime_ms = 1797035075828
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/81a7d42a-f3b7-4a0e-823a-be4cba4626f6/0894cf7f-7462-4f63-8b68-505ed9756c3d"
+storage_version_token = "1797035095599078"
+content_type = "image/png"
+
+[[outputs]]
+id = "p7VqHkyW0g7df996vAnpG"
+uri = "file://generated-artifacts/surah-2-phone-review/surah-002-section-A-ring-a3.png"
+type = "image"
+title = "Section A — A3 Ring"
+description = "Phone screenshot of Section A’s A3 inner ring, including its paired parts."
+logical_id = "8f76ac41-e5b8-471f-b145-5de23016174c"
+content_hash = "sha256:018fbf68167084a2afde534a06f9deb14057ba115f636c3521a324ead14eb91b"
+size = 88549
+mtime_ms = 1797056992890
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/8f76ac41-e5b8-471f-b145-5de23016174c/f9e0936b-b1d5-417e-80de-341c9eb9e9ed"
+storage_version_token = "1797057027186178"
+content_type = "image/png"
+
+[[outputs]]
+id = "Q0y8bpq0VtgZZ_8MBMKLG"
+uri = "file://generated-artifacts/surah-2-phone-review/surah-002-section-A-ring-a4.png"
+type = "image"
+title = "Section A — A4 Ring"
+description = "Phone screenshot of Section A’s A4 inner ring."
+logical_id = "309796f0-db6b-407d-af68-f10b4a492c99"
+content_hash = "sha256:5ea42fbd78a8ffe1691156296b28993ca0dbef77b06691198e2ee72906593b6f"
+size = 80621
+mtime_ms = 1797056994066
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/309796f0-db6b-407d-af68-f10b4a492c99/d760eea4-94a0-435d-ae7f-a5816b2acf1b"
+storage_version_token = "1797057027755301"
+content_type = "image/png"
+
+[[outputs]]
+id = "IjiBJIRg9HQ-A_Dr0L2Vr"
+uri = "file://generated-artifacts/surah-2-phone-review/surah-002-section-A-ring-a5.png"
+type = "image"
+title = "Section A — A5 Ring"
+description = "Phone screenshot of Section A’s A5 inner ring."
+logical_id = "d2d79703-be2f-4946-a66a-a1ddd4954bda"
+content_hash = "sha256:e7537241cfef3a62330ac18b2bf9edca9e91641ace15902d5e4e08a7257aecc3"
+size = 81455
+mtime_ms = 1797056995182
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/d2d79703-be2f-4946-a66a-a1ddd4954bda/704201ae-b031-467a-bf85-2457f5922be6"
+storage_version_token = "1797057028289195"
+content_type = "image/png"
+
+[[outputs]]
+id = "BIdUEWlEsgO3GEUztJ1ME"
+uri = "file://generated-artifacts/surah-2-phone-review/surah-002-section-B-prime-phone.png"
+type = "image"
+title = "Section B′ — Phone"
+description = "Phone screenshot of the B′ section on the sūrah page."
+logical_id = "0b0b3816-57a5-4d79-b893-64f6807a10ea"
+content_hash = "sha256:53421a7ba47b83dbc96cead14a4acfab6390c52b565910a9fbd3a6bb61eef8ac"
+size = 118847
+mtime_ms = 1797056997470
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/0b0b3816-57a5-4d79-b893-64f6807a10ea/2194f549-da79-4d2c-ada9-db0b359d8f3b"
+storage_version_token = "1797057028809232"
+content_type = "image/png"
+
+[[outputs]]
+id = "7mcRsyHiopGIYP_RHNX97"
+uri = "file://generated-artifacts/surah-2-phone-review/surah-002-section-B-prime-inner-ring.png"
+type = "image"
+title = "Section B′ — Inner Ring"
+description = "Phone screenshot showing B13′ starting at the supplied English phrase and Arabic word split."
+logical_id = "1a692079-397c-4b12-842b-507ea25d3897"
+content_hash = "sha256:9a17f188bf813f5c972d6b821721ee52a7e5f572dfd1868bd7125c495c17cb48"
+size = 86964
+mtime_ms = 1797056998670
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/1a692079-397c-4b12-842b-507ea25d3897/1a6b1832-8098-451b-8211-bc20f01a9511"
+storage_version_token = "1797057029392287"
+content_type = "image/png"
+
+[[outputs]]
+id = "ViKM_Y9kbaDG5lKisDXn8"
+uri = "file://generated-artifacts/surah-2-inner-sheets/al-baqarah-A-inner-phone.png"
+type = "image"
+title = "Al-Baqarah — Inside A"
+description = "Phone screenshot with A’s ring tabs, selected A5 heading, and parts."
+logical_id = "56c44380-99b4-4980-b110-2978cb9bff34"
+content_hash = "sha256:0ec01cb528f5a11f6a14631984d33f9afeba44a0f6e05cf2f9930c05e8e66af1"
+size = 81572
+mtime_ms = 1797059095846
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/56c44380-99b4-4980-b110-2978cb9bff34/a2f5c6f4-ca82-4d4c-907d-2e6d771bf5ed"
+storage_version_token = "1797059154639545"
+content_type = "image/png"
+
+[[outputs]]
+id = "IECR0gqyPw8EqSABmKZ0u"
+uri = "file://generated-artifacts/surah-2-inner-sheets/al-baqarah-A-prime-inner-phone.png"
+type = "image"
+title = "Al-Baqarah — Inside A′"
+description = "Phone screenshot with the section switch set to A′ and its A6 structure."
+logical_id = "d6e45bc5-443f-40d1-9688-cf1f889d5d2a"
+content_hash = "sha256:a9ddfb21bed2bcf3178345661d5b25a0cdb4be91f825ce4a0f8a0f8467c0e5c4"
+size = 88937
+mtime_ms = 1797059096838
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/d6e45bc5-443f-40d1-9688-cf1f889d5d2a/0ccfb9dc-8d81-4e37-82d6-f2929c454a7d"
+storage_version_token = "1797059155175748"
+content_type = "image/png"
+
+[[outputs]]
+id = "G2X62qEXfoa9deMt7H4ff"
+uri = "file://generated-artifacts/surah-2-inner-sheets/al-baqarah-B-inner-phone.png"
+type = "image"
+title = "Al-Baqarah — Inside B"
+description = "Phone screenshot with the B1 ring and its Show all 7 āyāt control."
+logical_id = "59d420d3-2e9d-4276-949f-a571aca86aab"
+content_hash = "sha256:ef769e35f9ad4e18097fcd930aca5a7864dd211ad6bb0d7d3eb626646ec9503c"
+size = 83246
+mtime_ms = 1797059100486
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/59d420d3-2e9d-4276-949f-a571aca86aab/a9a8dde7-6ff6-4d5e-95e3-bda8dec92642"
+storage_version_token = "1797059155729689"
+content_type = "image/png"
+
+[[outputs]]
+id = "BpkCNsOntH21A6H14ooUa"
+uri = "file://generated-artifacts/surah-2-inner-sheets/al-baqarah-B-prime-inner-phone.png"
+type = "image"
+title = "Al-Baqarah — Inside B′"
+description = "Phone screenshot with the section switch set to B′ and its B11 structure."
+logical_id = "1f4dc54b-0c39-4812-9ce9-e0ab21b26853"
+content_hash = "sha256:39700b213538a9e78908188f3b29398b2757544a6779c80b51051e00982edcb2"
+size = 86306
+mtime_ms = 1797059101462
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/1f4dc54b-0c39-4812-9ce9-e0ab21b26853/27239bcd-dc90-4b18-8029-e3b483eb6493"
+storage_version_token = "1797059156270097"
+content_type = "image/png"
+
+[[outputs]]
+id = "-7NvnTKwa3D6EE7DFE1Tz"
+uri = "file://generated-artifacts/surah-2-deep-rings/al-baqarah-C-prime-164-phone.png"
+type = "image"
+title = "Al-Baqarah — C′ tab 164"
+description = "402 × 874 phone screenshot showing the corrected English split on tab 164."
+logical_id = "25ee21ba-d6ae-4c17-9ea8-f1932845db7d"
+content_hash = "sha256:dc402f3387d2e02231bbe8cfffe5e8e27a97fe4cbe68695efa6e7bdd4b33d571"
+size = 78711
+mtime_ms = 1797061087172
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/25ee21ba-d6ae-4c17-9ea8-f1932845db7d/fa7105a6-5d0a-4dda-85d2-06fb068348ab"
+storage_version_token = "1797061111347546"
+content_type = "image/png"
+
+[[outputs]]
+id = "65fQMkvHIhxd55932Kzpf"
+uri = "file://generated-artifacts/surah-2-deep-rings/al-baqarah-A-prime-A8-1-phone.png"
+type = "image"
+title = "Al-Baqarah — A′, tab A8.1"
+description = "402 × 874 phone screenshot of the A′ inner-structure sheet with tab A8.1 selected."
+logical_id = "6e2f1157-b768-4e32-ab63-8bc11bddd020"
+content_hash = "sha256:03cde9f94173df9a4fb82b08dad773a1f5e3af2fdc3cb627352c2fcebec8a496"
+size = 80986
+mtime_ms = 1797060091038
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/6e2f1157-b768-4e32-ab63-8bc11bddd020/b771ad95-6954-48fb-81ee-319306207fcb"
+storage_version_token = "1797060130183386"
+content_type = "image/png"
+
+[[outputs]]
+id = "tcg546AtAjG2nYgDrMzK-"
+uri = "file://generated-artifacts/surah-12-yusuf-sheets/yusuf-G-G-prime-phone.png"
+type = "image"
+title = "Yūsuf — G and G′ sheet"
+description = "402 × 874 phone screenshot showing the shared G/G′ inner-structure sheet."
+logical_id = "8c9ef37b-7bdd-4204-8362-486c4042023d"
+content_hash = "sha256:6459ae8389c002f299e3ad46b1686b553d4ca3657f27319f68c5f60cd6dc5deb"
+size = 69868
+mtime_ms = 1797116002922
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/8c9ef37b-7bdd-4204-8362-486c4042023d/2e671203-0b5c-4464-880f-e0d9e19a7773"
+storage_version_token = "1797116036450691"
+content_type = "image/png"
+
+[[outputs]]
+id = "KJC1pdI5XL0eSvoeUyLu7"
+uri = "file://generated-artifacts/surah-12-yusuf-sheets/yusuf-I-I-prime-phone.png"
+type = "image"
+title = "Yūsuf — I and I′ sheet"
+description = "402 × 874 phone screenshot showing the shared I/I′ parallel inner structure."
+logical_id = "3e1240bf-37d2-4333-970c-f846227be300"
+content_hash = "sha256:40de2f038decae7bae2f57d1af5a78be64cdad184eed9d03c0156ab73250b5df"
+size = 62548
+mtime_ms = 1797116005310
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/3e1240bf-37d2-4333-970c-f846227be300/e7083f05-2848-4365-a5ae-1fc9f57331a9"
+storage_version_token = "1797116037006011"
+content_type = "image/png"
+
+[[outputs]]
+id = "3UzQPzqvAel3CfJPazYFa"
+uri = "file://generated-artifacts/surah-12-yusuf-sheets/yusuf-I1-parallel-fixed-phone.png"
+type = "image"
+title = "Yūsuf — I1 parallel view"
+description = "402 × 874 phone screenshot after grouping I1 with I1′ in the same card."
+logical_id = "8803c050-f8d6-4fad-bd67-9e66a1ed5924"
+content_hash = "sha256:123e5007abd8feff81458d65f41c06f1b1a3784b8c350368be3bca2f6ba51274"
+size = 69846
+mtime_ms = 1797116677318
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/8803c050-f8d6-4fad-bd67-9e66a1ed5924/95579523-8762-47d5-821c-69f47bf4d237"
+storage_version_token = "1797116700310864"
+content_type = "image/png"
+
+[[outputs]]
+id = "Wms3WFjzXAjLwAK3fsHIp"
+uri = "file://generated-artifacts/surah-17-al-isra/al-isra-F-F-prime-phone.png"
+type = "image"
+title = "Al-Isrāʾ — F and F′ sheet"
+description = "402 × 874 phone screenshot of the F/F′ paired section sheet."
+logical_id = "ccbcb5f9-b8c1-44bc-97cb-300258249a6d"
+content_hash = "sha256:795f705ad0ff8cc546d23bc5870eae705a4c5b9b5c664f8860e99f061a1d9ad8"
+size = 80063
+mtime_ms = 1797119432861
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/ccbcb5f9-b8c1-44bc-97cb-300258249a6d/b651c75d-1ca7-4e55-9de4-6e4ed7dd9ba5"
+storage_version_token = "1797119520134887"
+content_type = "image/png"
+
+[[outputs]]
+id = "Hl3mPa0VPnho--FI06Pfg"
+uri = "file://generated-artifacts/surah-17-al-isra-share.png"
+type = "image"
+title = "Al-Isrāʾ — share image"
+description = "1080 × 1350 share image with partial-āyah range markers."
+logical_id = "b5b10adc-09c6-4d4e-86de-be03ab407ad7"
+content_hash = "sha256:60705513db37ad6476186947f765b3e1315007d6ee8c342af03836918f1a6057"
+size = 156739
+mtime_ms = 1797119286916
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/b5b10adc-09c6-4d4e-86de-be03ab407ad7/10df7370-0b04-49eb-b48a-2f49c849112a"
+storage_version_token = "1797119520762378"
+content_type = "image/png"
+
+[[outputs]]
+id = "KqfWplkiRG_rhxJpQHHRK"
+uri = "file://generated-artifacts/al-kahf-b-group-expanded.png"
+type = "image"
+title = "Sūrah 18 · B and B′ connection"
+description = "Phone screenshot showing the first connection group expanded."
+logical_id = "d23dc2fe-3ad1-4c32-ae88-b5f6c4a70ca3"
+content_hash = "sha256:217e064ee2bcfa575177d9853908c4d760e49ba15ba6de6868a74f09702cae32"
+size = 105039
+mtime_ms = 1797132012621
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/d23dc2fe-3ad1-4c32-ae88-b5f6c4a70ca3/7e264f75-9bfe-4f4a-96e7-e06dbaac4b31"
+storage_version_token = "1797132038618551"
+content_type = "image/png"
+
+[[outputs]]
+id = "NKTM9o7FWKi8a0RxINvP2"
+uri = "file://generated-artifacts/al-kahf-a-a-prime-tabs.png"
+type = "image"
+title = "Sūrah 18 · A and A′ inner structure"
+description = "Phone screenshot showing all seven inner-structure tabs."
+logical_id = "83cb975d-c08c-47e5-841d-aae28aa7bb65"
+content_hash = "sha256:2a8b941f79f69650b888eb427dc10a809bbc630e65ce43832314ebb60a040cec"
+size = 83709
+mtime_ms = 1797132013789
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/83cb975d-c08c-47e5-841d-aae28aa7bb65/0f48d896-bc24-4905-8a09-db552456b4b9"
+storage_version_token = "1797132039204190"
+content_type = "image/png"
+
+[[outputs]]
+id = "Jpziks3l_nlYR0OztAqv9"
+uri = "file://generated-artifacts/surah-picker-header-79.png"
+type = "image"
+title = "Sūrah picker · an-Nāziʿāt header"
+description = "Phone screenshot showing the compact current-sūrah button in the header."
+logical_id = "58ef2a3b-68d6-4ca2-8530-1b72dd20705b"
+content_hash = "sha256:621205b7255df4e797c19c5eda4478451746d7bc9591619d2abea7dcaeadb310"
+size = 99475
+mtime_ms = 1797132539657
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/58ef2a3b-68d6-4ca2-8530-1b72dd20705b/44245c0e-c39a-4990-95d3-f9ebd0693bdf"
+storage_version_token = "1797132581470205"
+content_type = "image/png"
+
+[[outputs]]
+id = "DgEZqgCJA9Dm01F7JDFY8"
+uri = "file://generated-artifacts/surah-picker-open-79.png"
+type = "image"
+title = "Sūrah picker · open sheet"
+description = "Phone screenshot showing search, the highlighted current sūrah, and pinned Previous/Next buttons."
+logical_id = "be1ff8d8-54a0-45b9-bdc7-ec539e13f1d5"
+content_hash = "sha256:25a8acce13ae6692689027801a84a942fbe32a83b94a74e0d129f1089ab54e25"
+size = 47733
+mtime_ms = 1797132540045
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/be1ff8d8-54a0-45b9-bdc7-ec539e13f1d5/ffe186ab-ed90-4de0-928d-ce7c591bbd55"
+storage_version_token = "1797132582069448"
+content_type = "image/png"
+
+[[outputs]]
+id = "KABXBJfLLZpg1Kp-3IJi_"
+uri = "file://generated-artifacts/an-naziyat-previous-next-cards.png"
+type = "image"
+title = "an-Nāziʿāt · Previous and Next cards"
+description = "Phone screenshot showing an-Nabaʾ and ʿAbasa in the navigation cards."
+logical_id = "4ace66ad-0f89-4d0a-a6be-ed376714d7c2"
+content_hash = "sha256:9e0a692ed889b9658e67034b71bbc82be449d93fbc780745e6baba250847f820"
+size = 91587
+mtime_ms = 1797132540489
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/4ace66ad-0f89-4d0a-a6be-ed376714d7c2/fb1bb494-bd29-464a-b4d3-0337879ec29e"
+storage_version_token = "1797132582633096"
+content_type = "image/png"
+
+[[outputs]]
+id = "AaM0ZOPMKQknJhLWklvg8"
+uri = "file://generated-artifacts/kahf-a1-phone.png"
+type = "image"
+title = "Al-Kahf A1 inner structure · phone"
+description = "A1 card with its Arabic and English text and the reduced Amiri honorific."
+logical_id = "c944a820-f67d-4d4f-8161-9b6b3f5494b1"
+content_hash = "sha256:aec0a438d183e16a30bd38787cb09f2830d125bfbcd6010bcabb5993ea527901"
+size = 82933
+mtime_ms = 1797150818411
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/c944a820-f67d-4d4f-8161-9b6b3f5494b1/5a0aad25-bfa4-4fe6-bf4d-c399c5d1008c"
+storage_version_token = "1797151074075165"
+content_type = "image/png"
+
+[[outputs]]
+id = "Lg6202fP6n1__mDPGvcuM"
+uri = "file://generated-artifacts/kahf-b-first-list-phone.png"
+type = "image"
+title = "Al-Kahf B connection list · top"
+description = "Expanded first B list, showing the ʿayn transliteration in context."
+logical_id = "7fa41b80-0d0e-4197-a401-d01ace0cbec7"
+content_hash = "sha256:8516578e48c0b366229b7fcc68af7302bd620eda215bcd92f4193fe7c94ee010"
+size = 93655
+mtime_ms = 1797150824891
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/7fa41b80-0d0e-4197-a401-d01ace0cbec7/1b5a580a-983b-43db-9fe1-5562d9b0be9b"
+storage_version_token = "1797151074671284"
+content_type = "image/png"
+
+[[outputs]]
+id = "FmCDQImdLJsQvE-nF7DjK"
+uri = "file://generated-artifacts/kahf-b-first-list-lower-phone.png"
+type = "image"
+title = "Al-Kahf B connection list · lower"
+description = "The same expanded list, showing italicized shāʾ and nasīta."
+logical_id = "94423109-5625-46b1-bfc5-8f3912746b2c"
+content_hash = "sha256:9539457e4d141c4622d74102494db4f5394d84da3e45080aff69c28ae5fdb7fa"
+size = 101657
+mtime_ms = 1797150869279
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/94423109-5625-46b1-bfc5-8f3912746b2c/d557e18e-2aee-4e4b-b24c-a7a66d36c44b"
+storage_version_token = "1797151075242270"
+content_type = "image/png"
+
+[[outputs]]
+id = "9xndMPa2JIKVNrCl7wRFg"
+uri = "file://generated-artifacts/yusuf-section-i-phone.png"
+type = "image"
+title = "Yūsuf section I · phone"
+description = "Seven-part reading with section I in view."
+logical_id = "f935dd40-dd04-4803-8f81-a8ddfc9ca5cb"
+content_hash = "sha256:0d959c66921a428169e75eb5b55330bde85eef0f849f91766d5a29c930f9254a"
+size = 123827
+mtime_ms = 1797150831679
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/f935dd40-dd04-4803-8f81-a8ddfc9ca5cb/fe2d801e-a7a6-4766-b023-d8eabed89fda"
+storage_version_token = "1797151075816137"
+content_type = "image/png"
+
+[[outputs]]
+id = "DWMYYw_zV5uR_I1vTN7FT"
+uri = "file://generated-artifacts/al-mursalat-F-five-parts-phone.png"
+type = "image"
+title = "Al-Mursalāt · Five parts F sheet · top"
+description = "Phone view of the F center connection, inner ring tabs, and the first F parts."
+logical_id = "19873d0e-d14a-4bfa-ae0b-796087c209dc"
+content_hash = "sha256:a48f4c5a18b08cbc11c15adc68ed7f923999eea3e4b4590928e166c6c9a44b76"
+size = 68801
+mtime_ms = 1797151162110
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/19873d0e-d14a-4bfa-ae0b-796087c209dc/362624f7-cef7-44d9-9924-b6c09d3fa059"
+storage_version_token = "1797151201161327"
+content_type = "image/png"
+
+[[outputs]]
+id = "Ia2eH11UY7BofN2B6RzRm"
+uri = "file://generated-artifacts/al-mursalat-F-five-parts-phone-lower.png"
+type = "image"
+title = "Al-Mursalāt · Five parts F sheet · split"
+description = "Phone view of F3′ and F2′ showing the English split at 77:27."
+logical_id = "6814bfd6-1883-4e87-81e8-a01f694e5556"
+content_hash = "sha256:627bbbd27b5add1dceb4de5b96225f55f106910f376d46fad609b81931b2faab"
+size = 66737
+mtime_ms = 1797151185474
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/6814bfd6-1883-4e87-81e8-a01f694e5556/513b0e9a-f798-4f8b-a8bc-ad06fd981740"
+storage_version_token = "1797151201703830"
+content_type = "image/png"
+
+[[outputs]]
+id = "q0mX6F08cHv2J7H0S8J3Q"
+uri = "file://generated-artifacts/surah-076-insan-C-D-phone-top.png"
+type = "image"
+title = "Al-Insān C sheet — D tab"
+description = "Phone screenshot of the C connection sheet in the Five parts reading, with inner structure D selected."
+logical_id = "be40102d-5761-4c7d-97c3-130b88c016e1"
+content_hash = "sha256:e97e937182a120753742cdc51c47b5bca897d26423fc1a30595e68cf847d163e"
+size = 81632
+mtime_ms = 1797186818003
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/be40102d-5761-4c7d-97c3-130b88c016e1/afc69769-ce80-4afb-94b1-8028b9c65460"
+storage_version_token = "1797186837876844"
+content_type = "image/png"
+
+[[outputs]]
+id = "wi8_yIIbrdt_7xhQXWBEr"
+uri = "file://generated-artifacts/surah-076-insan-C-D-phone-bottom.png"
+type = "image"
+title = "Al-Insān C sheet — D tab, lower parts"
+description = "Scrolled phone screenshot of the same D inner structure, showing its closing parts."
+logical_id = "6e3ff212-7946-43cd-ab3a-4cae0cfdcc05"
+content_hash = "sha256:75cf811ebeb261192ed31aebdb8ed3bb2ae764933cc9748495604e7e791b830d"
+size = 74283
+mtime_ms = 1797186818199
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/6e3ff212-7946-43cd-ab3a-4cae0cfdcc05/4a0a39a6-4b6f-44a0-bb46-5562762770f8"
+storage_version_token = "1797186838447278"
+content_type = "image/png"
+
+[[outputs]]
+id = "zRSpS0-WPHxiFpeFp8rw_"
+uri = "file://generated-artifacts/surah-75-page.png"
+type = "image"
+title = "Sūrah 75 page"
+description = "Phone screenshot of the al-Qiyāmah page with its six-part structure and shape preview."
+logical_id = "2207cc59-47a1-429d-b80f-0c1a0e0003e5"
+content_hash = "sha256:2cacd3aca90da02c6a9251134c011bc6141448a9895c06b50eb166c8b48c5ffa"
+size = 95688
+mtime_ms = 1797220834240
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/2207cc59-47a1-429d-b80f-0c1a0e0003e5/58037370-2950-4297-9923-1746671c94f1"
+storage_version_token = "1797220852943777"
+content_type = "image/png"
+
+[[outputs]]
+id = "ARm_KbyJcg9Bu8WjQuLcu"
+uri = "file://generated-artifacts/surah-75-shape-map.png"
+type = "image"
+title = "Sūrah 75 shape map"
+description = "Phone screenshot of the opened mirror-shape map."
+logical_id = "a4658394-2c11-40c7-a23f-c2b7ab0bdea9"
+content_hash = "sha256:93b33e533c8df1ac6e71476d5595a08ffac1069fb1f294b7c12ac97da4d5f488"
+size = 49062
+mtime_ms = 1797220834844
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/a4658394-2c11-40c7-a23f-c2b7ab0bdea9/b12da5cb-6433-4122-9e31-dbc94bfdeb66"
+storage_version_token = "1797220853499871"
+content_type = "image/png"
+
+[[outputs]]
+id = "E6XV61AKZTc3euug9rrkh"
+uri = "file://generated-artifacts/surah-75-connections.png"
+type = "image"
+title = "Sūrah 75 Connections"
+description = "Phone screenshot of the A and A′ Connections sheet."
+logical_id = "b14aa0c3-260f-4b61-a6dc-46389fee55a3"
+content_hash = "sha256:d742c7d6e7c18a51a0fc5da8e85bc7912aa6701df5db52fd0ea9363d1ec90527"
+size = 82169
+mtime_ms = 1797220835888
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/b14aa0c3-260f-4b61-a6dc-46389fee55a3/4f9c9b95-0137-46d3-b0c3-daf7dffff080"
+storage_version_token = "1797220854043824"
+content_type = "image/png"
+
+[[outputs]]
+id = "-C0_txYo0W4QkVwVXlxqe"
+uri = "file://generated-artifacts/surah-74-shape-map.png"
+type = "image"
+title = "Sūrah 74 shape map"
+description = "Phone screenshot centered on the middle of the ring: sections H through K and their paired sections, around the splits in āyah 31."
+logical_id = "50b262b2-2c5f-4360-9600-67ef2583b2bc"
+content_hash = "sha256:4aba96678c8de319f3bfd88f75901b9b74ed52c09d90769f66efb5f392476f95"
+size = 66328
+mtime_ms = 1797222048964
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/50b262b2-2c5f-4360-9600-67ef2583b2bc/e065f2ef-f5e1-4b71-bcc1-2f8f162d91ab"
+storage_version_token = "1797222084049445"
+content_type = "image/png"
+
+[[outputs]]
+id = "H-peFTMzdsZtnfe50cUH8"
+uri = "file://generated-artifacts/surah-74-connections.png"
+type = "image"
+title = "Sūrah 74 Connections"
+description = "Phone screenshot of the K and K′ Connections sheet and its text excerpts."
+logical_id = "c5df0e0a-6618-48a1-85cc-8153057a35f0"
+content_hash = "sha256:34b6669a2c1b6929711a5fdda96da6f3c97b4ecc10426825a7f3c31f2941bd98"
+size = 73317
+mtime_ms = 1797222050440
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/c5df0e0a-6618-48a1-85cc-8153057a35f0/b56221be-1d39-4b17-9770-b65dadd1ffbd"
+storage_version_token = "1797222084583632"
+content_type = "image/png"
+
+[[outputs]]
+id = "XEPcZjqK9_IKNM2iaysBQ"
+uri = "file://generated-artifacts/surah-73-shape-map.png"
+type = "image"
+title = "Sūrah 73 shape map"
+description = "Phone screenshot of the Three parts ring and its three main sections."
+logical_id = "85ec0898-c3ba-4873-babc-f94938ca5756"
+content_hash = "sha256:bc0beeb1b708a069184295a6064fedf4ac4bd0b6e12b51e546a15d62bbf80b99"
+size = 43317
+mtime_ms = 1797222414756
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/85ec0898-c3ba-4873-babc-f94938ca5756/0cbf4feb-a2d8-4996-ab34-49107a0e067c"
+storage_version_token = "1797222482174234"
+content_type = "image/png"
+
+[[outputs]]
+id = "aXgIsSMnub48qVSvC9aFb"
+uri = "file://generated-artifacts/surah-73-inner-ring-ayah-20.png"
+type = "image"
+title = "Sūrah 73 inner ring for āyah 20"
+description = "Phone screenshot with the A′ inner structure selected and its seven-part Ring view open."
+logical_id = "feb1c9be-9358-4990-b4d7-78fa73f6326c"
+content_hash = "sha256:959e8943f33f111c8dfa70677e8a3a3ae9447286a52dda88d0e7764458c0126c"
+size = 76780
+mtime_ms = 1797222435060
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/feb1c9be-9358-4990-b4d7-78fa73f6326c/e8fa71c9-9664-42d2-913e-848b6c8c5eaa"
+storage_version_token = "1797222482751893"
+content_type = "image/png"
+
+[[outputs]]
+id = "p7ZKCLjzST7t4CmPcRp27"
+uri = "file://generated-artifacts/surah-73-connections.png"
+type = "image"
+title = "Sūrah 73 Connections"
+description = "Phone screenshot of the A and A′ connection sheet."
+logical_id = "24d7b79b-e996-473a-9f75-bb779ea700d2"
+content_hash = "sha256:40e268578103ecf9f80971f64e1975b4ec2f74a40dbdb0812079131c3c576be5"
+size = 79982
+mtime_ms = 1797222466168
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/24d7b79b-e996-473a-9f75-bb779ea700d2/cdefa0ed-12c1-49c8-a278-e0674f9b60a6"
+storage_version_token = "1797222483338197"
+content_type = "image/png"
+
+[[outputs]]
+id = "f9zk1v6ldz7pGDkfxb_ND"
+uri = "file://generated-artifacts/surah-72-shape-map-overview.png"
+type = "image"
+title = "Sūrah 72 shape map"
+description = "Phone screenshot showing the outer sections of the seventeen-part ring."
+logical_id = "0435dd43-0ec1-4a87-9f23-c80597a2a0de"
+content_hash = "sha256:0fd0509ea9708c7b8dd68aeae8f12b58fe6fd47b8465e5e368a2db4befb3e1e3"
+size = 78010
+mtime_ms = 1797223644775
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/0435dd43-0ec1-4a87-9f23-c80597a2a0de/a69dfc63-d9de-4ff7-932c-8f308bdeae5a"
+storage_version_token = "1797223664243805"
+content_type = "image/png"
+
+[[outputs]]
+id = "-HEh7hH7wGaKWkXCGRpu3"
+uri = "file://generated-artifacts/surah-72-shape-map-center.png"
+type = "image"
+title = "Sūrah 72 shape map · center"
+description = "Phone screenshot showing the inner half of the ring and its central I section."
+logical_id = "e9e20330-0727-4d58-955b-75b682efa9b1"
+content_hash = "sha256:546dd9185b0a0420dbc0e852eb08710185081807225c780259f363f0cb8691b6"
+size = 67215
+mtime_ms = 1797223645235
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/e9e20330-0727-4d58-955b-75b682efa9b1/1391b09f-7f11-430e-868f-94d49f762299"
+storage_version_token = "1797223664771202"
+content_type = "image/png"
+
+[[outputs]]
+id = "wUtuyEGGIly-1VB_QaR2d"
+uri = "file://generated-artifacts/surah-72-connections.png"
+type = "image"
+title = "Sūrah 72 Connections"
+description = "Phone screenshot of the G/G′ Remembrance connection sheet."
+logical_id = "ea1169a4-66e8-4813-bbdf-ac1df1816655"
+content_hash = "sha256:65e759b3c805abdfb2e53ebf9a7f6f0ae900ae436c63d71a01973f1111a89b60"
+size = 55074
+mtime_ms = 1797223646543
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/ea1169a4-66e8-4813-bbdf-ac1df1816655/afaeaa3f-dcbd-4bfe-82eb-a979ecb69222"
+storage_version_token = "1797223665329031"
+content_type = "image/png"
+
+[[outputs]]
+id = "jUUxsBqIsQakPcK_fL0Vk"
+uri = "file://generated-artifacts/surah-71-shape-map.png"
+type = "image"
+title = "Sūrah 71 shape map"
+description = "Phone screenshot of the six-part mirror map."
+logical_id = "133cbfdd-787a-4e34-ad1f-f5c46fc37308"
+content_hash = "sha256:4f1f53e05d7dda0277adb0e1dba47daf4919db37861d6c8bf85bdf6442074136"
+size = 46880
+mtime_ms = 1797224129215
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/133cbfdd-787a-4e34-ad1f-f5c46fc37308/a1257bd5-45ed-48fa-ad17-4450fe321ab9"
+storage_version_token = "1797224164428055"
+content_type = "image/png"
+
+[[outputs]]
+id = "6N8XeWVkoVIxkAx4RCocl"
+uri = "file://generated-artifacts/surah-71-inner-ring-a-prime.png"
+type = "image"
+title = "Sūrah 71 A′ inner ring"
+description = "Phone screenshot with the inner Ring inside A′ selected."
+logical_id = "267b2718-5d98-4059-a3bd-951ed6796373"
+content_hash = "sha256:75d5750f9a780806110149380b0913e239341f28056c130f5ec9fb4e731de90d"
+size = 75198
+mtime_ms = 1797224130467
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/267b2718-5d98-4059-a3bd-951ed6796373/4ef2793c-5781-40c6-a9e8-22612c8304dc"
+storage_version_token = "1797224165099093"
+content_type = "image/png"
+
+[[outputs]]
+id = "tsLmCaiUlUWLdseozzo3k"
+uri = "file://generated-artifacts/surah-71-connections.png"
+type = "image"
+title = "Sūrah 71 Connections"
+description = "Phone screenshot of the A/A′ punishment connection sheet."
+logical_id = "50b79e14-054d-42a3-91ef-1971c9282e1b"
+content_hash = "sha256:c66354d23ca19a59b6da0b0e2ab574aa54412a958184592a02a6a9ea8bd683c5"
+size = 89398
+mtime_ms = 1797224150499
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/50b79e14-054d-42a3-91ef-1971c9282e1b/d3465697-bb4a-447d-a351-7e193ac3a763"
+storage_version_token = "1797224165652064"
+content_type = "image/png"
+
+[[outputs]]
+id = "1ut8GgSYqr0wpGBaR-W1A"
+uri = "file://generated-artifacts/surah-70-shape-map.png"
+type = "image"
+title = "Sūrah 70 shape map · upper"
+description = "Phone screenshot of the upper portion of the ten-part mirror map."
+logical_id = "0954233e-358a-488a-a778-dc3b104272f0"
+content_hash = "sha256:79be4660c8f4b182c5c28ba2ba23117f7d39f7c7df3212a82bae61d958fa7646"
+size = 77662
+mtime_ms = 1797224326931
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/0954233e-358a-488a-a778-dc3b104272f0/6cbc79d1-7cc3-4329-a01b-6e8a55cfa5fa"
+storage_version_token = "1797224364699904"
+content_type = "image/png"
+
+[[outputs]]
+id = "6y1yLy_aaJJnkPUnr1R36"
+uri = "file://generated-artifacts/surah-70-shape-map-lower.png"
+type = "image"
+title = "Sūrah 70 shape map · lower"
+description = "Phone screenshot of the lower portion of the map, including the center pair."
+logical_id = "3ccd1c60-e3f3-4636-9dc0-da247bd7643a"
+content_hash = "sha256:e7a40ef4cfbd57585677a701ee3acafc0ac4228f975d60f93a8a7b0a06a5d3f4"
+size = 68931
+mtime_ms = 1797224348736
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/3ccd1c60-e3f3-4636-9dc0-da247bd7643a/9938b65a-b98d-4334-a17e-84a6a2067321"
+storage_version_token = "1797224365249121"
+content_type = "image/png"
+
+[[outputs]]
+id = "qm7S3JNjexl7dU7o5HlhW"
+uri = "file://generated-artifacts/surah-70-connections.png"
+type = "image"
+title = "Sūrah 70 Connections"
+description = "Phone screenshot of the A/A′ promised-Day connection sheet."
+logical_id = "a2d6daf4-74e1-4d67-abb7-2a441b3effa8"
+content_hash = "sha256:fdc4d0b4c93cd9fb9fb3a9ca823589e551f8e45cbfbd76cb66c03da3ffd18cf3"
+size = 91746
+mtime_ms = 1797224331279
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/a2d6daf4-74e1-4d67-abb7-2a441b3effa8/fecfa87e-3786-4b6c-a4df-c61cc237d4f2"
+storage_version_token = "1797224365784379"
+content_type = "image/png"
+
+[[outputs]]
+id = "DBiZBw47KIhBRwlmcGFeg"
+uri = "file://generated-artifacts/surah-68-nine-parts-shape-map.png"
+type = "image"
+title = "Sūrah 68 · Nine parts map"
+description = "Phone screenshot of the Nine parts ring map."
+logical_id = "a440804c-a619-4f8f-a2cf-95bf976afede"
+content_hash = "sha256:a78da147c18f4cf67d0479bc1d7946d8342370f588b48008118a4ecbbb636a7f"
+size = 74565
+mtime_ms = 1797225708515
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/a440804c-a619-4f8f-a2cf-95bf976afede/259f7ba9-023f-43b2-b17c-c9cf3fb34fda"
+storage_version_token = "1797225753648237"
+content_type = "image/png"
+
+[[outputs]]
+id = "nNAPGNQ3qt8_SKQUzdCez"
+uri = "file://generated-artifacts/surah-68-thirty-one-shape-map-top.png"
+type = "image"
+title = "Sūrah 68 · Thirty-one parts map (top)"
+description = "Phone screenshot showing the top of the Thirty-one parts ring map."
+logical_id = "a385dcfa-a42d-4daf-b965-6c7326139d55"
+content_hash = "sha256:2ebc10f6960fd84da5b60bf47ac3b01a62253c756c1f877cd0cec6734111f5b6"
+size = 68911
+mtime_ms = 1797225713431
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/a385dcfa-a42d-4daf-b965-6c7326139d55/dc75cfc0-eea2-4728-8d0f-04381e333a32"
+storage_version_token = "1797225754194239"
+content_type = "image/png"
+
+[[outputs]]
+id = "uUxTawYtZI87exH-XMqZ9"
+uri = "file://generated-artifacts/surah-68-thirty-one-shape-map-middle.png"
+type = "image"
+title = "Sūrah 68 · Thirty-one parts map (middle)"
+description = "Phone screenshot showing the middle of the Thirty-one parts ring map."
+logical_id = "9390e2ff-c98d-4e2b-bf0f-73e19a71a256"
+content_hash = "sha256:c086fb49aaaaa2ca32e583b383a36f81497ecd395aa0f5991773cb3b6591fd74"
+size = 70472
+mtime_ms = 1797225735183
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/9390e2ff-c98d-4e2b-bf0f-73e19a71a256/eaeb101b-4a88-41b1-b67a-06a58d2400a7"
+storage_version_token = "1797225754764517"
+content_type = "image/png"
+
+[[outputs]]
+id = "nvKmkGvmGPW5pO2-qwmTq"
+uri = "file://generated-artifacts/surah-68-thirty-one-shape-map-bottom.png"
+type = "image"
+title = "Sūrah 68 · Thirty-one parts map (bottom)"
+description = "Phone screenshot showing the bottom of the Thirty-one parts ring map."
+logical_id = "f0359ce2-6e4d-4162-8aa3-126a90b64f21"
+content_hash = "sha256:704b51d5d71a9b4d45847178ee96df033c89e07166fb17ae134f88aa9a296bde"
+size = 68967
+mtime_ms = 1797225713931
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/f0359ce2-6e4d-4162-8aa3-126a90b64f21/ab9cdf38-bf1b-49df-b1ae-09f7674be4ee"
+storage_version_token = "1797225755324497"
+content_type = "image/png"
+
+[[outputs]]
+id = "4h_1CC8RSw5D0jjyx6XB4"
+uri = "file://generated-artifacts/surah-68-connections.png"
+type = "image"
+title = "Sūrah 68 · Connections"
+description = "Phone screenshot of the A/A′ connection sheet."
+logical_id = "5dbc8010-39c2-46cf-963e-d5b61e7b9302"
+content_hash = "sha256:91a3a36121b88876cb11b543fd173b9832d2f2cbb968b14f1956315d34a2d91d"
+size = 93332
+mtime_ms = 1797225718051
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/5dbc8010-39c2-46cf-963e-d5b61e7b9302/ccda6eb6-cea1-45d4-ad9e-c408f49b4839"
+storage_version_token = "1797225755898693"
+content_type = "image/png"
+
+[[outputs]]
+id = "e61w0pLOHhXcwai4wwTIk"
+uri = "file://generated-artifacts/surah-67-shape-map.png"
+type = "image"
+title = "Sūrah 67 · Shape map"
+description = "Phone screenshot of the Six parts mirror map."
+logical_id = "170bae38-c8bd-474f-ad63-ab6bda362473"
+content_hash = "sha256:cc5da036d471742f7e328707283787b0ade7122d8c1a18c54d1c485c4b0fbec1"
+size = 47296
+mtime_ms = 1797225987595
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/170bae38-c8bd-474f-ad63-ab6bda362473/cbf4e123-42f8-4da2-aec1-3f27671b07e8"
+storage_version_token = "1797226003900910"
+content_type = "image/png"
+
+[[outputs]]
+id = "ZBOiGSu_ItU1qVJUV5_XX"
+uri = "file://generated-artifacts/surah-67-connections.png"
+type = "image"
+title = "Sūrah 67 · Connections"
+description = "Phone screenshot of the A/A′ power and weakness connection sheet."
+logical_id = "c6cf5ffe-281b-4f27-8585-2a8acb3bd85a"
+content_hash = "sha256:888726060b4af6d532ead7c84115f0d62a56ef8102ba62002e75852d46a24ccd"
+size = 100912
+mtime_ms = 1797225991535
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/c6cf5ffe-281b-4f27-8585-2a8acb3bd85a/5a334ff9-2b7c-4e47-a10c-f2e4a8947e3c"
+storage_version_token = "1797226004432505"
+content_type = "image/png"
+
+[[outputs]]
+id = "cyEaSFlLpauOxlCTexOkr"
+uri = "file://generated-artifacts/home-surah-list-all.png"
+type = "image"
+title = "Home sūrah list · All"
+description = "Phone screenshot with All selected; shows structure badges and the corrected Āl ʿImrān name."
+logical_id = "71400eab-6cb8-4b25-9379-bca5c6cba2cc"
+content_hash = "sha256:1364815f02919e1d4e2bff47ae5aed72738ed5da440d09671aef056ba9a5ac78"
+size = 59378
+mtime_ms = 1797226223271
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/71400eab-6cb8-4b25-9379-bca5c6cba2cc/10fd47f4-f03f-4c1b-845a-af9bb1c2890e"
+storage_version_token = "1797226246605111"
+content_type = "image/png"
+
+[[outputs]]
+id = "m2uHwCxpSCh0FC2s3ht9q"
+uri = "file://generated-artifacts/home-surah-list-with-structures.png"
+type = "image"
+title = "Home sūrah list · With structures"
+description = "Phone screenshot with the structure-only filter selected."
+logical_id = "119608c1-23fb-4741-8da8-38499b1bcf00"
+content_hash = "sha256:70c8d563e730d0cd249c22dc7e98fb51d884dc819ca4b471337a3256bfe55440"
+size = 61668
+mtime_ms = 1797226223811
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/119608c1-23fb-4741-8da8-38499b1bcf00/0866d0d5-2b75-4c29-b7c1-b8179aaa0263"
+storage_version_token = "1797226247191971"
+content_type = "image/png"
+
+[[outputs]]
+id = "WIFG89o7XLbpymrqDuWf3"
+uri = "file://generated-artifacts/surah-66-page-phone.png"
+type = "image"
+title = "Sūrah 66 page · phone"
+description = "Phone screenshot of the at-Taḥrīm page showing its mirror map and reading."
+logical_id = "62cd132e-5df5-4518-af81-efb95b1a5367"
+content_hash = "sha256:c9c7bba53f44c76a567e56ee9be0b430af5bc4df165bf24fcba9726c60bf8186"
+size = 95209
+mtime_ms = 1797226980179
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/62cd132e-5df5-4518-af81-efb95b1a5367/4cd62bb5-9f31-4a30-a071-f733ffaeb465"
+storage_version_token = "1797226996770773"
+content_type = "image/png"
+
+[[outputs]]
+id = "as8_ZYd4G1mKcvSNevEC5"
+uri = "file://generated-artifacts/surah-66-share.png"
+type = "image"
+title = "Sūrah 66 share image"
+description = "Generated share image for the Eight parts reading."
+logical_id = "02d44a7e-b9f7-480a-804f-1e418839d014"
+content_hash = "sha256:0f4d40043e3c97267683f44ce6c7df57e78d817e9f16ee2eb31020b5c3ae2725"
+size = 144585
+mtime_ms = 1797226962363
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/02d44a7e-b9f7-480a-804f-1e418839d014/fc15611f-5e32-4e5f-a59e-4369a6e5ec7a"
+storage_version_token = "1797226997366962"
+content_type = "image/png"
+
+[[outputs]]
+id = "5M5EY0-_yjDGpGQjwBuNL"
+uri = "file://generated-artifacts/surah-65-page-phone.png"
+type = "image"
+title = "aṭ-Ṭalāq page · phone"
+description = "Phone screenshot of the new sūrah page and main parallel structure."
+logical_id = "581d6c69-a89f-4022-9888-781fcafd4400"
+content_hash = "sha256:1ed715de1131dec6d82e1ba1845f856779b499def9a230763f0e9332ebc6759a"
+size = 88569
+mtime_ms = 1797228281603
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/581d6c69-a89f-4022-9888-781fcafd4400/2160221d-bc84-4aa3-b651-03e61e260c18"
+storage_version_token = "1797228392640778"
+content_type = "image/png"
+
+[[outputs]]
+id = "y-6cGR4eRLmI5WIty2Tkp"
+uri = "file://generated-artifacts/surah-65-inner-D-prime-phone.png"
+type = "image"
+title = "D′ inner structure · overview"
+description = "Phone screenshot of the Six parts inner parallel view inside D′."
+logical_id = "436c239c-1c56-4935-95bd-67bb30bde798"
+content_hash = "sha256:ed8bb08b2589462cafb99cf1fa52c8f1ed2a62d37bc9a5914b06042c1ad1496a"
+size = 93781
+mtime_ms = 1797228285603
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/436c239c-1c56-4935-95bd-67bb30bde798/ca4aedd3-0e70-46d9-82b8-821a1af12cfa"
+storage_version_token = "1797228393201115"
+content_type = "image/png"
+
+[[outputs]]
+id = "D1aS65pRto3tyk0KI2nhm"
+uri = "file://generated-artifacts/surah-65-inner-D-prime-parts-lower-phone.png"
+type = "image"
+title = "D′ inner structure · more parts"
+description = "Phone screenshot showing later parts of the Six parts inner view."
+logical_id = "26b8db87-f814-482b-bf27-545696ae21ad"
+content_hash = "sha256:dee40876f6d5fd78fb26a32e428403f56fe5e1a46c1ee3de68300c273decea96"
+size = 82349
+mtime_ms = 1797228369447
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/26b8db87-f814-482b-bf27-545696ae21ad/5b78deec-eed4-4148-8cff-c896e6a6dc39"
+storage_version_token = "1797228393764699"
+content_type = "image/png"
+
+[[outputs]]
+id = "AN-t2wHPVe7Ny_1IRjqU5"
+uri = "file://generated-artifacts/surah-65-inner-E-prime-parts-phone.png"
+type = "image"
+title = "E′ inner structure"
+description = "Phone screenshot of the Three parts inner ring inside E′."
+logical_id = "9ebed529-3799-4839-bcf5-a37152fde453"
+content_hash = "sha256:2f177a9b630ada367597ac09ec6728cf227078267070416b69526e554d4a4e3b"
+size = 79015
+mtime_ms = 1797228350763
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/9ebed529-3799-4839-bcf5-a37152fde453/31805464-fb98-41aa-9461-25c2d9365bb9"
+storage_version_token = "1797228394311295"
+content_type = "image/png"
+
+[[outputs]]
+id = "GZYh4n1WioG6kqnYvmXKa"
+uri = "file://generated-artifacts/surah-65-share.png"
+type = "image"
+title = "aṭ-Ṭalāq share image"
+description = "Generated share image for the Ten parts main reading."
+logical_id = "1015eefb-c328-4a3e-8a8f-3870652fd12c"
+content_hash = "sha256:5a99cb1a78781dba09ef11c528f6a4466a50b913e03bdbd809c266e704160ae8"
+size = 132275
+mtime_ms = 1797228254459
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/1015eefb-c328-4a3e-8a8f-3870652fd12c/8fdbb452-9241-4151-904b-4ed4834b6f9a"
+storage_version_token = "1797228394993545"
+content_type = "image/png"
+
+[[outputs]]
+id = "gAkb1bkYoHjJq5Wwdu7vP"
+uri = "file://generated-artifacts/surah-64-page-phone.png"
+type = "image"
+title = "at-Taghābun page · phone"
+description = "Phone screenshot of the new Sūrah 64 page with its ten-part mirror map."
+logical_id = "c2af3937-cb22-42cf-9341-04f0fda0d1b2"
+content_hash = "sha256:cec126918a5747cbfe29e82a71d3a827cfc936930c8be10683f0879f75d00da8"
+size = 84697
+mtime_ms = 1797228763207
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/c2af3937-cb22-42cf-9341-04f0fda0d1b2/30df90a2-7074-484c-93ba-75cea4d10cf3"
+storage_version_token = "1797228781242967"
+content_type = "image/png"
+
+[[outputs]]
+id = "rD6_9mkpdXBxivZItBIDN"
+uri = "file://generated-artifacts/surah-64-share.png"
+type = "image"
+title = "at-Taghābun share image"
+description = "Generated 1080 × 1350 share image for the ten-part mirror reading."
+logical_id = "90a1e7d4-cd90-421d-b071-bbc6ba2b99df"
+content_hash = "sha256:52e2e9a720da238bd7fc32365a4129c0b69a0472808f0a39e9bc9767bcbb7700"
+size = 131701
+mtime_ms = 1797228743117
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/90a1e7d4-cd90-421d-b071-bbc6ba2b99df/454dec1a-2af2-4214-a656-2c91e9508f12"
+storage_version_token = "1797228781808101"
+content_type = "image/png"
+
+[[outputs]]
+id = "jcd_fRBqPnBU9q8F3HgdY"
+uri = "file://generated-artifacts/surah-61-eight-parts-page-phone.png"
+type = "image"
+title = "aṣ-Ṣaff · Eight parts page"
+description = "Phone screenshot of Sūrah 61 with the Eight parts parallel reading selected."
+logical_id = "4d820265-288b-47b8-a061-f5e82065641f"
+content_hash = "sha256:2bcfeb9987df6eeff831e81b3884b07fff4fece7ee1ec98c6367c701189bb629"
+size = 89508
+mtime_ms = 1797231665575
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/4d820265-288b-47b8-a061-f5e82065641f/49250e47-5885-4195-b51c-b49a0ba9dbdf"
+storage_version_token = "1797231790492300"
+content_type = "image/png"
+
+[[outputs]]
+id = "zLXqHIi7lTKAVFA8YwXPJ"
+uri = "file://generated-artifacts/surah-61-five-parts-page-phone.png"
+type = "image"
+title = "aṣ-Ṣaff · Five parts page"
+description = "Phone screenshot of Sūrah 61 with the Five parts ring reading selected."
+logical_id = "bdb7c649-a7f1-495c-8942-713a023b3458"
+content_hash = "sha256:8f396aef4fddd9eaa7c53f62267b07fa0a27ad58d814ec59c501c5392421cfd2"
+size = 86816
+mtime_ms = 1797231669639
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/bdb7c649-a7f1-495c-8942-713a023b3458/05eea893-e0cc-42a7-b52d-aceb9164549b"
+storage_version_token = "1797231791109251"
+content_type = "image/png"
+
+[[outputs]]
+id = "vlfbI_H6WiOj5dZBu2U1G"
+uri = "file://generated-artifacts/surah-61-eight-parts-share.png"
+type = "image"
+title = "aṣ-Ṣaff · Eight parts share image"
+description = "1080 × 1350 share image for the Eight parts parallel reading."
+logical_id = "2c62b907-3160-468b-a8b4-96c60b92a6fa"
+content_hash = "sha256:75108cf1c2cf16eba454166b562b3a40995f13af221302c1e810035b026e11e6"
+size = 119823
+mtime_ms = 1797231645268
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/2c62b907-3160-468b-a8b4-96c60b92a6fa/1fb48dce-ed6a-43c6-b848-e6927ce34199"
+storage_version_token = "1797231791678229"
+content_type = "image/png"
+
+[[outputs]]
+id = "C540EqIUrSE4LTmzBAKdC"
+uri = "file://generated-artifacts/surah-61-five-parts-share.png"
+type = "image"
+title = "aṣ-Ṣaff · Five parts share image"
+description = "1080 × 1350 share image for the Five parts ring reading."
+logical_id = "ce412b66-e615-44a2-80f1-9eddafc8234b"
+content_hash = "sha256:7b06f319787e9a1ec378130d282a133c69d6688ae0c2581542c79480f0d142fe"
+size = 97672
+mtime_ms = 1797231645383
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/ce412b66-e615-44a2-80f1-9eddafc8234b/a9ad5122-a704-4faf-891e-3df13af8d747"
+storage_version_token = "1797231792257729"
+content_type = "image/png"
+
+[[outputs]]
+id = "D7bSejodkDq-rrAVl9tlL"
+uri = "file://generated-artifacts/surah-59-page-phone.png"
+type = "image"
+title = "al-Ḥashr page · phone"
+description = "Phone screenshot of the Sūrah 59 page with its eight-part mirror map."
+logical_id = "f63c325e-baaf-4549-b8e3-eff9fe5bf7a4"
+content_hash = "sha256:723259e55f09574c217fe6cbe18edeca0c1cd5b18c523242f2190de547c82d98"
+size = 74338
+mtime_ms = 1797235558294
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/f63c325e-baaf-4549-b8e3-eff9fe5bf7a4/d381f414-fb1e-487f-a17e-a2c5af573287"
+storage_version_token = "1797235574432834"
+content_type = "image/png"
+
+[[outputs]]
+id = "ukfn17c5Y2FgHljFDICrS"
+uri = "file://generated-artifacts/surah-59-share.png"
+type = "image"
+title = "al-Ḥashr share image"
+description = "1080 × 1350 share image for the eight-part mirror reading."
+logical_id = "c59e978b-7ed5-448d-9b7f-ad1d9e052a14"
+content_hash = "sha256:7f946a560d01318490e7561878161f8a9962e0ddc9bd682551377b5d403aac01"
+size = 138418
+mtime_ms = 1797235538052
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cad97a67-ae07-4641-a05b-703b054691b7/c59e978b-7ed5-448d-9b7f-ad1d9e052a14/6ff6c508-72cc-42a2-b404-0bf4e20b4f47"
+storage_version_token = "1797235574990730"
+content_type = "image/png"

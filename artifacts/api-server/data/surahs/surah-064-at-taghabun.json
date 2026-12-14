@@ -1,0 +1,150 @@
+{
+  "surah": 64,
+  "name": "at-Taghābun",
+  "englishName": "Mutual Loss and Gain",
+  "arabicName": "التغابن",
+  "ayahCount": 18,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 63,
+      "name": "al-Munāfiqūn"
+    },
+    "next": {
+      "surah": 65,
+      "name": "aṭ-Ṭalāq"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "ten-parts",
+      "label": "Ten parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Allah",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Warning through disbelievers denying guidance",
+          "from": 5,
+          "to": 7
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Believe!",
+          "from": 8,
+          "to": 8
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Calamity on the Day of Judgment",
+          "from": 9,
+          "to": 9,
+          "words": [
+            1,
+            7
+          ]
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Reward of belief",
+          "from": 9,
+          "to": 9,
+          "words": [
+            8,
+            27
+          ],
+          "enStartsAt": "And whoever believes in Allāh"
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Consequences of disbelief",
+          "from": 10,
+          "to": 10
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Calamity in this life",
+          "from": 11,
+          "to": 11,
+          "words": [
+            1,
+            7
+          ]
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Belief",
+          "from": 11,
+          "to": 13,
+          "startWord": 8,
+          "enStartsAt": "And whoever believes in Allāh"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Beware the warnings to be guided",
+          "from": 14,
+          "to": 17,
+          "endWord": 9
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Allah",
+          "from": 17,
+          "to": 18,
+          "startWord": 10,
+          "enStartsAt": "And Allāh is [most] Appreciative"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "Allah's praise",
+          "paragraphs": [
+            "The *sūrah* begins and concludes singing Allah's praises. The beginning speaks of Allah being praised by everything in the heavens and the earth, while also owning everything and anything therein. He created us, He fashioned us, and He knows all. Similarly, the ending also describes Allah to us. He is Thankful, Forbearing, the Knower of the unseen and seen, the One who is never overcome, and the Wise."
+          ]
+        },
+        "B": {
+          "heading": "Warnings",
+          "paragraphs": [
+            "This section begins by warning us through the example of the past disbelievers. They rejected guidance, spoke arrogantly, and denied resurrection. In the same vein as the previous section, Allah actively warns the believers of current trials. If we beware the potential bad that could come out of a spouse, children, and wealth, we can achieve guidance."
+          ]
+        },
+        "C": {
+          "heading": "What belief is",
+          "paragraphs": [
+            "At first, we are simply commanded to \"believe in Allāh and His Messenger and the light which We have sent down.\" The corresponding section gives us more insight into what belief actually is. Whoever believes in Allah, He will guide his heart (which is where the Quran rests). We should obey Allah and His Messenger, because turning away is only to our own detriment. And, there is no deity but Allah, and we should place our full reliance on Him."
+          ]
+        },
+        "D": {
+          "heading": "Calamity in both lives",
+          "paragraphs": [
+            "On the Day of Judgment Allah will gather us all and begin our accounting. And within that accounting is the possibility of gaining others' good or bad deeds. This Day of Mutual Gain and Loss will be a calamity for those who assumed they were safe, but end up exchanging all their good deeds for others' bad deeds. Likewise, we go through calamities in this life as well, but Allah teaches us that the source of said disaster that strikes us is in fact Him. He's in total control of our affairs in both this and the next life, so it's up to us to prepare accordingly."
+          ]
+        },
+        "E": {
+          "heading": "Belief and disbelief",
+          "paragraphs": [
+            "It appears the *sūrah* centers on the juxtaposition between belief and disbelief. Specifically, there is a comparison between the reward of belief versus the consequences of disbelief. Believers will have their sins forgiven and they will be entered into gardens underneath which rivers flow for eternity. Disbelievers are given the opposite. They will be regarded as companions of the Fire, residing there forever."
+          ]
+        }
+      }
+    }
+  ]
+}
