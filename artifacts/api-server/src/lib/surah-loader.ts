@@ -168,15 +168,23 @@ function readAllSurahFiles(): SurahFileData[] {
   return surahs.sort((a, b) => a.surah - b.surah);
 }
 
-export function listAvailableSurahs(): SurahSummaryData[] {
-  return readAllSurahFiles().map((item) => ({
-    surah: item.surah,
-    name: item.name,
-    englishName: item.englishName,
-    arabicName: item.arabicName,
-    ayahCount: item.ayahCount,
-    revelation: item.revelation,
-  }));
+export function listAvailableSurahs(
+  catalog: SurahSummaryData[] = [],
+): SurahSummaryData[] {
+  const bySurah = new Map<number, SurahSummaryData>(
+    catalog.map((item) => [item.surah, item]),
+  );
+  for (const item of readAllSurahFiles()) {
+    bySurah.set(item.surah, {
+      surah: item.surah,
+      name: item.name,
+      englishName: item.englishName,
+      arabicName: item.arabicName,
+      ayahCount: item.ayahCount,
+      revelation: item.revelation,
+    });
+  }
+  return [...bySurah.values()].sort((a, b) => a.surah - b.surah);
 }
 
 export function loadSurahData(surahNumber: number): SurahFileData | null {

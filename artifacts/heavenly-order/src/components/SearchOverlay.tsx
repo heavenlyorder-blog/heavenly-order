@@ -124,13 +124,24 @@ export function SearchOverlay() {
         (s) => parsedRef.ayah >= s.from && parsedRef.ayah <= s.to,
       );
       if (sec) {
+        const surahName = getSurahMeta(onSite.surah)?.name ?? onSite.name;
         refIn = {
           surah: onSite.surah,
           ayah: parsedRef.ayah,
           lab: sec.label,
           pair: sec.pair ?? sec.label,
-          head: `Go to ${onSite.name} ${onSite.surah}:${parsedRef.ayah}`,
+          head: `Go to ${surahName} ${onSite.surah}:${parsedRef.ayah}`,
           sub: `${sec.label} · ${sec.title}`,
+        };
+      } else if (onSite.readings.length === 0) {
+        const surahName = getSurahMeta(onSite.surah)?.name ?? onSite.name;
+        refIn = {
+          surah: onSite.surah,
+          ayah: parsedRef.ayah,
+          lab: "Quran",
+          pair: "A",
+          head: `Go to ${surahName} ${onSite.surah}:${parsedRef.ayah}`,
+          sub: "Read this āyah on Heavenly Order",
         };
       }
     }
@@ -435,7 +446,9 @@ export function SearchOverlay() {
                 {localResults.length === 1 ? "result" : "results"}
               </h2>
               {localResults.map((hit) => {
-                const pc = pairColor(hit.sectionPair, dark);
+                const pc = pairColor(hit.sectionPair || "A", dark);
+                const hasSection = Boolean(hit.sectionLabel);
+                const surahName = getSurahMeta(hit.surah)?.name ?? hit.surahName;
                 return (
                   <button
                     key={`${hit.surah}:${hit.ayah}`}
@@ -449,20 +462,23 @@ export function SearchOverlay() {
                     }}
                   >
                     <span className="flex items-center gap-2 flex-wrap">
-                      <span
-                        className="flex-none font-sans text-[11px] font-semibold rounded-[4px] px-1.5 py-[2px]"
-                        style={{
-                          color: "var(--ho-on-accent)",
-                          background: pc.color,
-                        }}
-                      >
-                        {hit.sectionLabel}
-                      </span>
+                      {hasSection && (
+                        <span
+                          className="flex-none font-sans text-[11px] font-semibold rounded-[4px] px-1.5 py-[2px]"
+                          style={{
+                            color: "var(--ho-on-accent)",
+                            background: pc.color,
+                          }}
+                        >
+                          {hit.sectionLabel}
+                        </span>
+                      )}
                       <span
                         className="font-sans text-[12px] font-semibold"
                         style={{ color: "var(--ho-muted)" }}
                       >
-                        {hit.ref} · {hit.sectionTitle}
+                        {surahName} {hit.surah}:{hit.ayah}
+                        {hit.sectionTitle ? ` · ${hit.sectionTitle}` : ""}
                       </span>
                     </span>
                     <span

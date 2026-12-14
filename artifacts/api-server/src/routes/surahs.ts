@@ -7,13 +7,25 @@ import {
   ListSurahsResponse,
 } from "@workspace/api-zod";
 import { listAvailableSurahs, loadSurahData } from "../lib/surah-loader";
-import { fetchSurahAudio, fetchSurahVerses } from "../lib/quran-foundation";
+import {
+  fetchSurahAudio,
+  fetchSurahChapterMetadata,
+  fetchSurahVerses,
+} from "../lib/quran-foundation";
 
 const router: IRouter = Router();
 
-router.get("/surahs", (_req, res): void => {
-  const surahs = listAvailableSurahs();
-  res.json(ListSurahsResponse.parse(surahs));
+router.get("/surahs", async (req, res): Promise<void> => {
+  try {
+    const catalog = await fetchSurahChapterMetadata();
+    const surahs = listAvailableSurahs(catalog);
+    res.json(ListSurahsResponse.parse(surahs));
+  } catch (err) {
+    req.log.error({ err }, "Failed to load Quran Foundation chapter catalog");
+    res.status(502).json({
+      error: "Could not load the sūrah list right now. Please try again shortly.",
+    });
+  }
 });
 
 router.get("/surahs/:surahNumber", async (req, res): Promise<void> => {
@@ -24,27 +36,40 @@ router.get("/surahs/:surahNumber", async (req, res): Promise<void> => {
   }
 
   const { surahNumber } = parsedParams.data;
-  const surahData = loadSurahData(surahNumber);
-
-  if (!surahData) {
-    res.status(404).json({ error: `Sūrah ${surahNumber} is not available yet.` });
-    return;
-  }
-
   try {
+    const chapterCatalog = await fetchSurahChapterMetadata();
+    const summaries = listAvailableSurahs(chapterCatalog);
+    const summaryIndex = summaries.findIndex(
+      (item) => item.surah === surahNumber,
+    );
+    const summary = summaries[summaryIndex];
+    if (!summary) {
+      res.status(404).json({ error: `Sūrah ${surahNumber} was not found.` });
+      return;
+    }
+
+    const surahData = loadSurahData(surahNumber);
+    const previous = summaryIndex > 0 ? summaries[summaryIndex - 1] : null;
+    const next =
+      summaryIndex < summaries.length - 1
+        ? summaries[summaryIndex + 1]
+        : null;
     const ayahs = await fetchSurahVerses(surahNumber);
 
     const payload = {
-      surah: surahData.surah,
-      name: surahData.name,
-      englishName: surahData.englishName,
-      arabicName: surahData.arabicName,
-      ayahCount: surahData.ayahCount,
-      revelation: surahData.revelation,
-      preface: surahData.preface ?? null,
-      coherence: surahData.coherence ?? null,
-      neighbors: surahData.neighbors,
-      readings: surahData.readings.map((reading) => ({
+      surah: summary.surah,
+      name: summary.name,
+      englishName: summary.englishName,
+      arabicName: summary.arabicName,
+      ayahCount: summary.ayahCount,
+      revelation: summary.revelation,
+      preface: surahData?.preface ?? null,
+      coherence: surahData?.coherence ?? null,
+      neighbors: {
+        previous: previous ? { surah: previous.surah, name: previous.name } : null,
+        next: next ? { surah: next.surah, name: next.name } : null,
+      },
+      readings: (surahData?.readings ?? []).map((reading) => ({
         id: reading.id,
         label: reading.label,
         shape: reading.shape,

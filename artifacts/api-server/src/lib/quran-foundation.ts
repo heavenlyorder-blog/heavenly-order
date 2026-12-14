@@ -45,6 +45,28 @@ interface QfVerseResponse {
   };
 }
 
+interface QfChapterListResponse {
+  chapters?: Array<{
+    id: number;
+    revelation_place: string;
+    name_complex: string;
+    name_arabic: string;
+    verses_count: number;
+    translated_name?: {
+      name?: string;
+    };
+  }>;
+}
+
+export interface SurahChapterMetadata {
+  surah: number;
+  name: string;
+  englishName: string;
+  arabicName: string;
+  ayahCount: number;
+  revelation: string;
+}
+
 export interface LiveAyahWord {
   position: number;
   text: string;
@@ -95,6 +117,10 @@ export const AVAILABLE_RECITERS: ReciterInfo[] = [
 
 let cachedToken: CachedToken | null = null;
 let cachedSearchToken: CachedToken | null = null;
+let cachedChapterMetadata: {
+  chapters: SurahChapterMetadata[];
+  expiresAtMs: number;
+} | null = null;
 let preferredScope: string =
   "content.quran.read content.translations.read content.audio.read";
 
@@ -232,6 +258,80 @@ async function getAccessToken(forceRefresh = false): Promise<string> {
   };
 
   return cachedToken.accessToken;
+}
+
+export async function fetchSurahChapterMetadata(
+  allowTokenRetry = true,
+): Promise<SurahChapterMetadata[]> {
+  if (cachedChapterMetadata && cachedChapterMetadata.expiresAtMs > Date.now()) {
+    return cachedChapterMetadata.chapters;
+  }
+
+  const { apiBaseUrl } = getEnvConfig();
+  const { clientId } = getCredentials();
+  const accessToken = await getAccessToken(false);
+  const url = new URL(`${apiBaseUrl}/content/api/v4/chapters`);
+  url.searchParams.set("language", "en");
+
+  const response = await fetchWithRateLimitRetry(url.toString(), {
+    method: "GET",
+    headers: {
+      "x-auth-token": accessToken,
+      "x-client-id": clientId,
+      Accept: "application/json",
+    },
+  });
+
+  if (response.status === 401 && allowTokenRetry) {
+    logger.info("Quran Foundation chapters API returned 401; refreshing token once");
+    cachedToken = null;
+    await getAccessToken(true);
+    return fetchSurahChapterMetadata(false);
+  }
+
+  if (!response.ok) {
+    const errorText = await response.text();
+    throw new Error(
+      `Quran Foundation chapters request failed (${response.status}): ${errorText.slice(0, 200)}`,
+    );
+  }
+
+  const payload = (await response.json()) as QfChapterListResponse;
+  const chapters = (payload.chapters ?? [])
+    .filter(
+      (chapter) =>
+        Number.isInteger(chapter.id) &&
+        chapter.id >= 1 &&
+        chapter.id <= 114 &&
+        typeof chapter.name_complex === "string" &&
+        typeof chapter.name_arabic === "string" &&
+        Number.isInteger(chapter.verses_count) &&
+        typeof chapter.translated_name?.name === "string",
+    )
+    .map((chapter) => ({
+      surah: chapter.id,
+      name: chapter.name_complex.normalize("NFC"),
+      englishName: chapter.translated_name!.name!.normalize("NFC"),
+      arabicName: chapter.name_arabic.normalize("NFC"),
+      ayahCount: chapter.verses_count,
+      revelation:
+        chapter.revelation_place.toLowerCase() === "makkah"
+          ? "Makkan"
+          : "Medinan",
+    }))
+    .sort((a, b) => a.surah - b.surah);
+
+  if (chapters.length !== 114) {
+    throw new Error(
+      `Quran Foundation chapter list returned ${chapters.length} of 114 chapters.`,
+    );
+  }
+
+  cachedChapterMetadata = {
+    chapters,
+    expiresAtMs: Date.now() + 6 * 60 * 60 * 1000,
+  };
+  return chapters;
 }
 
 function cleanTranslationText(raw: string): string {

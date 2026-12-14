@@ -17,7 +17,8 @@ const MODE_OPTIONS: Array<{ value: TextMode; label: string }> = [
 interface DesktopSidebarProps {
   width: number;
   data: SurahDetail;
-  reading: SurahReading;
+  displayName: string;
+  reading: SurahReading | null;
   currentIndex: number;
   activeSheetPair: string | null;
   dark: boolean;
@@ -34,6 +35,7 @@ interface DesktopSidebarProps {
 export function DesktopSidebar({
   width,
   data,
+  displayName,
   reading,
   currentIndex,
   activeSheetPair,
@@ -47,9 +49,9 @@ export function DesktopSidebar({
   onSwitchReading,
   onChangeMode,
 }: DesktopSidebarProps) {
-  const sections = reading.sections;
-  const shapeRows = buildShapeRows(reading);
-  const isParallel = isParallelReading(reading);
+  const sections = reading?.sections ?? [];
+  const shapeRows = reading ? buildShapeRows(reading) : [];
+  const isParallel = reading ? isParallelReading(reading) : false;
 
   const compact = width < 340;
 
@@ -138,7 +140,7 @@ export function DesktopSidebar({
               className="mt-[6px] mb-[2px] font-serif text-[32px] xl:text-[34px] font-medium leading-[1.05]"
               data-testid="text-surah-name"
             >
-              Sūrat {data.name}
+              Sūrat {displayName}
             </h1>
             <p
               className="m-0 font-serif italic text-[17px]"
@@ -156,7 +158,8 @@ export function DesktopSidebar({
           </p>
         </section>
 
-        {/* The shape card */}
+        {/* Structure controls appear only when a structure file exists. */}
+        {reading && (
         <section
           className={`rounded-[14px] flex flex-col gap-[7px] ${
             compact ? "p-2.5" : "p-[14px]"
@@ -302,6 +305,7 @@ export function DesktopSidebar({
             </p>
           )}
         </section>
+        )}
 
         {/* Show: Translation / Arabic / Both */}
         <div className="flex flex-col gap-2">

@@ -1,6 +1,7 @@
 import { Router, type IRouter } from "express";
 import {
   fetchSurahVerses,
+  fetchSurahChapterMetadata,
   searchQuranContent,
   type LiveAyahText,
 } from "../lib/quran-foundation";
@@ -198,30 +199,36 @@ function highlightQueryInText(
 
 // Lightweight catalog of on-site sūrahs & their section ranges (no Quran text)
 // so client-side āyah reference navigation works instantaneously on every page.
-router.get("/search/catalog", (_req, res): void => {
-  const summaries = listAvailableSurahs();
-  const surahs = summaries
-    .map((s) => loadSurahData(s.surah))
-    .filter((d): d is NonNullable<typeof d> => d !== null)
-    .map((d) => ({
-      surah: d.surah,
-      name: d.name,
-      englishName: d.englishName,
-      ayahCount: d.ayahCount,
-      readings: d.readings.map((r) => ({
-        id: r.id,
-        label: r.label,
-        sections: r.sections.map((sec) => ({
-          label: sec.label,
-          pair: sec.pair,
-          title: sec.title,
-          from: sec.from,
-          to: sec.to,
+router.get("/search/catalog", async (req, res): Promise<void> => {
+  try {
+    const metadata = await fetchSurahChapterMetadata();
+    const surahs = listAvailableSurahs(metadata).map((summary) => {
+      const data = loadSurahData(summary.surah);
+      return {
+        surah: summary.surah,
+        name: summary.name,
+        englishName: summary.englishName,
+        ayahCount: summary.ayahCount,
+        readings: (data?.readings ?? []).map((reading) => ({
+          id: reading.id,
+          label: reading.label,
+          sections: reading.sections.map((section) => ({
+            label: section.label,
+            pair: section.pair,
+            title: section.title,
+            from: section.from,
+            to: section.to,
+          })),
         })),
-      })),
-    }));
-
-  res.json({ surahs });
+      };
+    });
+    res.json({ surahs });
+  } catch (err) {
+    req.log.error({ err }, "Failed to load sūrah search catalog");
+    res.status(502).json({
+      error: "Could not load the sūrah list right now. Please try again shortly.",
+    });
+  }
 });
 
 // POST /api/search — uses POST body so search terms never appear in URLs or logs.
@@ -242,20 +249,14 @@ router.post("/search", async (req, res): Promise<void> => {
 
   const isArabicQuery = containsArabic(rawQuery);
   const normArabicQuery = isArabicQuery ? normalizeArabic(rawQuery) : "";
-  const available = listAvailableSurahs();
-  const onSiteNumbers = new Set(available.map((s) => s.surah));
   const lowerQuery = rawQuery.toLowerCase();
 
   try {
-    const [rawQfHits, ...onSiteVerseLists] = await Promise.all([
-      searchQuranContent(rawQuery, 30),
-      ...available.map((s) =>
-        getOnSiteSurahVerses(s.surah).then((ayahs) => ({
-          surah: s.surah,
-          ayahs,
-        })),
-      ),
-    ]);
+    const metadata = await fetchSurahChapterMetadata();
+    const available = listAvailableSurahs(metadata);
+    const availableByNumber = new Map(available.map((item) => [item.surah, item]));
+    const onSiteNumbers = new Set(availableByNumber.keys());
+    const rawQfHits = await searchQuranContent(rawQuery, 30);
 
     // Filter out Quran Foundation's unhighlighted semantic fallback guesses
     // (e.g. unrelated English verses appended after Arabic keyword matches).
@@ -265,6 +266,19 @@ router.post("/search", async (req, res): Promise<void> => {
       }
       return hit.hasHighlight;
     });
+
+    const candidateNumbers = [
+      ...new Set(
+        qfHits
+          .filter((hit) => onSiteNumbers.has(hit.surah))
+          .map((hit) => hit.surah),
+      ),
+    ];
+    const onSiteVerseLists = await Promise.all(
+      candidateNumbers.map((surah) =>
+        getOnSiteSurahVerses(surah).then((ayahs) => ({ surah, ayahs })),
+      ),
+    );
 
     const qfHitByKey = new Map(qfHits.map((h) => [h.verseKey, h]));
 
@@ -283,27 +297,36 @@ router.post("/search", async (req, res): Promise<void> => {
       const key = `${surahNum}:${ayahNum}`;
       if (localSeen.has(key)) return;
       const surahData = loadSurahData(surahNum);
+      const surahMeta = availableByNumber.get(surahNum);
       const ayahObj = onSiteVerseMap.get(surahNum)?.get(ayahNum);
-      if (!surahData || !ayahObj) return;
+      if (!surahMeta || !ayahObj) return;
 
       const selectedReadingId = readingBySurah[String(surahNum)];
-      const reading =
-        surahData.readings.find((r) => r.id === selectedReadingId) ??
-        surahData.readings[0];
+      const reading = surahData?.readings.find(
+        (r) => r.id === selectedReadingId,
+      ) ?? surahData?.readings[0];
       const sec = reading?.sections.find(
         (s) => ayahNum >= s.from && ayahNum <= s.to,
       );
       const isPreface =
-        !sec && surahData.preface && surahData.preface.ayah === ayahNum;
-      if (!sec && !isPreface) return;
+        !sec && surahData?.preface && surahData.preface.ayah === ayahNum;
+      if (!sec && !isPreface && surahData) return;
 
       const sectionLabel = sec
         ? sec.label
-        : surahData.preface?.label || "Preface";
-      const sectionPair = sec ? (sec.pair ?? sec.label) : "A";
+        : isPreface
+          ? surahData?.preface?.label || "Preface"
+          : "";
+      const sectionPair = sec
+        ? (sec.pair ?? sec.label)
+        : isPreface
+          ? "A"
+          : "";
       const sectionTitle = sec
         ? sec.title
-        : surahData.preface?.label || "Basmalah";
+        : isPreface
+          ? surahData?.preface?.label || "Basmalah"
+          : "";
 
       localSeen.add(key);
 
@@ -317,8 +340,8 @@ router.post("/search", async (req, res): Promise<void> => {
         local.push({
           surah: surahNum,
           ayah: ayahNum,
-          surahName: surahData.name,
-          ref: `${surahData.name} ${surahNum}:${ayahNum}`,
+          surahName: surahMeta.name,
+          ref: `${surahMeta.name} ${surahNum}:${ayahNum}`,
           sectionLabel,
           sectionPair,
           sectionTitle,
@@ -330,8 +353,8 @@ router.post("/search", async (req, res): Promise<void> => {
         local.push({
           surah: surahNum,
           ayah: ayahNum,
-          surahName: surahData.name,
-          ref: `${surahData.name} ${surahNum}:${ayahNum}`,
+          surahName: surahMeta.name,
+          ref: `${surahMeta.name} ${surahNum}:${ayahNum}`,
           sectionLabel,
           sectionPair,
           sectionTitle,

@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { ChevronRight } from "lucide-react";
 import { useListSurahs } from "@workspace/api-client-react";
 import { Shell } from "@/components/shell";
+import { getSurahMeta } from "@/lib/surah-names";
 
 export default function Home() {
   const { data, isLoading, isError, refetch } = useListSurahs();
@@ -97,7 +98,7 @@ export default function Home() {
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block font-serif text-[20px] leading-tight">
-                      {s.name}
+                      {getSurahMeta(s.surah)?.name ?? s.name}
                     </span>
                     <span className="mt-0.5 block text-[13px] text-[#5E574B]">
                       {s.englishName} · {s.ayahCount} āyāt · {s.revelation}

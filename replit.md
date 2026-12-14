@@ -31,7 +31,7 @@ A phone-first web app where readers explore the ring, mirror, and parallel liter
 
 - **No Quran text stored in the project or database:** All Arabic text (`text_uthmani`) and Sahih International translation (translation ID 20) are fetched live on the server from Quran Foundation's Production Content API.
 - **Server-only credentials:** `QF_CLIENT_ID` and `QF_CLIENT_SECRET` live only in Replit Secrets and are never exposed to the browser.
-- **Generic sūrah pages:** Adding a new sūrah requires only adding its JSON structure file in `artifacts/api-server/data/surahs/`.
+- **Generic sūrah pages:** Quran text and chapter metadata load live for all 114 sūrahs; adding a JSON structure file in `artifacts/api-server/data/surahs/` automatically enables its structure views.
 - **Share-card pair labels are display-only:** Renumber pairs from A outward in the rendered image; keep source labels and sūrah-page labels unchanged.
 - **Scope fallback:** The OAuth2 token client requests granular scopes (`content.quran.read content.translations.read`) and falls back to `content` automatically if `invalid_scope` is returned.
 

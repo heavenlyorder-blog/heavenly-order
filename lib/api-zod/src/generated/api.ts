@@ -18,8 +18,8 @@ export const HealthCheckResponse = zod.object({
 
 
 /**
- * Returns metadata for all surahs that have a structure file ready
- * @summary List available surahs
+ * Returns metadata for all 114 sūrahs, including those whose structure research is still in progress.
+ * @summary List all sūrahs
  */
 export const ListSurahsResponseItem = zod.object({
   "surah": zod.int(),
@@ -49,8 +49,8 @@ export const GetSurahShareImageResponse = zod.unknown()
 
 
 /**
- * Loads the surah structure JSON from the server and fetches live Arabic text and Sahih International translation from the Quran Foundation API
- * @summary Get surah structure and live Quran Foundation verses
+ * Fetches live Arabic text and Sahih International translation for any sūrah. The readings array is empty until a structure file is available.
+ * @summary Get a sūrah and its live Quran Foundation verses
  */
 export const getSurahPathSurahNumberMin = 1;
 export const getSurahPathSurahNumberMax = 114;

@@ -23,6 +23,7 @@ import { AccountMenu } from "@/components/AccountMenu";
 import { SearchTriggerButton } from "@/components/SearchOverlay";
 import { SurahPicker } from "@/components/SurahPicker";
 import { useSearch } from "@/lib/search-context";
+import { getSurahMeta } from "@/lib/surah-names";
 import {
   ConnectionsPanel,
   ConnectionsSheet,
@@ -129,6 +130,9 @@ export default function SurahPage() {
       },
     },
   );
+  const displayName = data
+    ? (getSurahMeta(data.surah)?.name ?? data.name)
+    : "";
 
   // Responsive layout breakpoints matching the canvas:
   // < 768px: Phone v4
@@ -277,7 +281,20 @@ export default function SurahPage() {
     );
   }, [data, readingId]);
 
-  const sections: SurahSection[] = reading?.sections ?? [];
+  const hasStructure = reading !== null;
+  const sections: SurahSection[] =
+    reading?.sections ??
+    (data
+      ? [
+          {
+            label: "Quran",
+            pair: null,
+            title: "Quran text",
+            from: 1,
+            to: data.ayahCount,
+          },
+        ]
+      : []);
   const sectionCount = sections.length;
   const depthSectionCount = sections.filter(
     (section) => section.role !== "opening",
@@ -287,7 +304,7 @@ export default function SurahPage() {
     depthSectionCount % 2 === 1 ? half + 1 : half;
 
   const rightOpenW =
-    isWide && (isExtraWide || sheetPair !== null) ? rightW : 0;
+    isWide && hasStructure && (isExtraWide || sheetPair !== null) ? rightW : 0;
   const midW = isWide ? vw - leftW - rightOpenW : vw;
   const colW = isWide
     ? Math.min(700, Math.max(320, midW - (isExtraWide ? 48 : 96)))
@@ -561,14 +578,16 @@ export default function SurahPage() {
   useEffect(() => {
     if (!data) return;
     const activeReading = reading ?? data.readings[0];
-    const shapeWord = (activeReading?.shape || activeReading?.label || "literary")
-      .trim()
-      .toLowerCase();
-    const pageTitle = `Sūrat ${data.name} (${data.surah}) · Heavenly Order`;
-    const pageDesc = `The ${shapeWord} structure of Sūrat ${data.name}, section by section.`;
+    const surahName = getSurahMeta(data.surah)?.name ?? data.name;
+    const pageTitle = `Sūrat ${surahName} (${data.surah}) · Heavenly Order`;
+    const pageDesc = activeReading
+      ? `The ${(activeReading.shape || activeReading.label || "literary").trim().toLowerCase()} structure of Sūrat ${surahName}, section by section.`
+      : `Read the Quran text and Sahih International translation of Sūrat ${surahName}.`;
     const pageUrl = `https://heavenlyorder.app/${data.surah}`;
-    const imagePath = `/api/share/${data.surah}.png?reading=${encodeURIComponent(activeReading?.id ?? "")}`;
-    const imageUrl = `https://heavenlyorder.app${imagePath}`;
+    const imagePath = activeReading
+      ? `/api/share/${data.surah}.png?reading=${encodeURIComponent(activeReading.id)}`
+      : null;
+    const imageUrl = imagePath ? `https://heavenlyorder.app${imagePath}` : null;
 
     const setMeta = (attr: "name" | "property", key: string, value: string) => {
       let el = document.querySelector(`meta[${attr}="${key}"]`);
@@ -585,30 +604,44 @@ export default function SurahPage() {
     setMeta("property", "og:title", pageTitle);
     setMeta("property", "og:description", pageDesc);
     setMeta("property", "og:url", pageUrl);
-    setMeta("property", "og:image", imageUrl);
-    setMeta("property", "og:image:type", "image/png");
-    setMeta("property", "og:image:width", "1080");
-    setMeta("property", "og:image:height", "1350");
-    setMeta("name", "twitter:image:width", "1080");
-    setMeta("name", "twitter:image:height", "1350");
     setMeta("name", "twitter:title", pageTitle);
     setMeta("name", "twitter:description", pageDesc);
-    setMeta("name", "twitter:image", imageUrl);
-
     const dimensionRequest = new AbortController();
-    void fetch(imagePath, {
-      method: "HEAD",
-      signal: dimensionRequest.signal,
-    })
-      .then((response) => {
-        const height = response.headers.get("X-Share-Image-Height");
-        if (!response.ok || !height || dimensionRequest.signal.aborted) return;
-        setMeta("property", "og:image:height", height);
-        setMeta("name", "twitter:image:height", height);
+    if (imageUrl && imagePath) {
+      setMeta("property", "og:image", imageUrl);
+      setMeta("property", "og:image:type", "image/png");
+      setMeta("property", "og:image:width", "1080");
+      setMeta("property", "og:image:height", "1350");
+      setMeta("name", "twitter:image:width", "1080");
+      setMeta("name", "twitter:image:height", "1350");
+      setMeta("name", "twitter:image", imageUrl);
+
+      void fetch(imagePath, {
+        method: "HEAD",
+        signal: dimensionRequest.signal,
       })
-      .catch(() => {
-        // The default 4:5 dimensions remain valid if the metadata request fails.
-      });
+        .then((response) => {
+          const height = response.headers.get("X-Share-Image-Height");
+          if (!response.ok || !height || dimensionRequest.signal.aborted) return;
+          setMeta("property", "og:image:height", height);
+          setMeta("name", "twitter:image:height", height);
+        })
+        .catch(() => {
+          // The default 4:5 dimensions remain valid if the metadata request fails.
+        });
+    } else {
+      for (const selector of [
+        'meta[property="og:image"]',
+        'meta[property="og:image:type"]',
+        'meta[property="og:image:width"]',
+        'meta[property="og:image:height"]',
+        'meta[name="twitter:image"]',
+        'meta[name="twitter:image:width"]',
+        'meta[name="twitter:image:height"]',
+      ]) {
+        document.querySelector(selector)?.remove();
+      }
+    }
 
     return () => {
       dimensionRequest.abort();
@@ -1454,8 +1487,41 @@ export default function SurahPage() {
                   : undefined
               }
             >
+              {!hasStructure && idx === 0 && (
+                <div
+                  data-testid="research-progress-note"
+                  className="mb-5 rounded-[10px] px-3.5 py-3"
+                  style={{
+                    border: "1px solid var(--ho-line)",
+                    background: "var(--ho-card)",
+                  }}
+                >
+                  <p
+                    className="m-0 font-sans text-[14px] leading-[1.5]"
+                    style={{ color: "var(--ho-text)" }}
+                  >
+                    Research in progress. Submit your own structure proposals{" "}
+                    <a
+                      href={`mailto:heavenlyorder.blog@gmail.com?subject=${encodeURIComponent(
+                        `Structure proposal: Sūrah ${data.surah}, ${getSurahMeta(data.surah)?.name ?? data.name}`,
+                      )}`}
+                      style={{ color: "var(--ho-link)" }}
+                    >
+                      here
+                    </a>
+                    .
+                  </p>
+                  <p
+                    className="m-0 mt-1.5 font-sans text-[12px]"
+                    style={{ color: "var(--ho-muted)" }}
+                  >
+                    heavenlyorder.blog@gmail.com
+                  </p>
+                </div>
+              )}
+
               {/* Depth line (hidden for parallel readings) */}
-              {!isParallel && sec.role !== "opening" && (
+              {hasStructure && !isParallel && sec.role !== "opening" && (
                 <div
                   className={
                     isWide
@@ -1495,6 +1561,7 @@ export default function SurahPage() {
               )}
 
               {/* Solid colour letter chip, title, āyah range, Inner structure tag */}
+              {hasStructure && (
               <div
                 className={
                   isWide
@@ -1578,6 +1645,7 @@ export default function SurahPage() {
                   </div>
                 </div>
               </div>
+              )}
 
               {/* Side-by-side "Both" mode when text column >= 560px */}
               {sideBySideBoth && (
@@ -1828,6 +1896,7 @@ export default function SurahPage() {
               )}
 
               {/* Twin and Connections buttons */}
+              {hasStructure && (
               <div
                 className={
                   isWide
@@ -1880,6 +1949,7 @@ export default function SurahPage() {
                   Connections
                 </button>
               </div>
+              )}
             </article>
           );
         })}
@@ -2007,7 +2077,8 @@ export default function SurahPage() {
                   : "font-serif text-[17px] font-medium"
               }
             >
-              {data.neighbors.previous.name}
+              {getSurahMeta(data.neighbors.previous.surah)?.name ??
+                data.neighbors.previous.name}
             </span>
           </Link>
         ) : (
@@ -2046,7 +2117,8 @@ export default function SurahPage() {
                   : "font-serif text-[17px] font-medium"
               }
             >
-              {data.neighbors.next.name}
+              {getSurahMeta(data.neighbors.next.surah)?.name ??
+                data.neighbors.next.name}
             </span>
           </Link>
         ) : (
@@ -2207,7 +2279,7 @@ export default function SurahPage() {
             <div className="justify-self-center max-w-[260px] min-w-0">
               <SurahPicker
                 currentSurah={surahNumber}
-                currentName={data.name}
+                currentName={displayName}
                 onBeforeOpen={() => {
                   setPopover(null);
                   setSettingsOpen(false);
@@ -2250,31 +2322,30 @@ export default function SurahPage() {
             </div>
           </header>
 
-          {reading && (
-            <DesktopSidebar
-              width={leftW}
-              data={data}
-              reading={reading}
-              currentIndex={curIndex}
-              activeSheetPair={sheetPair}
-              dark={dark}
-              showIntro={showIntro}
-              mode={mode}
-              onDismissIntro={dismissIntro}
-              onOpenHow={() => setHowOpen(true)}
-              onOpenShare={() => {
-                setPopover(null);
-                setSettingsOpen(false);
-                setShareOpen(true);
-              }}
-              onJumpSection={(idx) => jumpToSection(idx, curIndex)}
-              onSwitchReading={switchReading}
-              onChangeMode={(m) => {
-                setMode(m);
-                setPopover(null);
-              }}
-            />
-          )}
+          <DesktopSidebar
+            width={leftW}
+            data={data}
+            displayName={displayName}
+            reading={reading}
+            currentIndex={curIndex}
+            activeSheetPair={sheetPair}
+            dark={dark}
+            showIntro={showIntro}
+            mode={mode}
+            onDismissIntro={dismissIntro}
+            onOpenHow={() => setHowOpen(true)}
+            onOpenShare={() => {
+              setPopover(null);
+              setSettingsOpen(false);
+              setShareOpen(true);
+            }}
+            onJumpSection={(idx) => jumpToSection(idx, curIndex)}
+            onSwitchReading={switchReading}
+            onChangeMode={(m) => {
+              setMode(m);
+              setPopover(null);
+            }}
+          />
 
           <main
             ref={midScrollRef}
@@ -2300,7 +2371,7 @@ export default function SurahPage() {
             </div>
           </main>
 
-          <ConnectionsPanel
+          {reading && <ConnectionsPanel
             open={isExtraWide || sheetPair !== null}
             onClose={() => {
               setSheetPair(null);
@@ -2327,7 +2398,7 @@ export default function SurahPage() {
                 jumpToSection(panelTwinIndex, panelSectionIndex);
               }
             }}
-          />
+          />}
         </>
       ) : (
         /* ========== PHONE (< 768px) & TABLET UPRIGHT (768–1023px) ========== */
@@ -2357,7 +2428,7 @@ export default function SurahPage() {
                 </Link>
                 <SurahPicker
                   currentSurah={surahNumber}
-                  currentName={data.name}
+                  currentName={displayName}
                   className="mx-1 min-w-0 flex-1"
                   onBeforeOpen={() => {
                     setPopover(null);
@@ -2400,7 +2471,7 @@ export default function SurahPage() {
                 </div>
               </div>
 
-              {sectionCount > 0 && currentSection && (
+              {hasStructure && sectionCount > 0 && currentSection && (
                 <button
                   type="button"
                   onClick={() => {
@@ -2490,7 +2561,7 @@ export default function SurahPage() {
                   className="mt-[6px] mb-[2px] font-serif text-[34px] font-medium leading-[1.05]"
                   data-testid="text-surah-name"
                 >
-                  Sūrat {data.name}
+                  Sūrat {displayName}
                 </h1>
                 <p
                   className="m-0 font-serif italic text-[17px]"
@@ -2649,7 +2720,7 @@ export default function SurahPage() {
                 {data.readings.length > 1 && (
                   <div className="flex gap-2 mt-1">
                     {data.readings.map((r) => {
-                      const active = r.id === reading.id;
+                      const active = r.id === reading?.id;
                       return (
                         <button
                           key={r.id}
@@ -2670,7 +2741,7 @@ export default function SurahPage() {
                   </div>
                 )}
 
-                {reading.note && (
+                {reading?.note && (
                   <p
                     className="m-0 font-sans text-[12px]"
                     style={{ color: "var(--ho-muted)" }}
@@ -2732,7 +2803,7 @@ export default function SurahPage() {
             {sectionsAndFooter}
           </main>
 
-          <ConnectionsSheet
+          {reading && <ConnectionsSheet
             open={sheetPair !== null}
             onClose={() => {
               setSheetPair(null);
@@ -2744,7 +2815,7 @@ export default function SurahPage() {
             reading={reading}
             ayahs={data.ayahs}
             dark={dark}
-          />
+          />}
 
           {reading && (
             <MapSheet
@@ -2868,14 +2939,14 @@ export default function SurahPage() {
           />
           <div
             role="dialog"
-            aria-label={`${data.name} ${data.surah}:${popover.number}`}
+            aria-label={`${displayName} ${data.surah}:${popover.number}`}
             style={popoverStyle}
           >
             <p
               className="m-0 px-[14px] pt-[10px] pb-1 font-sans text-[11px] font-semibold uppercase tracking-[0.1em]"
               style={{ color: "var(--ho-muted)" }}
             >
-              {data.name} {data.surah}:{popover.number}
+              {displayName} {data.surah}:{popover.number}
             </p>
             <button
               type="button"

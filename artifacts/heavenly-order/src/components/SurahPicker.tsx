@@ -5,6 +5,7 @@ import { ChevronDown, ChevronLeft, ChevronRight, Search } from "lucide-react";
 import { useListSurahs } from "@workspace/api-client-react";
 import { BottomSheet } from "@/components/BottomSheet";
 import { HO_THEME } from "@/lib/pairs";
+import { getSurahMeta } from "@/lib/surah-names";
 
 interface SurahPickerProps {
   currentSurah?: number;
@@ -42,7 +43,7 @@ export function SurahPicker({
       normalizedQuery
         ? surahs.filter((surah) =>
             normalizeSearchText(
-              `${surah.surah} ${surah.name} ${surah.englishName}`,
+              `${surah.surah} ${surah.name} ${getSurahMeta(surah.surah)?.name ?? ""} ${surah.englishName}`,
             ).includes(normalizedQuery),
           )
         : surahs,
@@ -306,7 +307,7 @@ export function SurahPicker({
                             ·
                           </span>
                           <span className="min-w-0 truncate whitespace-nowrap font-serif text-[16px]">
-                            {surah.name}
+                            {getSurahMeta(surah.surah)?.name ?? surah.name}
                           </span>
                           <span
                             aria-hidden="true"

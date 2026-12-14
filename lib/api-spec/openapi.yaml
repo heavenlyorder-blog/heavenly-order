@@ -30,8 +30,8 @@ paths:
     get:
       operationId: listSurahs
       tags: [surahs]
-      summary: List available surahs
-      description: Returns metadata for all surahs that have a structure file ready
+      summary: List all sūrahs
+      description: Returns metadata for all 114 sūrahs, including those whose structure research is still in progress.
       responses:
         "200":
           description: Available surahs
@@ -86,8 +86,8 @@ paths:
     get:
       operationId: getSurah
       tags: [surahs]
-      summary: Get surah structure and live Quran Foundation verses
-      description: Loads the surah structure JSON from the server and fetches live Arabic text and Sahih International translation from the Quran Foundation API
+      summary: Get a sūrah and its live Quran Foundation verses
+      description: Fetches live Arabic text and Sahih International translation for any sūrah. The readings array is empty until a structure file is available.
       parameters:
         - name: surahNumber
           in: path
@@ -99,7 +99,7 @@ paths:
             maximum: 114
       responses:
         "200":
-          description: Surah structure with live verses
+          description: Sūrah metadata, any available structures, and live verses
           content:
             application/json:
               schema:
