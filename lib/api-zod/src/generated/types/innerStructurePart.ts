@@ -20,4 +20,6 @@ export interface InnerStructurePart {
   endWord?: number;
   /** @nullable */
   enStartsAt?: string | null;
+  /** @nullable */
+  innerStructure?: string | null;
 }

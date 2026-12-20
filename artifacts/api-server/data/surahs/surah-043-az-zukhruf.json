@@ -1,0 +1,1061 @@
+{
+  "surah": 43,
+  "name": "az-Zukhruf",
+  "englishName": "The Ornaments of Gold",
+  "arabicName": "الزخرف",
+  "ayahCount": 89,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 42,
+      "name": "ash-Shūrā"
+    },
+    "next": {
+      "surah": 44,
+      "name": "ad-Dukhān"
+    }
+  },
+  "readings": [
+    {
+      "id": "twenty-two-parts",
+      "label": "Twenty-two parts",
+      "shape": "mirror",
+      "credit": "Based on a proposal by The Gold Mine Initiative (2018)",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Disbelievers disregard revelation and the Messenger",
+          "from": 1,
+          "to": 8
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "\"Who created the heavens and the earth?\" \"The Exalted in Might, the Knowing\"",
+          "from": 9,
+          "to": 9
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Exalted is He who created the heavens and the earth",
+          "from": 10,
+          "to": 14
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Attributing offspring to Allah",
+          "from": 15,
+          "to": 20
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Disputing the revelation and the source of truth",
+          "from": 21,
+          "to": 32,
+          "endWord": 4
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "The luxuries of this life",
+          "from": 32,
+          "to": 35,
+          "startWord": 5,
+          "enStartsAt": "It is We who have apportioned"
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "A devil assigned as companion; they share the punishment",
+          "from": 36,
+          "to": 39
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Can you guide the misguided? Their punishment is certain",
+          "from": 40,
+          "to": 42
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Hold fast to what was revealed",
+          "from": 43,
+          "to": 43,
+          "words": [
+            1,
+            4
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "The straight path and partners with Allah",
+          "from": 43,
+          "to": 45,
+          "startWord": 5,
+          "enStartsAt": "Indeed, you are"
+        },
+        {
+          "label": "K",
+          "pair": "K",
+          "title": "Moses rejected by Pharaoh; an example for all",
+          "from": 46,
+          "to": 56,
+          "innerStructure": "K"
+        },
+        {
+          "label": "K′",
+          "pair": "K",
+          "title": "Jesus rejected; an example for the Children of Israel",
+          "from": 57,
+          "to": 60,
+          "innerStructure": "K"
+        },
+        {
+          "label": "J′",
+          "pair": "J",
+          "title": "\"Follow Me\"; the straight path",
+          "from": 61,
+          "to": 61
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "Do not let Satan avert you; he is a clear enemy",
+          "from": 62,
+          "to": 62
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Jesus came with clear proofs, yet they rejected him",
+          "from": 63,
+          "to": 65
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "Close friends become enemies that Day, except the righteous",
+          "from": 66,
+          "to": 70
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "The luxuries of Paradise",
+          "from": 71,
+          "to": 73
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Punishment for those who rejected the truth",
+          "from": 74,
+          "to": 80
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Attributing offspring to Allah",
+          "from": 81,
+          "to": 81
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Exalted is the Lord of the heavens and the earth",
+          "from": 82,
+          "to": 85
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "\"Who created them?\" \"Allah\"",
+          "from": 86,
+          "to": 87
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Because they will not believe, the Messenger is told to disregard them",
+          "from": 88,
+          "to": 89
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins and ends with the disbelievers rejecting revelation, whether the Quran itself or the Messenger who brings it. At the start Allah asks, \"Then should We turn the message away from you, disregarding you (*ṣafḥan*), because you are a transgressing people?\" At the end He commands the Messenger, \"So turn aside (*fa-ṣfaḥ*) from them and say, 'Peace.' But they are going to know.\""
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Both sections make clear that the disbelievers' problem is not denying that Allah exists; that is too obvious. In both halves He says, \"*Wa la-in saʾaltahum man* (And if you should ask them who) *khalaqa as-samāwāti wal-arḍa* / *khalaqahum* (created the heavens and the earth / created them), *la-yaqūlunna* (they would surely say)\": the Exalted in Might, the Knowing, and then, Allah."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Both stress Allah's control over the heaven (*as-samāʾ*) and the earth (*al-arḍ*). In the earlier section, rain reviving the earth reminds us, \"thus will you be brought forth.\" In the later section, \"to Him you will be returned.\" All of this leads to the exaltation (*subḥāna*) due to Him."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "Both sections speak of attributing children to Allah. The first half dwells on the consequences of inventing this lie about Allah. The second half is a simple statement through the Messenger: if the Most Merciful had a son, he would be the first of worshippers. That the Messenger calls to no other god shows there is none."
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "These sections highlight those who rejected the *ḥaqq* (truth), the revelation, after it came to them. The first gives examples from this life of people rejecting the *ḥaqq* (truth) and their arguments for it, captured in the case of Ibrāhīm and his people. It ends, \"So We took retribution from them; then see how was the end of the deniers,\" without detailing the punishment.",
+            "The later section opens with the people of Hell begging for relief, and the listener wonders what brought them there. It ends, \"We had certainly brought you *al-ḥaqq* (the truth), but most of you, to *al-ḥaqq* (the truth), were averse,\" a call back to the earlier section. The retribution left vague earlier is answered here."
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "The first section describes worldly luxury and wealth that tempt the listener, but Allah reminds us, \"all that is not but the enjoyment of worldly life. And the Hereafter with your Lord is for the righteous.\" The Hereafter is said to be better but is not described. In the linked section we see what is in store, perhaps best of all: \"therein is whatever the souls desire and [what] delights the eyes, and you will abide therein eternally.\""
+          ]
+        },
+        "G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "These sections distinguish people by who leads them to their final home. The first is led astray by a companion close to him and ends in the Fire, lamenting the friendship. On the other side are companions whose friendship leads them into Paradise together, and Allah Himself assures them, \"O My servants, no fear will there be concerning you this Day, nor will you grieve… Enter Paradise, you and your kinds, delighted.\""
+          ]
+        },
+        "H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "The Messenger is asked, \"Then will you make the deaf hear or guide the blind or one who is in clear error?\" This may seem strange alone, but the connected section completes it. Allah reminds us of Jesus and the clear proofs he brought, yet his people still differed and rejected. The message to the Messenger becomes clear: Jesus could not convince most of his people with miracle after miracle, so why would your people be any different?"
+          ]
+        },
+        "I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "When Allah tells us to \"adhere to that which is revealed to you,\" He makes clear in the mirrored section one way we fail to: \"And never let Satan avert you. Indeed, he is to you a clear enemy.\""
+          ]
+        },
+        "J": {
+          "heading": "J and J′",
+          "paragraphs": [
+            "Allah asks, \"Have We made besides the Most Merciful deities to be worshipped?\" The connected section answers it implicitly: \"follow Me.\" Allah also assures the Messenger, \"Indeed, you are on a *ṣirāṭin mustaqīm* (straight path),\" echoed later after the command to follow Him alone: \"This is a *ṣirāṭun mustaqīm* (straight path).\""
+          ]
+        },
+        "K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "The center shows the parallels between the missions of Moses and Jesus. Both were sent and rejected, both were laughed at, and both stories were made examples for those after them. Looking closely, the parallel plays out in the āyāt themselves."
+          ]
+        }
+      },
+      "innerStructures": {
+        "K": {
+          "appliesTo": [
+            "K",
+            "K′"
+          ],
+          "views": [
+            {
+              "id": "k-parallel",
+              "label": "Six parts",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "K1",
+                  "pair": "K1",
+                  "title": "Moses comes with signs; he is laughed at and rejected",
+                  "from": 46,
+                  "to": 50
+                },
+                {
+                  "label": "K2",
+                  "pair": "K2",
+                  "title": "Pharaoh declares himself a god and argues he is better",
+                  "from": 51,
+                  "to": 55
+                },
+                {
+                  "label": "K3",
+                  "pair": "K3",
+                  "title": "Made a precedent and an example for later peoples",
+                  "from": 56,
+                  "to": 56
+                },
+                {
+                  "label": "K1′",
+                  "pair": "K1",
+                  "title": "Jesus presented as an example; they laugh aloud",
+                  "from": 57,
+                  "to": 57
+                },
+                {
+                  "label": "K2′",
+                  "pair": "K2",
+                  "title": "\"Are our gods better, or is he?\" They love to argue",
+                  "from": 58,
+                  "to": 58
+                },
+                {
+                  "label": "K3′",
+                  "pair": "K3",
+                  "title": "Jesus an example for the Children of Israel",
+                  "from": 59,
+                  "to": 60
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "k-parallel:K1": {
+          "heading": "K1 and K1′",
+          "paragraphs": [
+            "Moses comes with signs and is laughed at. When Jesus is presented as an example, his people laugh aloud."
+          ]
+        },
+        "k-parallel:K2": {
+          "heading": "K2 and K2′",
+          "paragraphs": [
+            "Pharaoh declares himself better than Moses and argues his case. The people ask whether their gods are better than Jesus, a people given to argument."
+          ]
+        },
+        "k-parallel:K3": {
+          "heading": "K3 and K3′",
+          "paragraphs": [
+            "Pharaoh and his people are made a precedent and an example for later peoples. Jesus is made an example for the Children of Israel."
+          ]
+        }
+      }
+    },
+    {
+      "id": "six-parts",
+      "label": "Six parts",
+      "shape": "mirror",
+      "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+      "note": null,
+      "sections": [
+        {
+          "label": "L",
+          "pair": "L",
+          "title": "Reminders and signs",
+          "from": 1,
+          "to": 25,
+          "innerStructure": "L"
+        },
+        {
+          "label": "M",
+          "pair": "M",
+          "title": "True friendship is independent of provision",
+          "from": 26,
+          "to": 39,
+          "innerStructure": "M"
+        },
+        {
+          "label": "N",
+          "pair": "N",
+          "title": "Moses: a case study",
+          "from": 40,
+          "to": 56,
+          "innerStructure": "N"
+        },
+        {
+          "label": "N′",
+          "pair": "N",
+          "title": "Jesus: a case study",
+          "from": 57,
+          "to": 65,
+          "innerStructure": "N"
+        },
+        {
+          "label": "M′",
+          "pair": "M",
+          "title": "True provision depends on action",
+          "from": 66,
+          "to": 73,
+          "innerStructure": "M"
+        },
+        {
+          "label": "L′",
+          "pair": "L",
+          "title": "Where it leads",
+          "from": 74,
+          "to": 89,
+          "innerStructure": "L"
+        }
+      ],
+      "connections": {
+        "L": {
+          "heading": "L and L′",
+          "paragraphs": [
+            "The reminders and signs that open the *sūrah* are matched by where they lead at its close."
+          ]
+        },
+        "M": {
+          "heading": "M and M′",
+          "paragraphs": [
+            "Friendship in this life, which does not depend on provision, is paired with provision in the next life, which depends on action."
+          ]
+        },
+        "N": {
+          "heading": "N and N′",
+          "paragraphs": [
+            "Two case studies: Moses with Pharaoh, and Jesus with his people. Both came with signs and were rejected."
+          ]
+        }
+      },
+      "innerStructures": {
+        "L": {
+          "appliesTo": [
+            "L",
+            "L′"
+          ],
+          "views": [
+            {
+              "id": "l-mirror",
+              "label": "Eight parts",
+              "shape": "mirror",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "L1",
+                  "pair": "L1",
+                  "title": "The ultimate reminder and its consequences",
+                  "from": 1,
+                  "to": 8,
+                  "innerStructure": "L1"
+                },
+                {
+                  "label": "L2",
+                  "pair": "L2",
+                  "title": "Reminders in the heavens and the earth",
+                  "from": 9,
+                  "to": 14,
+                  "innerStructure": "L2"
+                },
+                {
+                  "label": "L3",
+                  "pair": "L3",
+                  "title": "The ungratefulness of the servant",
+                  "from": 15,
+                  "to": 20,
+                  "innerStructure": "L3"
+                },
+                {
+                  "label": "L4",
+                  "pair": "L4",
+                  "title": "Blind following and its consequences",
+                  "from": 21,
+                  "to": 25,
+                  "innerStructure": "L4"
+                },
+                {
+                  "label": "L4′",
+                  "pair": "L4",
+                  "title": "The terrible final outcome",
+                  "from": 74,
+                  "to": 78
+                },
+                {
+                  "label": "L3′",
+                  "pair": "L3",
+                  "title": "The greatness of the Master",
+                  "from": 79,
+                  "to": 83
+                },
+                {
+                  "label": "L2′",
+                  "pair": "L2",
+                  "title": "What the signs point to",
+                  "from": 84,
+                  "to": 87
+                },
+                {
+                  "label": "L1′",
+                  "pair": "L1",
+                  "title": "The big news and the warning",
+                  "from": 88,
+                  "to": 89
+                }
+              ]
+            }
+          ]
+        },
+        "L1": {
+          "appliesTo": [
+            "L1"
+          ],
+          "views": [
+            {
+              "id": "l1-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "L1.1",
+                  "pair": "L1.1",
+                  "title": "The Book: the ultimate message and reminder",
+                  "from": 1,
+                  "to": 5
+                },
+                {
+                  "label": "L1.2",
+                  "pair": "L1.2",
+                  "title": "Every prophet with the news is mocked",
+                  "from": 6,
+                  "to": 7
+                },
+                {
+                  "label": "L1.1′",
+                  "pair": "L1.1",
+                  "title": "Past nations who rejected it destroyed",
+                  "from": 8,
+                  "to": 8
+                }
+              ]
+            }
+          ]
+        },
+        "L2": {
+          "appliesTo": [
+            "L2"
+          ],
+          "views": [
+            {
+              "id": "l2-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "L2.1",
+                  "pair": "L2.1",
+                  "title": "Who created the heavens and the earth?",
+                  "from": 9,
+                  "to": 9
+                },
+                {
+                  "label": "L2.2",
+                  "pair": "L2.2",
+                  "title": "Divine signs in the pairs",
+                  "from": 10,
+                  "to": 12
+                },
+                {
+                  "label": "L2.1′",
+                  "pair": "L2.1",
+                  "title": "Exalted is He; to Him we return",
+                  "from": 13,
+                  "to": 14
+                }
+              ]
+            }
+          ]
+        },
+        "L3": {
+          "appliesTo": [
+            "L3"
+          ],
+          "views": [
+            {
+              "id": "l3-mirror",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "L3.1",
+                  "pair": "L3.1",
+                  "title": "They make His servants His children",
+                  "from": 15,
+                  "to": 15
+                },
+                {
+                  "label": "L3.2",
+                  "pair": "L3.2",
+                  "title": "Daughters for Him, sons for them?",
+                  "from": 16,
+                  "to": 16
+                },
+                {
+                  "label": "L3.3",
+                  "pair": "L3.3",
+                  "title": "Dismayed at a daughter, yet attributing one to Him",
+                  "from": 17,
+                  "to": 17
+                },
+                {
+                  "label": "L3.3′",
+                  "pair": "L3.3",
+                  "title": "Holding daughters to be inferior",
+                  "from": 18,
+                  "to": 18
+                },
+                {
+                  "label": "L3.2′",
+                  "pair": "L3.2",
+                  "title": "Did they witness the angels' creation?",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "L3.1′",
+                  "pair": "L3.1",
+                  "title": "They blame Allah for their worship of others",
+                  "from": 20,
+                  "to": 20
+                }
+              ]
+            }
+          ]
+        },
+        "L4": {
+          "appliesTo": [
+            "L4"
+          ],
+          "views": [
+            {
+              "id": "l4-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "L4.1",
+                  "pair": "L4.1",
+                  "title": "No Book, only their fathers' footsteps",
+                  "from": 21,
+                  "to": 22
+                },
+                {
+                  "label": "L4.2",
+                  "pair": "L4.2",
+                  "title": "Every warner meets the same response",
+                  "from": 23,
+                  "to": 24
+                },
+                {
+                  "label": "L4.1′",
+                  "pair": "L4.1",
+                  "title": "The end of those who follow blindly",
+                  "from": 25,
+                  "to": 25
+                }
+              ]
+            }
+          ]
+        },
+        "M": {
+          "appliesTo": [
+            "M",
+            "M′"
+          ],
+          "views": [
+            {
+              "id": "m-mirror",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "M4",
+                  "pair": "M4",
+                  "title": "True friendship and what it entails",
+                  "from": 26,
+                  "to": 28,
+                  "innerStructure": "M4"
+                },
+                {
+                  "label": "M5",
+                  "pair": "M5",
+                  "title": "The true nature of what they have in this life",
+                  "from": 29,
+                  "to": 35,
+                  "innerStructure": "M4"
+                },
+                {
+                  "label": "M6",
+                  "pair": "M6",
+                  "title": "False friendship and what it entails",
+                  "from": 36,
+                  "to": 39,
+                  "innerStructure": "M4"
+                },
+                {
+                  "label": "M6′",
+                  "pair": "M6",
+                  "title": "Start working hard",
+                  "from": 66,
+                  "to": 67
+                },
+                {
+                  "label": "M5′",
+                  "pair": "M5",
+                  "title": "The true nature of what they will get in the Hereafter",
+                  "from": 68,
+                  "to": 71
+                },
+                {
+                  "label": "M4′",
+                  "pair": "M4",
+                  "title": "Reward requires effort",
+                  "from": 72,
+                  "to": 73
+                }
+              ]
+            }
+          ]
+        },
+        "M4": {
+          "appliesTo": [
+            "M4",
+            "M5",
+            "M6"
+          ],
+          "views": [
+            {
+              "id": "m1-mirror",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "M1",
+                  "pair": "M1",
+                  "title": "True friendship and what it entails",
+                  "from": 26,
+                  "to": 28
+                },
+                {
+                  "label": "M2",
+                  "pair": "M2",
+                  "title": "We provided for them and their fathers",
+                  "from": 29,
+                  "to": 29
+                },
+                {
+                  "label": "M3",
+                  "pair": "M3",
+                  "title": "They attack the truth and the Messenger",
+                  "from": 30,
+                  "to": 31
+                },
+                {
+                  "label": "M3′",
+                  "pair": "M3",
+                  "title": "They think they distribute Allah's mercy",
+                  "from": 32,
+                  "to": 32
+                },
+                {
+                  "label": "M2′",
+                  "pair": "M2",
+                  "title": "More could be given, but it pales beside the Hereafter",
+                  "from": 33,
+                  "to": 35
+                },
+                {
+                  "label": "M1′",
+                  "pair": "M1",
+                  "title": "False friendship and what it entails",
+                  "from": 36,
+                  "to": 39
+                }
+              ]
+            }
+          ]
+        },
+        "N": {
+          "appliesTo": [
+            "N",
+            "N′"
+          ],
+          "views": [
+            {
+              "id": "n-parallel",
+              "label": "Four parts",
+              "shape": "parallel",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "N1",
+                  "pair": "N1",
+                  "title": "Lessons to internalize",
+                  "from": 40,
+                  "to": 44,
+                  "innerStructure": "N1"
+                },
+                {
+                  "label": "N2",
+                  "pair": "N2",
+                  "title": "A case from the time of Moses",
+                  "from": 45,
+                  "to": 56,
+                  "innerStructure": "N2"
+                },
+                {
+                  "label": "N1′",
+                  "pair": "N1",
+                  "title": "Lessons to internalize",
+                  "from": 57,
+                  "to": 62
+                },
+                {
+                  "label": "N2′",
+                  "pair": "N2",
+                  "title": "A case from the time of Jesus",
+                  "from": 63,
+                  "to": 65
+                }
+              ]
+            }
+          ]
+        },
+        "N1": {
+          "appliesTo": [
+            "N1"
+          ],
+          "views": [
+            {
+              "id": "n1-mirror",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "N1.1",
+                  "pair": "N1.1",
+                  "title": "Can the Messenger guide those in clear error?",
+                  "from": 40,
+                  "to": 40
+                },
+                {
+                  "label": "N1.2",
+                  "pair": "N1.2",
+                  "title": "Retribution, even if the Messenger is gone",
+                  "from": 41,
+                  "to": 41
+                },
+                {
+                  "label": "N1.2′",
+                  "pair": "N1.2",
+                  "title": "Or the Messenger shown their punishment",
+                  "from": 42,
+                  "to": 42
+                },
+                {
+                  "label": "N1.1′",
+                  "pair": "N1.1",
+                  "title": "Hold to the reminder; you are on the straight path",
+                  "from": 43,
+                  "to": 44
+                }
+              ]
+            }
+          ]
+        },
+        "N2": {
+          "appliesTo": [
+            "N2"
+          ],
+          "views": [
+            {
+              "id": "n2-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+              "parts": [
+                {
+                  "label": "N2.1",
+                  "pair": "N2.1",
+                  "title": "Have We ever made other gods?",
+                  "from": 45,
+                  "to": 45
+                },
+                {
+                  "label": "N2.2",
+                  "pair": "N2.2",
+                  "title": "Moses and Pharaoh",
+                  "from": 46,
+                  "to": 54
+                },
+                {
+                  "label": "N2.1′",
+                  "pair": "N2.1",
+                  "title": "Those who claimed godhood destroyed",
+                  "from": 55,
+                  "to": 56
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "l-mirror:L1": {
+          "heading": "L1 and L1′",
+          "paragraphs": [
+            "The Book as the ultimate reminder, and the consequences of rejecting it, is paired with the big news and the warning that close the *sūrah*."
+          ]
+        },
+        "l-mirror:L2": {
+          "heading": "L2 and L2′",
+          "paragraphs": [
+            "The reminders in the heavens and the earth are paired with what those signs point to."
+          ]
+        },
+        "l-mirror:L3": {
+          "heading": "L3 and L3′",
+          "paragraphs": [
+            "The ingratitude of attributing children to Allah is paired with the greatness of the Master."
+          ]
+        },
+        "l-mirror:L4": {
+          "heading": "L4 and L4′",
+          "paragraphs": [
+            "Blind following and its consequences are paired with the terrible final outcome."
+          ]
+        },
+        "l1-ring:L1.1": {
+          "heading": "L1.1 and L1.1′",
+          "paragraphs": [
+            "The Book as the ultimate reminder is paired with past nations destroyed for rejecting the message."
+          ]
+        },
+        "l1-ring:L1.2": {
+          "heading": "L1.2",
+          "paragraphs": [
+            "At the center, every prophet who came with the message was mocked."
+          ]
+        },
+        "l2-ring:L2.1": {
+          "heading": "L2.1 and L2.1′",
+          "paragraphs": [
+            "Asked who created the heavens and the earth, they answer correctly. The closing part reminds them of the One to whom they will return."
+          ]
+        },
+        "l2-ring:L2.2": {
+          "heading": "L2.2",
+          "paragraphs": [
+            "At the center are the signs in the earth: its paths, the rain, and the pairs."
+          ]
+        },
+        "l3-mirror:L3.1": {
+          "heading": "L3.1 and L3.1′",
+          "paragraphs": [
+            "They make some of His servants into His children, then blame Allah for their worship of others."
+          ]
+        },
+        "l3-mirror:L3.2": {
+          "heading": "L3.2 and L3.2′",
+          "paragraphs": [
+            "They claim He has daughters, the angels. Did they witness the angels' creation?"
+          ]
+        },
+        "l3-mirror:L3.3": {
+          "heading": "L3.3 and L3.3′",
+          "paragraphs": [
+            "They are dismayed at the news of a daughter, yet attribute daughters to Him, while holding daughters to be inferior."
+          ]
+        },
+        "l4-ring:L4.1": {
+          "heading": "L4.1 and L4.1′",
+          "paragraphs": [
+            "They follow their fathers without any Book, and those who follow blindly meet a terrible end."
+          ]
+        },
+        "l4-ring:L4.2": {
+          "heading": "L4.2",
+          "paragraphs": [
+            "At the center, every warner meets the same response."
+          ]
+        },
+        "m-mirror:M4": {
+          "heading": "M4 and M4′",
+          "paragraphs": [
+            "True friendship and what it entails is paired with reward that requires effort."
+          ]
+        },
+        "m-mirror:M5": {
+          "heading": "M5 and M5′",
+          "paragraphs": [
+            "What they have in this life is paired with what they will receive in the Hereafter."
+          ]
+        },
+        "m-mirror:M6": {
+          "heading": "M6 and M6′",
+          "paragraphs": [
+            "False friendship, with a devil as companion, is paired with the call to work hard, since friends that Day will be enemies except the righteous."
+          ]
+        },
+        "m1-mirror:M1": {
+          "heading": "M1 and M1′",
+          "paragraphs": [
+            "True friendship and what it entails is paired with false friendship and what it entails."
+          ]
+        },
+        "m1-mirror:M2": {
+          "heading": "M2 and M2′",
+          "paragraphs": [
+            "Allah provided for them and their fathers. He could have given them far more, but it would pale beside the Hereafter."
+          ]
+        },
+        "m1-mirror:M3": {
+          "heading": "M3 and M3′",
+          "paragraphs": [
+            "At the center they attack the truth and the Messenger, and think they decide where Allah's mercy goes."
+          ]
+        },
+        "n-parallel:N1": {
+          "heading": "N1 and N1′",
+          "paragraphs": [
+            "Both parts give lessons to internalize: hold to what was revealed and stay on the straight path."
+          ]
+        },
+        "n-parallel:N2": {
+          "heading": "N2 and N2′",
+          "paragraphs": [
+            "A case from the time of Moses is paired with a case from the time of Jesus."
+          ]
+        },
+        "n1-mirror:N1.1": {
+          "heading": "N1.1 and N1.1′",
+          "paragraphs": [
+            "The Messenger cannot guide those in clear error, but he himself is on the straight path."
+          ]
+        },
+        "n1-mirror:N1.2": {
+          "heading": "N1.2 and N1.2′",
+          "paragraphs": [
+            "Allah can take retribution whether the Messenger is taken away or shown what they were promised."
+          ]
+        },
+        "n2-ring:N2.1": {
+          "heading": "N2.1 and N2.1′",
+          "paragraphs": [
+            "Allah never made other gods to be worshipped, and those who claimed godhood were destroyed."
+          ]
+        },
+        "n2-ring:N2.2": {
+          "heading": "N2.2",
+          "paragraphs": [
+            "At the center is the story of Moses and Pharaoh."
+          ]
+        }
+      }
+    }
+  ]
+}

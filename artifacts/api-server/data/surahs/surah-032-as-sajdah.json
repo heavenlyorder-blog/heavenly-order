@@ -1,0 +1,160 @@
+{
+  "surah": 32,
+  "name": "as-Sajdah",
+  "englishName": "The Prostration",
+  "arabicName": "السجدة",
+  "ayahCount": 30,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 31,
+      "name": "Luqmān"
+    },
+    "next": {
+      "surah": 33,
+      "name": "al-Aḥzāb"
+    }
+  },
+  "readings": [
+    {
+      "id": "twelve-parts",
+      "label": "Twelve parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Integrity of the message",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Power of Allah",
+          "from": 4,
+          "to": 7,
+          "endWord": 5
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Creation of man",
+          "from": 7,
+          "to": 9,
+          "startWord": 6,
+          "enStartsAt": "and began the creation"
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Mocking resurrection",
+          "from": 10,
+          "to": 10
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Disbelievers are humbled",
+          "from": 11,
+          "to": 14
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Believers and reward",
+          "from": 15,
+          "to": 19
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Disbelievers and punishment",
+          "from": 20,
+          "to": 22
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "The humble nation of Moses",
+          "from": 23,
+          "to": 24
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Clarity on the Day of Judgment",
+          "from": 25,
+          "to": 25
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Destruction of man",
+          "from": 26,
+          "to": 26
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Power of Allah",
+          "from": 27,
+          "to": 27
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Integrity of the promise of victory",
+          "from": 28,
+          "to": 30
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins by defending the integrity of the message and the Messenger. In the first āyāt the disbelievers say (*yaqūlūna*), \"He invented it,\" and near the end they again make baseless claims, saying (*yaqūlūna*), \"When will be this conquest, if you should be truthful?\"",
+            "The opening tells the Messenger he was given the truth to warn a people to whom no warner had come before him. By the end, the position of the disbelievers is clear, and Allah tells the Messenger to turn away from them: they have rejected the warner sent to them.",
+            "The opening passage ends with the reason the Messenger was sent: \"that perhaps they will be guided.\" The closing passage confirms their lack of guidance: on the Day of Conquest their belief will not benefit those who disbelieved, nor will they be reprieved."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Section [B] mentions the heavens and the earth and what is between them, and the heaven and the earth again. Both return in [B′], where Allah drives the water to barren land. In [B], Allah is the Knower of the unseen and the witnessed, which complements the hidden plants He brings out of the earth in [B′].",
+            "Both sections also contain a rhetorical question. In [B], after describing His creation and His power, Allah asks, \"Will you not be reminded?\" He is the One who perfected everything He created. [B′] asks, \"Then do they not see?\" again pointing the disbelievers to His creation: the crops from which their livestock and they themselves eat."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "These two sections describe opposites. [C] details the creation of man, while [C′] speaks of generations that were destroyed. In [C], Allah gives people hearing, sight and hearts, and little are they grateful. [C′] seems to describe that ingratitude: people walk among the dwellings of those destroyed before them and do not reflect on the signs around them, which leads Allah to ask, \"Then do they not hear?\""
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "Section [D] quotes the disbelievers mocking the idea of being resurrected and standing before Allah: \"they, in the meeting with their Lord, are disbelievers.\" [D′] answers their disbelief simply: \"your Lord will judge between them on the Day of Resurrection concerning that over which they used to differ.\""
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "Section [E] shows the disbelievers humbled on the Day of Judgment. The angel of death takes their souls, and when they face their accounting they say, \"Our Lord, we have seen and heard, so return us [to the world]; we will work righteousness. Indeed, we are [now] certain (*mūqinūn*).\" Compare this with the nation of Moses in [E′]: \"they were certain (*yūqinūn*) of Our signs.\" Allah made from among them leaders guiding by His command when they were patient.",
+            "In [E], Allah also says that had He willed, He would have given every soul its guidance, just as He gave guidance to the Children of Israel in [E′].",
+            "Finally, Allah tells the disbelievers in [E], \"So taste [punishment] because you forgot the meeting (*liqāʾ*) of this, your Day.\" The same word returns when Allah tells the Messenger, \"so do not be in doubt over his meeting (*liqāʾ*),\" referring to Moses receiving the Scripture."
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "The center of the *sūrah* focuses on the consequences of belief and disbelief. [F] highlights the reward for those who believe and strive in worship, while [F′] describes the punishment for those who reject faith.",
+            "The clearest difference between the two groups is how they respond to Allah's signs. The believers, when reminded of them, fall down in prostration and exalt their Lord with praise, and they are not arrogant. Of the other group Allah asks, \"And who is more unjust than one who is reminded of the verses of his Lord; then he turns away from them?\""
+          ]
+        }
+      }
+    }
+  ]
+}

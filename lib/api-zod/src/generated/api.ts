@@ -50,7 +50,7 @@ export const GetSurahShareImageResponse = zod.unknown()
 
 
 /**
- * Fetches live Arabic text and Sahih International translation for any sūrah. The readings array is empty until a structure file is available.
+ * Fetches live Arabic text and English translation for any sūrah. The readings array is empty until a structure file is available.
  * @summary Get a sūrah and its live Quran Foundation verses
  */
 export const getSurahPathSurahNumberMin = 1;
@@ -60,6 +60,14 @@ export const getSurahPathSurahNumberMax = 114;
 
 export const GetSurahParams = zod.object({
   "surahNumber": zod.coerce.number().int().min(getSurahPathSurahNumberMin).max(getSurahPathSurahNumberMax).describe('Surah number (1-114)')
+})
+
+export const getSurahQueryTranslationIdMin = 1;
+
+
+
+export const GetSurahQueryParams = zod.object({
+  "translationId": zod.coerce.number().int().min(getSurahQueryTranslationIdMin).optional().describe('Quran Foundation English translation ID (20 Sahih International, 85 M.A.S. Abdel Haleem, 84 Mufti Taqi Usmani). Defaults to 20.')
 })
 
 export const GetSurahResponse = zod.object({
@@ -137,9 +145,12 @@ export const GetSurahResponse = zod.object({
   "words": zod.array(zod.int()).optional(),
   "startWord": zod.int().optional(),
   "endWord": zod.int().optional(),
-  "enStartsAt": zod.string().nullish()
-}))
-}))
+  "enStartsAt": zod.string().nullish(),
+  "innerStructure": zod.string().nullish()
+})),
+  "innerStructures": zod.record(zod.string(), zod.unknown()).optional()
+})),
+  "innerStructures": zod.record(zod.string(), zod.unknown()).optional()
 })),
   "innerConnections": zod.record(zod.string(), zod.object({
   "heading": zod.string(),
@@ -164,6 +175,7 @@ export const GetSurahResponse = zod.object({
   "attribution": zod.object({
   "provider": zod.string(),
   "providerUrl": zod.string(),
+  "translationId": zod.int(),
   "translationName": zod.string(),
   "fetchedAt": zod.string()
 })

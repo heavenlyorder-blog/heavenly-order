@@ -22,6 +22,7 @@ import type {
 
 import type {
   ErrorResponse,
+  GetSurahParams,
   HealthStatus,
   SurahAudioResponse,
   SurahDetail,
@@ -397,21 +398,30 @@ export function useGetSurahShareImage<TData = Awaited<ReturnType<typeof getSurah
 
 
 
-export const getGetSurahUrl = (surahNumber: number,) => {
+export const getGetSurahUrl = (surahNumber: number,
+    params?: GetSurahParams,) => {
+  const normalizedParams = new URLSearchParams();
 
+  Object.entries(params || {}).forEach(([key, value]) => {
 
+    if (value !== undefined) {
+      normalizedParams.append(key, value === null ? 'null' : String(value))
+    }
+  });
 
+  const stringifiedParams = normalizedParams.toString();
 
-  return `/api/surahs/${surahNumber}`
+  return stringifiedParams.length > 0 ? `/api/surahs/${surahNumber}?${stringifiedParams}` : `/api/surahs/${surahNumber}`
 }
 
 /**
- * Fetches live Arabic text and Sahih International translation for any sūrah. The readings array is empty until a structure file is available.
+ * Fetches live Arabic text and English translation for any sūrah. The readings array is empty until a structure file is available.
  * @summary Get a sūrah and its live Quran Foundation verses
  */
-export const getSurah = async (surahNumber: number, options?: Parameters<typeof customFetch>[1]): Promise<SurahDetail> => {
+export const getSurah = async (surahNumber: number,
+    params?: GetSurahParams, options?: Parameters<typeof customFetch>[1]): Promise<SurahDetail> => {
 
-  return customFetch<SurahDetail>(getGetSurahUrl(surahNumber),
+  return customFetch<SurahDetail>(getGetSurahUrl(surahNumber,params),
   {
     ...options,
     method: 'GET'
@@ -424,23 +434,25 @@ export const getSurah = async (surahNumber: number, options?: Parameters<typeof 
 
 
 
-export const getGetSurahQueryKey = (surahNumber: number,) => {
+export const getGetSurahQueryKey = (surahNumber: number,
+    params?: GetSurahParams,) => {
     return [
-    `/api/surahs/${surahNumber}`
+    `/api/surahs/${surahNumber}`, ...(params ? [params] : [])
     ] as const;
     }
 
 
-export const getGetSurahQueryOptions = <TData = Awaited<ReturnType<typeof getSurah>>, TError = ErrorType<ErrorResponse>>(surahNumber: number, options?: { query?:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>>, request?: SecondParameter<typeof customFetch>}
+export const getGetSurahQueryOptions = <TData = Awaited<ReturnType<typeof getSurah>>, TError = ErrorType<ErrorResponse>>(surahNumber: number,
+    params?: GetSurahParams, options?: { query?:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>>, request?: SecondParameter<typeof customFetch>}
 ) => {
 
 const {query: queryOptions, request: requestOptions} = options ?? {};
 
-  const queryKey =  queryOptions?.queryKey ?? getGetSurahQueryKey(surahNumber);
+  const queryKey =  queryOptions?.queryKey ?? getGetSurahQueryKey(surahNumber,params);
 
 
 
-    const queryFn: QueryFunction<Awaited<ReturnType<typeof getSurah>>> = ({ signal }) => getSurah(surahNumber, { signal, ...requestOptions });
+    const queryFn: QueryFunction<Awaited<ReturnType<typeof getSurah>>> = ({ signal }) => getSurah(surahNumber,params, { signal, ...requestOptions });
 
 
 
@@ -454,11 +466,12 @@ export type GetSurahQueryError = ErrorType<ErrorResponse>
 
 
 /**
- * Fetches live Arabic text and Sahih International translation for any sūrah. The readings array is empty until a structure file is available.
+ * Fetches live Arabic text and English translation for any sūrah. The readings array is empty until a structure file is available.
  * @summary Get a sūrah and its live Quran Foundation verses
  */
 export function useGetSurah<TData = Awaited<ReturnType<typeof getSurah>>, TError = ErrorType<ErrorResponse>>(
- surahNumber: number, options: { query:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>> & Pick<
+ surahNumber: number,
+    params: undefined |  GetSurahParams, options: { query:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>> & Pick<
         DefinedInitialDataOptions<
           Awaited<ReturnType<typeof getSurah>>,
           TError,
@@ -468,11 +481,12 @@ export function useGetSurah<TData = Awaited<ReturnType<typeof getSurah>>, TError
  , queryClient?: QueryClient
   ):  DefinedUseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> }
 /**
- * Fetches live Arabic text and Sahih International translation for any sūrah. The readings array is empty until a structure file is available.
+ * Fetches live Arabic text and English translation for any sūrah. The readings array is empty until a structure file is available.
  * @summary Get a sūrah and its live Quran Foundation verses
  */
 export function useGetSurah<TData = Awaited<ReturnType<typeof getSurah>>, TError = ErrorType<ErrorResponse>>(
- surahNumber: number, options?: { query?:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>> & Pick<
+ surahNumber: number,
+    params?: GetSurahParams, options?: { query?:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>> & Pick<
         UndefinedInitialDataOptions<
           Awaited<ReturnType<typeof getSurah>>,
           TError,
@@ -482,23 +496,25 @@ export function useGetSurah<TData = Awaited<ReturnType<typeof getSurah>>, TError
  , queryClient?: QueryClient
   ):  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> }
 /**
- * Fetches live Arabic text and Sahih International translation for any sūrah. The readings array is empty until a structure file is available.
+ * Fetches live Arabic text and English translation for any sūrah. The readings array is empty until a structure file is available.
  * @summary Get a sūrah and its live Quran Foundation verses
  */
 export function useGetSurah<TData = Awaited<ReturnType<typeof getSurah>>, TError = ErrorType<ErrorResponse>>(
- surahNumber: number, options?: { query?:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>>, request?: SecondParameter<typeof customFetch>}
+ surahNumber: number,
+    params?: GetSurahParams, options?: { query?:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>>, request?: SecondParameter<typeof customFetch>}
  , queryClient?: QueryClient
   ):  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> }
 /**
- * Fetches live Arabic text and Sahih International translation for any sūrah. The readings array is empty until a structure file is available.
+ * Fetches live Arabic text and English translation for any sūrah. The readings array is empty until a structure file is available.
  * @summary Get a sūrah and its live Quran Foundation verses
  */
 export function useGetSurah<TData = Awaited<ReturnType<typeof getSurah>>, TError = ErrorType<ErrorResponse>>(
- surahNumber: number, options?: { query?:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>>, request?: SecondParameter<typeof customFetch>}
+ surahNumber: number,
+    params?: GetSurahParams, options?: { query?:Partial<UseQueryOptions<Awaited<ReturnType<typeof getSurah>>, TError, TData>>, request?: SecondParameter<typeof customFetch>}
  , queryClient?: QueryClient
  ):  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> } {
 
-  const queryOptions = getGetSurahQueryOptions(surahNumber,options)
+  const queryOptions = getGetSurahQueryOptions(surahNumber,params,options)
 
   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
 

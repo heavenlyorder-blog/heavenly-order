@@ -1,6 +1,26 @@
 import { logger } from "./logger";
 
-const SAHIH_INTERNATIONAL_TRANSLATION_ID = 20;
+export interface TranslationOption {
+  id: number;
+  name: string;
+}
+
+export const DEFAULT_TRANSLATION_ID = 20;
+
+export const AVAILABLE_TRANSLATIONS: TranslationOption[] = [
+  { id: 20, name: "Sahih International" },
+  { id: 85, name: "M.A.S. Abdel Haleem" },
+  { id: 84, name: "Mufti Taqi Usmani" },
+];
+
+export function resolveTranslation(requestedId?: number): TranslationOption {
+  return (
+    AVAILABLE_TRANSLATIONS.find((t) => t.id === requestedId) ??
+    AVAILABLE_TRANSLATIONS[0]
+  );
+}
+
+const SAHIH_INTERNATIONAL_TRANSLATION_ID = DEFAULT_TRANSLATION_ID;
 
 const ENV_URLS = {
   production: {
@@ -350,6 +370,7 @@ function cleanTranslationText(raw: string): string {
 async function fetchChapterPage(
   surahNumber: number,
   page: number,
+  translationId: number = DEFAULT_TRANSLATION_ID,
   allowTokenRetry = true,
 ): Promise<QfVerseResponse> {
   const { apiBaseUrl } = getEnvConfig();
@@ -359,10 +380,7 @@ async function fetchChapterPage(
   const url = new URL(
     `${apiBaseUrl}/content/api/v4/verses/by_chapter/${surahNumber}`,
   );
-  url.searchParams.set(
-    "translations",
-    String(SAHIH_INTERNATIONAL_TRANSLATION_ID),
-  );
+  url.searchParams.set("translations", String(translationId));
   url.searchParams.set("fields", "text_uthmani");
   url.searchParams.set("words", "true");
   url.searchParams.set("word_fields", "text_uthmani,position");
@@ -382,7 +400,7 @@ async function fetchChapterPage(
     logger.info("Quran Foundation API returned 401; refreshing token once");
     cachedToken = null;
     await getAccessToken(true);
-    return fetchChapterPage(surahNumber, page, false);
+    return fetchChapterPage(surahNumber, page, translationId, false);
   }
 
   if (!response.ok) {
@@ -397,17 +415,18 @@ async function fetchChapterPage(
 
 export async function fetchSurahVerses(
   surahNumber: number,
+  translationId: number = DEFAULT_TRANSLATION_ID,
 ): Promise<LiveAyahText[]> {
+  const resolved = resolveTranslation(translationId);
   const ayahs: LiveAyahText[] = [];
   let page = 1;
 
   while (true) {
-    const payload = await fetchChapterPage(surahNumber, page);
+    const payload = await fetchChapterPage(surahNumber, page, resolved.id);
     for (const verse of payload.verses ?? []) {
       const translationEntry =
-        verse.translations?.find(
-          (t) => t.resource_id === SAHIH_INTERNATIONAL_TRANSLATION_ID,
-        ) ?? verse.translations?.[0];
+        verse.translations?.find((t) => t.resource_id === resolved.id) ??
+        verse.translations?.[0];
 
       const endWord = verse.words?.find((w) => w.char_type_name === "end");
       const arabicEndMarker = endWord?.text_uthmani ?? endWord?.text ?? "";

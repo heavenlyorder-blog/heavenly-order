@@ -11,6 +11,7 @@ interface SurahPickerProps {
   currentSurah?: number;
   currentName?: string;
   className?: string;
+  basePath?: string;
   onBeforeOpen?: () => void;
 }
 
@@ -22,6 +23,7 @@ export function SurahPicker({
   currentSurah,
   currentName,
   className = "",
+  basePath = "",
   onBeforeOpen,
 }: SurahPickerProps) {
   const [open, setOpen] = useState(false);
@@ -103,7 +105,7 @@ export function SurahPicker({
 
   const navigateTo = (surah: number) => {
     close();
-    setLocation(`/${surah}`);
+    setLocation(`${basePath}/${surah}`);
   };
 
   return (

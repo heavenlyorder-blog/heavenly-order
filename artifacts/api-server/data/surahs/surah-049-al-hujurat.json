@@ -1,0 +1,88 @@
+{
+  "surah": 49,
+  "name": "al-Ḥujurāt",
+  "englishName": "The Private Chambers",
+  "arabicName": "الحجرات",
+  "ayahCount": 18,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 48,
+      "name": "al-Fatḥ"
+    },
+    "next": {
+      "surah": 50,
+      "name": "Qāf"
+    }
+  },
+  "readings": [
+    {
+      "id": "five-parts",
+      "label": "Five parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Show proper respect to Allah and the Messenger",
+          "from": 1,
+          "to": 5
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Faith and in-fighting",
+          "from": 6,
+          "to": 10
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Avoid these traits to cultivate faith",
+          "from": 11,
+          "to": 12
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Faith and fighting the enemy",
+          "from": 13,
+          "to": 15
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Show proper respect to Allah and the Messenger",
+          "from": 16,
+          "to": 18
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The outer sections focus on the etiquette a believer should have with Allah and His Messenger. The first warns against putting oneself before Allah and His Messenger, and the last asks, \"Would you acquaint Allah with your religion?\" The one who acts without guidance from Allah and His Messenger behaves like someone trying to teach Allah His own religion, showing by his actions that he thinks he knows better.",
+            "The first āyah ends, \"Indeed, Allah is Hearing and Knowing (*ʿalīm*),\" which complements the end, where \"Allah is Knowing (*ʿalīm*) of all things.\" The final āyah adds, \"Indeed, Allah knows the unseen of the heavens and the earth; and Allah is Seeing of what you do.\" Across these two sections we are given as full a picture of Allah's knowledge as people can grasp.",
+            "These sections also teach respect for Allah and His Messenger by censuring raising one's voice above the Messenger's, calling to him from behind the chambers, and acting as though accepting Islam were a favor to the Messenger, when it is a favor from Allah upon them."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Section [B] deals with problems that arise from strife within the community, and how to reconcile and avoid them to cultivate faith. We are told to verify reports, lest we harm people out of ignorance and become regretful. We are told that if the Messenger were to obey us (*yuṭīʿukum*) in much of the matter, we would be in difficulty. We are taught how to make peace between two fighting groups, and reminded of the brotherhood of faith: \"The believers (*al-muʾminūna*) are but brothers, so make settlement between your brothers. And fear Allah (*ittaqū-llāha*) that you may receive mercy.\"",
+            "In [B′], the lessons turn to matters outside the community, and how we come to faith in them. People are made into nations and tribes so that they may know one another, and the most noble of us is the most righteous (*atqākum*). We are taught the difference between submitting (*islām*) and faith entering the heart (*īmān*), and told that if we obey (*tuṭīʿū*) Allah and His Messenger, our deeds will not be lessened.",
+            "Allah then sums up what it means to be a believer: \"The believers (*al-muʾminūna*) are only the ones who have believed in Allah and His Messenger and then doubt not but strive with their properties and their lives in the cause of Allah. It is those who are the truthful.\""
+          ]
+        },
+        "C": {
+          "heading": "C",
+          "paragraphs": [
+            "At the center of the *sūrah* is a list of traits to avoid in order to protect and grow our faith: ridiculing others, insulting them with nicknames, assuming the worst of them, spying on them and backbiting. Whoever does not repent (*yatub*) is among the wrongdoers. But whoever sees the error of his ways will find that Allah is Accepting of repentance (*tawwāb*) and Merciful."
+          ]
+        }
+      }
+    }
+  ]
+}

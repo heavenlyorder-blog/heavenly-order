@@ -1,0 +1,360 @@
+{
+  "surah": 31,
+  "name": "Luqmān",
+  "englishName": "Luqmān",
+  "arabicName": "لقمان",
+  "ayahCount": 34,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 30,
+      "name": "ar-Rūm"
+    },
+    "next": {
+      "surah": 32,
+      "name": "as-Sajdah"
+    }
+  },
+  "readings": [
+    {
+      "id": "sixteen-parts",
+      "label": "Sixteen parts",
+      "shape": "parallel",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The message",
+          "from": 1,
+          "to": 3,
+          "endWord": 2
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Believers",
+          "from": 3,
+          "to": 5,
+          "startWord": 3,
+          "enStartsAt": "for the doers of good"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Disbelievers",
+          "from": 6,
+          "to": 7
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Reward and creation",
+          "from": 8,
+          "to": 11
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Advice of Luqmān",
+          "from": 12,
+          "to": 13
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Parent-child relationship",
+          "from": 14,
+          "to": 15
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Advice of Luqmān",
+          "from": 16,
+          "to": 19
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Control; hidden and apparent blessings",
+          "from": 20,
+          "to": 20,
+          "words": [
+            1,
+            17
+          ],
+          "enStartsAt": "",
+          "innerStructure": "H"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Acting without guidance or scripture",
+          "from": 20,
+          "to": 21,
+          "startWord": 18,
+          "enStartsAt": "But of the people"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Belief",
+          "from": 22,
+          "to": 22
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Disbelief",
+          "from": 23,
+          "to": 24
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Allah owns the heavens and the earth",
+          "from": 25,
+          "to": 32
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Advice of Allah",
+          "from": 33,
+          "to": 33,
+          "words": [
+            1,
+            4
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Parent-child relationship",
+          "from": 33,
+          "to": 33,
+          "words": [
+            5,
+            18
+          ],
+          "enStartsAt": "and fear a Day"
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "Advice of Allah",
+          "from": 33,
+          "to": 33,
+          "words": [
+            19,
+            30
+          ],
+          "enStartsAt": "Indeed, the promise"
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Control; hidden and apparent blessings",
+          "from": 34,
+          "to": 34,
+          "innerStructure": "H"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins by describing the Quran as *al-kitāb al-ḥakīm* (the wise Book) and *hudan* (guidance). The parallel āyāt speak of those who dispute without knowledge, *hudan* (guidance) or *kitābin munīr* (an enlightening Book). They reject guidance and would rather follow tradition, even if Satan is calling them to the Fire."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "The wise Book is for the *muḥsinīn* (doers of good). The āyāt go on to describe them as people who establish prayer, give *zakāh* and are certain of the Hereafter. The corresponding section describes the outcome of that belief: whoever submits himself to Allah while he is a *muḥsin* (doer of good) has grasped the most trustworthy handhold."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "As often in the Quran, āyāt about believers are followed at once by the disbelievers. They are first described as acting \"without knowledge\" and will have *ʿadhābun muhīn* (a humiliating punishment). Because they mock the revelation, they are given \"good tidings\" of *ʿadhābin alīm* (a painful punishment). The later section sets their lack of knowledge against Allah's knowledge of what is within the breasts, and tells them they will be forced into *ʿadhābin ghalīẓ* (a massive punishment)."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "Next come āyāt promising the believers a great reward, one so great that a listener might doubt it. Allah says, \"the promise of Allah is *ḥaqq* (truth),\" and the reward comes from *al-ʿAzīz al-Ḥakīm* (the Exalted in Might, the Wise). The rest of the section shows His power to create and challenges the disbelievers to show what anyone else has created: \"This is the creation of Allah (*khalqu-llāh*).\"",
+            "The corresponding section shows the disbelievers conceding. Asked who created the heavens and the earth, they say, \"Allah.\" Allah adds that He also owns it all, again naming Himself *al-ʿAzīz al-Ḥakīm*. The One who can create and own all this is more than able to fulfill His promise of a great reward: \"That is because Allah is the *Ḥaqq* (Truth).\""
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "Section [E] highlights the wisdom of Luqmān and his advice to his son: \"Do not associate anything with Allah. Indeed, association is great injustice.\" Section [E′] is the advice, or more precisely the guidance, of Allah: \"O mankind, fear your Lord,\" which complements the advice of Luqmān."
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "Both sections emphasize the parent-child relationship. Mankind is enjoined to be good to *wālidayhi* (his parents), but not to obey them in associating partners with Allah. The linked passage warns of a Day when no *wālid* (father) will avail his child, nor a child his father. A believer should treat his parents well, but never at the cost of worshipping Allah alone, because obeying parents over Allah will not help anyone on the Day of Judgment."
+          ]
+        },
+        "G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "Again the advice of Luqmān is set against the advice of Allah. Luqmān's advice to his son covers Allah's knowledge, acts of worship, character and manners. Complementing it, Allah warns us not to be deluded by the worldly life or deceived by the Deceiver, Satan."
+          ]
+        },
+        "H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "The final pair shows Allah's complete control and how He grants His blessings both openly and hidden. Section [H] begins, \"Do you not see that Allah has made subject to you whatever is in the heavens and whatever is in the earth?\" Section [H′] begins, \"Indeed, Allah has knowledge of the Hour and sends down the rain and knows what is in the wombs.\" Just as rain brings hidden seeds in the earth to life, Allah knows the hidden child growing in the womb.",
+            "[H] continues, \"and amply bestowed upon you His favors, apparent and unapparent.\" This matches the end of the *sūrah*: \"no soul perceives what it will earn tomorrow, and no soul perceives in what land it will die.\" Our provision and how we earn it can be seen and recognized, but where we die stays unknown until the last moment."
+          ]
+        }
+      },
+      "innerStructures": {
+        "H": {
+          "appliesTo": [
+            "H",
+            "H′"
+          ],
+          "views": [
+            {
+              "id": "h-parallel",
+              "label": "Eight parts",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "H1",
+                  "pair": "H1",
+                  "title": "The heavens made subject to you",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "H2",
+                  "pair": "H2",
+                  "title": "And whatever is in the earth",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    10,
+                    12
+                  ],
+                  "enStartsAt": "and whatever is in the earth"
+                },
+                {
+                  "label": "H3",
+                  "pair": "H3",
+                  "title": "His favors, apparent",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    13,
+                    16
+                  ],
+                  "enStartsAt": "and amply bestowed"
+                },
+                {
+                  "label": "H4",
+                  "pair": "H4",
+                  "title": "And unapparent",
+                  "from": 20,
+                  "to": 20,
+                  "words": [
+                    17,
+                    17
+                  ],
+                  "enStartsAt": "and unapparent"
+                },
+                {
+                  "label": "H1′",
+                  "pair": "H1",
+                  "title": "Knowledge of the Hour; He sends down rain",
+                  "from": 34,
+                  "to": 34,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "H2′",
+                  "pair": "H2",
+                  "title": "He knows what is in the wombs",
+                  "from": 34,
+                  "to": 34,
+                  "words": [
+                    8,
+                    11
+                  ],
+                  "enStartsAt": "and knows what is in the wombs"
+                },
+                {
+                  "label": "H3′",
+                  "pair": "H3",
+                  "title": "No soul knows what it will earn tomorrow",
+                  "from": 34,
+                  "to": 34,
+                  "words": [
+                    12,
+                    17
+                  ],
+                  "enStartsAt": "And no soul perceives what"
+                },
+                {
+                  "label": "H4′",
+                  "pair": "H4",
+                  "title": "No soul knows in what land it will die",
+                  "from": 34,
+                  "to": 34,
+                  "words": [
+                    18,
+                    27
+                  ],
+                  "enStartsAt": "and no soul perceives in what land"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "h-parallel:H1": {
+          "heading": "H1 and H1′",
+          "paragraphs": [
+            "Whatever is in the heavens, made subject to us, pairs with the knowledge of the Hour and the rain Allah sends down from the sky."
+          ]
+        },
+        "h-parallel:H2": {
+          "heading": "H2 and H2′",
+          "paragraphs": [
+            "Whatever is in the earth pairs with what is in the wombs. Just as rain brings hidden seeds in the earth to life, Allah knows the hidden child in the womb."
+          ]
+        },
+        "h-parallel:H3": {
+          "heading": "H3 and H3′",
+          "paragraphs": [
+            "His apparent favors pair with what a soul will earn tomorrow. Our provision and how we earn it can be seen."
+          ]
+        },
+        "h-parallel:H4": {
+          "heading": "H4 and H4′",
+          "paragraphs": [
+            "His unapparent favors pair with the land in which a soul will die, which stays hidden until the last moment."
+          ]
+        }
+      }
+    }
+  ]
+}

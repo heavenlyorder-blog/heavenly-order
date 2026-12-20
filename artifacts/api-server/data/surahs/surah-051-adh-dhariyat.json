@@ -1,0 +1,166 @@
+{
+  "surah": 51,
+  "name": "adh-Dhāriyāt",
+  "englishName": "The Scatterers",
+  "arabicName": "الذاريات",
+  "ayahCount": 60,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 50,
+      "name": "Qāf"
+    },
+    "next": {
+      "surah": 52,
+      "name": "aṭ-Ṭūr"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "thirteen-parts",
+      "label": "Thirteen parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "The promise is true",
+          "from": 1,
+          "to": 5
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Accounting is coming",
+          "from": 6,
+          "to": 6
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Disbelievers are deluded and arrogant",
+          "from": 7,
+          "to": 14
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "The God-conscious",
+          "from": 15,
+          "to": 19
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "The earth and the heaven",
+          "from": 20,
+          "to": 23
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Evidence of Allah's mercy",
+          "from": 24,
+          "to": 30
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Mercy amid punishment",
+          "from": 31,
+          "to": 37
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Evidence of Allah's punishment",
+          "from": 38,
+          "to": 46
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "The heaven and the earth",
+          "from": 47,
+          "to": 49
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Flee to Allah and worship Him",
+          "from": 50,
+          "to": 51
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Disbelievers avoiding their purpose in life",
+          "from": 52,
+          "to": 58
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "An example of accounting",
+          "from": 59,
+          "to": 59
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Be warned of a promised Day",
+          "from": 60,
+          "to": 60
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins with a series of oaths leading to what the disbelievers deny: \"Indeed, what you are promised (*tūʿadūna*) is true.\" The final āyah repeats the promise with its details: \"And woe to those who have disbelieved from their Day which they are promised (*yūʿadūna*).\""
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "After the promise, Allah says, \"And indeed, the recompense is to occur.\" Accounting is coming, and nothing can stop it. The linked āyah gives an example of that accounting for the disbelievers: \"And indeed, for those who have wronged is a portion [of punishment] like the portion of their predecessors, so let them not impatiently urge Me.\""
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Again an oath opens the section, and its conclusion is that the disbelievers cannot agree on what they say about the Messenger or the Quran. In their delusion and arrogance, they reach for any reason to deny the truth. Near the end of the *sūrah* we see where this leads. The same people call the Messenger \"a magician or a madman,\" since they cannot agree on the terms of their disbelief, and, more importantly, they turn away from their true purpose: to worship Allah."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "After describing the disbelievers, Allah turns to the God-conscious and praises their righteous efforts, especially intimate deeds that bring a worshipper close to Him, like prayer in the night and seeking forgiveness before dawn. In the complementary section, the Messenger twice assures his audience, \"Indeed, I am to you from Him a clear warner,\" urging them to \"flee to Allah\" and not to \"make [as equal] with Allah another deity.\""
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "Both sections speak of the signs in the heaven (*as-samāʾ*), the earth (*al-arḍ*), and even within ourselves."
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "The *sūrah* turns to a story of Ibrāhīm. Guests come to him but refuse his hospitality, then reveal that they are angels with good news for the elderly couple, his wife barren (*ʿaqīm*): they will be given a knowledgeable son.",
+            "In stark contrast, the other side of the *sūrah* tells of nation after nation who opposed their messengers and were destroyed. Instead of mercy and new life, there is punishment. There is even a subtle call back to the words of Ibrāhīm's wife, when the wind that destroyed ʿĀd is called barren (*al-ʿaqīm*)."
+          ]
+        },
+        "G": {
+          "heading": "G",
+          "paragraphs": [
+            "The center tells of a worldly destruction in which those who had faith were saved. The angels tell Ibrāhīm that they are sent to rain stones upon the criminal people of Lot, but unlike the other nations mentioned later, they also speak of the believers who were brought out and spared. The *sūrah* centers on a story holding both mercy and punishment, as emphasized throughout the outer sections."
+          ]
+        }
+      }
+    }
+  ]
+}

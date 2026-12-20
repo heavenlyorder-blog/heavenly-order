@@ -1,0 +1,1743 @@
+{
+  "surah": 19,
+  "name": "Maryam",
+  "englishName": "Mary",
+  "arabicName": "مريم",
+  "ayahCount": 98,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 18,
+      "name": "al-Kahf"
+    },
+    "next": {
+      "surah": 20,
+      "name": "Ṭā Hā"
+    }
+  },
+  "readings": [
+    {
+      "id": "five-parts",
+      "label": "Five parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "Opening",
+          "pair": null,
+          "role": "opening",
+          "title": "Kāf Hā Yā ʿAyn Ṣād",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Divine intervention at birth",
+          "from": 2,
+          "to": 40,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Ibrāhīm and his father",
+          "from": 41,
+          "to": 50,
+          "innerStructure": "B"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Our forefathers in faith",
+          "from": 51,
+          "to": 58,
+          "innerStructure": "C"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The path to salvation",
+          "from": 59,
+          "to": 65,
+          "innerStructure": "B′"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Denying the true reality",
+          "from": 66,
+          "to": 98,
+          "innerStructure": "A′"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins with two stories of children born with divine help. In each, there is concern for the immediate future. Zakariyyā wants someone to inherit from him and carry on his legacy, while Maryam wants to avoid any aspersions against her honor. The corresponding section shows a complete lack of concern for the far future, the Afterlife. The disbelievers are quoted again and again disregarding their next life, which leads to a lack of urgency in this life as well.",
+            "The final section declares attributing a son to Allah a great blasphemy, repeating the word *walad* (son) three times in quick succession. This recalls the only other use of the word, at the end of section [A]: \"It is not [befitting] for Allah to take a son.\"",
+            "The parallels between the stories of Zakariyyā and Maryam are a subtle argument against the divinity of ʿĪsā. This supplements the clear statements made in the concluding section."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "The story of Ibrāhīm and his father is paired with the section outlining the path to salvation. Just as Ibrāhīm gave his father clear arguments for accepting the truth, section [B′] lays out the options one has when choosing between guidance and misguidance. Section [B] tells us why we should accept guidance, and section [B′] tells us the outcome of that choice."
+          ]
+        },
+        "C": {
+          "heading": "C",
+          "paragraphs": [
+            "At the center of this *sūrah* is the section about our forefathers in monotheism. Of particular note is the repeated use of *nabiyy* (prophet) throughout the passage. By mentioning so many prophets together, each with their own miraculous story, it drives home the point that ʿĪsā is not a god. ʿĪsā described himself the same way when he introduced himself to the world as a *nabiyy* (prophet)."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "zakariyya-ring",
+              "label": "Nine parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "A mention of the mercy to Zakariyyā",
+                  "from": 2,
+                  "to": 2
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "A private call to his Lord",
+                  "from": 3,
+                  "to": 3
+                },
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "title": "Old age and a barren wife",
+                  "from": 4,
+                  "to": 5,
+                  "endWord": 8
+                },
+                {
+                  "label": "A4",
+                  "pair": "A4",
+                  "title": "An heir to inherit from him",
+                  "from": 5,
+                  "to": 6,
+                  "startWord": 9,
+                  "enStartsAt": "so give me",
+                  "endWord": 5
+                },
+                {
+                  "label": "A5",
+                  "pair": "A5",
+                  "title": "Make him pleasing",
+                  "from": 6,
+                  "to": 6,
+                  "words": [
+                    6,
+                    8
+                  ],
+                  "enStartsAt": "And make him"
+                },
+                {
+                  "label": "A4′",
+                  "pair": "A4",
+                  "title": "Good news of Yaḥyā",
+                  "from": 7,
+                  "to": 7
+                },
+                {
+                  "label": "A3′",
+                  "pair": "A3",
+                  "title": "\"How, with a barren wife and old age?\"",
+                  "from": 8,
+                  "to": 9
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "title": "A sign: not speaking for three nights",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "He signals them to glorify Allah",
+                  "from": 11,
+                  "to": 11
+                }
+              ]
+            },
+            {
+              "id": "yahya-ring",
+              "label": "Five parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A6",
+                  "pair": "A6",
+                  "title": "Take the Scripture; wisdom as a boy",
+                  "from": 12,
+                  "to": 12
+                },
+                {
+                  "label": "A7",
+                  "pair": "A7",
+                  "title": "Affection and purity",
+                  "from": 13,
+                  "to": 13,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A8",
+                  "pair": "A8",
+                  "title": "Fearing Allah",
+                  "from": 13,
+                  "to": 13,
+                  "words": [
+                    5,
+                    6
+                  ],
+                  "enStartsAt": "and he was fearing"
+                },
+                {
+                  "label": "A7′",
+                  "pair": "A7",
+                  "title": "Dutiful, not a disobedient tyrant",
+                  "from": 14,
+                  "to": 14
+                },
+                {
+                  "label": "A6′",
+                  "pair": "A6",
+                  "title": "Peace on him: born, dies, raised",
+                  "from": 15,
+                  "to": 15
+                }
+              ]
+            },
+            {
+              "id": "maryam-parallel",
+              "label": "Ten parts",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A9",
+                  "pair": "A9",
+                  "title": "Maryam withdraws to the east",
+                  "from": 16,
+                  "to": 16
+                },
+                {
+                  "label": "A10",
+                  "pair": "A10",
+                  "title": "She takes a screen",
+                  "from": 17,
+                  "to": 17,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A11",
+                  "pair": "A11",
+                  "title": "The angel and the news of a pure boy",
+                  "from": 17,
+                  "to": 19,
+                  "startWord": 5,
+                  "enStartsAt": "Then We sent"
+                },
+                {
+                  "label": "A12",
+                  "pair": "A12",
+                  "title": "\"How can I have a boy?\"",
+                  "from": 20,
+                  "to": 20
+                },
+                {
+                  "label": "A13",
+                  "pair": "A13",
+                  "title": "Easy for Me: a sign and a mercy",
+                  "from": 21,
+                  "to": 21
+                },
+                {
+                  "label": "A9′",
+                  "pair": "A9",
+                  "title": "She withdraws with him to a remote place",
+                  "from": 22,
+                  "to": 22
+                },
+                {
+                  "label": "A10′",
+                  "pair": "A10",
+                  "title": "Labour at the palm tree",
+                  "from": 23,
+                  "to": 23
+                },
+                {
+                  "label": "A11′",
+                  "pair": "A11",
+                  "title": "A stream and fresh dates",
+                  "from": 24,
+                  "to": 26,
+                  "endWord": 4
+                },
+                {
+                  "label": "A12′",
+                  "pair": "A12",
+                  "title": "The vow of silence and her people",
+                  "from": 26,
+                  "to": 29,
+                  "startWord": 5,
+                  "enStartsAt": "And if you see",
+                  "innerStructure": "A12′"
+                },
+                {
+                  "label": "A13′",
+                  "pair": "A13",
+                  "title": "ʿĪsā speaks from the cradle",
+                  "from": 30,
+                  "to": 34,
+                  "endWord": 4,
+                  "innerStructure": "A13′"
+                }
+              ]
+            },
+            {
+              "id": "son-parallel",
+              "label": "Eight parts",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A14",
+                  "pair": "A14",
+                  "title": "The word of truth they dispute",
+                  "from": 34,
+                  "to": 34,
+                  "words": [
+                    5,
+                    9
+                  ],
+                  "enStartsAt": "the word of truth"
+                },
+                {
+                  "label": "A15",
+                  "pair": "A15",
+                  "title": "Allah does not take a son",
+                  "from": 35,
+                  "to": 35,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A16",
+                  "pair": "A16",
+                  "title": "\"Be,\" and it is",
+                  "from": 35,
+                  "to": 35,
+                  "words": [
+                    9,
+                    16
+                  ],
+                  "enStartsAt": "When He decrees"
+                },
+                {
+                  "label": "A17",
+                  "pair": "A17",
+                  "title": "\"Allah is my Lord and your Lord\"",
+                  "from": 36,
+                  "to": 36
+                },
+                {
+                  "label": "A14′",
+                  "pair": "A14",
+                  "title": "The factions differed",
+                  "from": 37,
+                  "to": 37,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A15′",
+                  "pair": "A15",
+                  "title": "Woe to those who disbelieved",
+                  "from": 37,
+                  "to": 38,
+                  "startWord": 5,
+                  "enStartsAt": "so woe"
+                },
+                {
+                  "label": "A16′",
+                  "pair": "A16",
+                  "title": "The Day of Regret",
+                  "from": 39,
+                  "to": 39
+                },
+                {
+                  "label": "A17′",
+                  "pair": "A17",
+                  "title": "We inherit the earth; all return to Us",
+                  "from": 40,
+                  "to": 40
+                }
+              ]
+            },
+            {
+              "id": "zakariyya-maryam-parallel",
+              "label": "Twenty-six parts",
+              "shape": "parallel",
+              "credit": "Based on a proposal by Bilal Gökkir in *Form and Structure of Sura Maryam*",
+              "parts": [
+                {
+                  "label": "A20",
+                  "pair": "A20",
+                  "title": "The mention of Zakariyyā",
+                  "from": 2,
+                  "to": 2
+                },
+                {
+                  "label": "A21",
+                  "pair": "A21",
+                  "title": "A private call to his Lord",
+                  "from": 3,
+                  "to": 3
+                },
+                {
+                  "label": "A22",
+                  "pair": "A22",
+                  "title": "Weak bones, a barren wife: his fear",
+                  "from": 4,
+                  "to": 5,
+                  "endWord": 8
+                },
+                {
+                  "label": "A23",
+                  "pair": "A23",
+                  "title": "\"Give me an heir,\" then good news of Yaḥyā",
+                  "from": 5,
+                  "to": 7,
+                  "startWord": 9,
+                  "enStartsAt": "so give me"
+                },
+                {
+                  "label": "A24",
+                  "pair": "A24",
+                  "title": "\"How will I have a boy?\" Old and barren",
+                  "from": 8,
+                  "to": 8
+                },
+                {
+                  "label": "A25",
+                  "pair": "A25",
+                  "title": "\"Thus… your Lord says, it is easy for Me\"",
+                  "from": 9,
+                  "to": 9,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A26",
+                  "pair": "A26",
+                  "title": "Created before, when he was nothing",
+                  "from": 9,
+                  "to": 9,
+                  "words": [
+                    8,
+                    14
+                  ],
+                  "enStartsAt": "for I created you"
+                },
+                {
+                  "label": "A27",
+                  "pair": "A27",
+                  "title": "His sign: three nights without speaking",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "A28",
+                  "pair": "A28",
+                  "title": "Out to his people, he signals to them",
+                  "from": 11,
+                  "to": 11
+                },
+                {
+                  "label": "A29",
+                  "pair": "A29",
+                  "title": "Yaḥyā takes the Scripture; wisdom as a boy",
+                  "from": 12,
+                  "to": 12
+                },
+                {
+                  "label": "A30",
+                  "pair": "A30",
+                  "title": "Affection, purity, fearing Allah",
+                  "from": 13,
+                  "to": 13
+                },
+                {
+                  "label": "A31",
+                  "pair": "A31",
+                  "title": "Dutiful to his parents, not a tyrant",
+                  "from": 14,
+                  "to": 14
+                },
+                {
+                  "label": "A32",
+                  "pair": "A32",
+                  "title": "Peace on him: born, dies, raised alive",
+                  "from": 15,
+                  "to": 15
+                },
+                {
+                  "label": "A20′",
+                  "pair": "A20",
+                  "title": "The mention of Maryam",
+                  "from": 16,
+                  "to": 16,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A21′",
+                  "pair": "A21",
+                  "title": "She withdraws behind a screen",
+                  "from": 16,
+                  "to": 17,
+                  "startWord": 5,
+                  "enStartsAt": "when she withdrew",
+                  "endWord": 4
+                },
+                {
+                  "label": "A22′",
+                  "pair": "A22",
+                  "title": "The angel appears; she seeks refuge",
+                  "from": 17,
+                  "to": 18,
+                  "startWord": 5,
+                  "enStartsAt": "Then We sent"
+                },
+                {
+                  "label": "A23′",
+                  "pair": "A23",
+                  "title": "\"To give you a pure boy\"",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "A24′",
+                  "pair": "A24",
+                  "title": "\"How can I have a boy?\" Untouched and chaste",
+                  "from": 20,
+                  "to": 20
+                },
+                {
+                  "label": "A25′",
+                  "pair": "A25",
+                  "title": "\"Thus… your Lord says, it is easy for Me\"",
+                  "from": 21,
+                  "to": 21
+                },
+                {
+                  "label": "A26′",
+                  "pair": "A26",
+                  "title": "Conceiving and labour: \"I wish I had died… forgotten\"",
+                  "from": 22,
+                  "to": 23
+                },
+                {
+                  "label": "A27′",
+                  "pair": "A27",
+                  "title": "Stream and dates, then her vow of silence",
+                  "from": 24,
+                  "to": 26
+                },
+                {
+                  "label": "A28′",
+                  "pair": "A28",
+                  "title": "To her people with him; she points to him",
+                  "from": 27,
+                  "to": 29
+                },
+                {
+                  "label": "A29′",
+                  "pair": "A29",
+                  "title": "ʿĪsā given the Scripture, made a prophet",
+                  "from": 30,
+                  "to": 30
+                },
+                {
+                  "label": "A30′",
+                  "pair": "A30",
+                  "title": "Blessed; enjoined prayer and *zakāt*",
+                  "from": 31,
+                  "to": 31
+                },
+                {
+                  "label": "A31′",
+                  "pair": "A31",
+                  "title": "Dutiful to his mother, not a tyrant",
+                  "from": 32,
+                  "to": 32
+                },
+                {
+                  "label": "A32′",
+                  "pair": "A32",
+                  "title": "Peace on him: born, dies, raised. \"That is ʿĪsā\"",
+                  "from": 33,
+                  "to": 34,
+                  "endWord": 4
+                }
+              ]
+            }
+          ]
+        },
+        "A12′": {
+          "appliesTo": [
+            "A12′"
+          ],
+          "views": [
+            {
+              "id": "a12-mirror",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A12.1",
+                  "pair": "A12.1",
+                  "title": "The vow not to speak",
+                  "from": 26,
+                  "to": 26,
+                  "words": [
+                    5,
+                    18
+                  ],
+                  "enStartsAt": "And if you see"
+                },
+                {
+                  "label": "A12.2",
+                  "pair": "A12.2",
+                  "title": "She brings him to her people",
+                  "from": 27,
+                  "to": 27,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A12.3",
+                  "pair": "A12.3",
+                  "title": "\"You have done a thing unprecedented\"",
+                  "from": 27,
+                  "to": 27,
+                  "words": [
+                    5,
+                    10
+                  ],
+                  "enStartsAt": "They said"
+                },
+                {
+                  "label": "A12.3′",
+                  "pair": "A12.3",
+                  "title": "\"Nor was your mother unchaste\"",
+                  "from": 28,
+                  "to": 28
+                },
+                {
+                  "label": "A12.2′",
+                  "pair": "A12.2",
+                  "title": "She points to him",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    1,
+                    2
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A12.1′",
+                  "pair": "A12.1",
+                  "title": "\"How can we speak to a child?\"",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    3,
+                    10
+                  ],
+                  "enStartsAt": "They said"
+                }
+              ]
+            }
+          ]
+        },
+        "A13′": {
+          "appliesTo": [
+            "A13′"
+          ],
+          "views": [
+            {
+              "id": "a13-mirror",
+              "label": "Eight parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A13.1",
+                  "pair": "A13.1",
+                  "title": "\"I am the servant of Allah\"",
+                  "from": 30,
+                  "to": 30,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A13.2",
+                  "pair": "A13.2",
+                  "title": "Given the Scripture",
+                  "from": 30,
+                  "to": 30,
+                  "words": [
+                    5,
+                    6
+                  ],
+                  "enStartsAt": "He has given me"
+                },
+                {
+                  "label": "A13.3",
+                  "pair": "A13.3",
+                  "title": "A prophet, blessed wherever he is",
+                  "from": 30,
+                  "to": 31,
+                  "startWord": 7,
+                  "enStartsAt": "and made me a prophet",
+                  "endWord": 5
+                },
+                {
+                  "label": "A13.4",
+                  "pair": "A13.4",
+                  "title": "Prayer and *zakāt* while alive",
+                  "from": 31,
+                  "to": 31,
+                  "words": [
+                    6,
+                    11
+                  ],
+                  "enStartsAt": "and has enjoined"
+                },
+                {
+                  "label": "A13.4′",
+                  "pair": "A13.4",
+                  "title": "Dutiful to his mother",
+                  "from": 32,
+                  "to": 32,
+                  "words": [
+                    1,
+                    2
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A13.3′",
+                  "pair": "A13.3",
+                  "title": "Not a wretched tyrant",
+                  "from": 32,
+                  "to": 32,
+                  "words": [
+                    3,
+                    6
+                  ],
+                  "enStartsAt": "and He has not made me"
+                },
+                {
+                  "label": "A13.2′",
+                  "pair": "A13.2",
+                  "title": "Peace on him: born, dies, raised",
+                  "from": 33,
+                  "to": 33
+                },
+                {
+                  "label": "A13.1′",
+                  "pair": "A13.1",
+                  "title": "That is ʿĪsā, son of Maryam",
+                  "from": 34,
+                  "to": 34,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "b-mirror",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "title": "Losing connection to his father",
+                  "from": 41,
+                  "to": 46,
+                  "innerStructure": "B1"
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "title": "Leaving family",
+                  "from": 47,
+                  "to": 48,
+                  "endWord": 6,
+                  "innerStructure": "B2"
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "title": "Leaving community",
+                  "from": 48,
+                  "to": 49,
+                  "startWord": 7,
+                  "enStartsAt": "and will invoke my Lord",
+                  "endWord": 7,
+                  "innerStructure": "B2"
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "title": "Granted children and grandchildren",
+                  "from": 49,
+                  "to": 50,
+                  "startWord": 8,
+                  "enStartsAt": "We gave him",
+                  "innerStructure": "B1′"
+                }
+              ]
+            }
+          ]
+        },
+        "B1": {
+          "appliesTo": [
+            "B1"
+          ],
+          "views": [
+            {
+              "id": "b1-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "B1.1",
+                  "pair": "B1.1",
+                  "title": "Prophethood",
+                  "from": 41,
+                  "to": 41
+                },
+                {
+                  "label": "B1.2",
+                  "pair": "B1.2",
+                  "title": "Ibrāhīm's plea to his father",
+                  "from": 42,
+                  "to": 45,
+                  "innerStructure": "B1.2"
+                },
+                {
+                  "label": "B1.1′",
+                  "pair": "B1.1",
+                  "title": "Rejecting idols",
+                  "from": 46,
+                  "to": 46
+                }
+              ]
+            }
+          ]
+        },
+        "B1.2": {
+          "appliesTo": [
+            "B1.2"
+          ],
+          "views": [
+            {
+              "id": "b12-parallel",
+              "label": "Four parts",
+              "shape": "parallel",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "B1.2.1",
+                  "pair": "B1.2.1",
+                  "title": "Worship: what does not hear or see",
+                  "from": 42,
+                  "to": 42
+                },
+                {
+                  "label": "B1.2.2",
+                  "pair": "B1.2.2",
+                  "title": "Rationale: knowledge has come to me",
+                  "from": 43,
+                  "to": 43
+                },
+                {
+                  "label": "B1.2.1′",
+                  "pair": "B1.2.1",
+                  "title": "Worship: do not worship Satan",
+                  "from": 44,
+                  "to": 44
+                },
+                {
+                  "label": "B1.2.2′",
+                  "pair": "B1.2.2",
+                  "title": "Rationale: I fear a punishment for you",
+                  "from": 45,
+                  "to": 45
+                }
+              ]
+            }
+          ]
+        },
+        "B2": {
+          "appliesTo": [
+            "B2",
+            "B2′"
+          ],
+          "views": [
+            {
+              "id": "b2-parallel",
+              "label": "Four parts",
+              "shape": "parallel",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "B2.1",
+                  "pair": "B2.1",
+                  "title": "A prayer for his father",
+                  "from": 47,
+                  "to": 47
+                },
+                {
+                  "label": "B2.2",
+                  "pair": "B2.2",
+                  "title": "\"I will leave you\"",
+                  "from": 48,
+                  "to": 48,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B2.1′",
+                  "pair": "B2.1",
+                  "title": "\"I will invoke my Lord\"",
+                  "from": 48,
+                  "to": 48,
+                  "words": [
+                    7,
+                    14
+                  ],
+                  "enStartsAt": "and will invoke my Lord"
+                },
+                {
+                  "label": "B2.2′",
+                  "pair": "B2.2",
+                  "title": "He left them",
+                  "from": 49,
+                  "to": 49,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                }
+              ]
+            }
+          ]
+        },
+        "B1′": {
+          "appliesTo": [
+            "B1′"
+          ],
+          "views": [
+            {
+              "id": "b1p-parallel",
+              "label": "Four parts",
+              "shape": "parallel",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "B1.3",
+                  "pair": "B1.3",
+                  "title": "Gifted Isḥāq and Yaʿqūb",
+                  "from": 49,
+                  "to": 49,
+                  "words": [
+                    8,
+                    11
+                  ],
+                  "enStartsAt": "We gave him"
+                },
+                {
+                  "label": "B1.4",
+                  "pair": "B1.4",
+                  "title": "Each made a prophet",
+                  "from": 49,
+                  "to": 49,
+                  "words": [
+                    12,
+                    14
+                  ],
+                  "enStartsAt": "and each"
+                },
+                {
+                  "label": "B1.3′",
+                  "pair": "B1.3",
+                  "title": "Gifted of Our mercy",
+                  "from": 50,
+                  "to": 50,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B1.4′",
+                  "pair": "B1.4",
+                  "title": "A reputation of high honor",
+                  "from": 50,
+                  "to": 50,
+                  "words": [
+                    5,
+                    9
+                  ],
+                  "enStartsAt": "and we made for them"
+                }
+              ]
+            }
+          ]
+        },
+        "C": {
+          "appliesTo": [
+            "C"
+          ],
+          "views": [
+            {
+              "id": "c-ring",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "C1",
+                  "pair": "C1",
+                  "title": "Mūsā and Hārūn",
+                  "from": 51,
+                  "to": 53
+                },
+                {
+                  "label": "C2",
+                  "pair": "C2",
+                  "title": "Ismāʿīl",
+                  "from": 54,
+                  "to": 55
+                },
+                {
+                  "label": "C3",
+                  "pair": "C3",
+                  "title": "Idrīs",
+                  "from": 56,
+                  "to": 57
+                },
+                {
+                  "label": "C4",
+                  "pair": "C4",
+                  "title": "Prophets from the descendants of Ādam",
+                  "from": 58,
+                  "to": 58,
+                  "words": [
+                    1,
+                    10
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "C3′",
+                  "pair": "C3",
+                  "title": "Those carried with Nūḥ",
+                  "from": 58,
+                  "to": 58,
+                  "words": [
+                    11,
+                    14
+                  ],
+                  "enStartsAt": "and of those We carried"
+                },
+                {
+                  "label": "C2′",
+                  "pair": "C2",
+                  "title": "The descendants of Ibrāhīm",
+                  "from": 58,
+                  "to": 58,
+                  "words": [
+                    15,
+                    17
+                  ],
+                  "enStartsAt": "and of the descendants of Abraham"
+                },
+                {
+                  "label": "C1′",
+                  "pair": "C1",
+                  "title": "Isrāʾīl, and those guided and chosen",
+                  "from": 58,
+                  "to": 58,
+                  "words": [
+                    18,
+                    29
+                  ],
+                  "enStartsAt": "and Israel"
+                }
+              ]
+            }
+          ]
+        },
+        "B′": {
+          "appliesTo": [
+            "B′"
+          ],
+          "views": [
+            {
+              "id": "b-prime-ring",
+              "label": "Five parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "B3",
+                  "pair": "B3",
+                  "title": "Choosing misguidance",
+                  "from": 59,
+                  "to": 59
+                },
+                {
+                  "label": "B4",
+                  "pair": "B4",
+                  "title": "Actions for salvation",
+                  "from": 60,
+                  "to": 60,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B5",
+                  "pair": "B5",
+                  "title": "The reward of salvation",
+                  "from": 60,
+                  "to": 63,
+                  "startWord": 7,
+                  "enStartsAt": "for those will enter",
+                  "endWord": 4
+                },
+                {
+                  "label": "B4′",
+                  "pair": "B4",
+                  "title": "Characteristic for salvation",
+                  "from": 63,
+                  "to": 63,
+                  "words": [
+                    5,
+                    9
+                  ],
+                  "enStartsAt": "to those of Our servants"
+                },
+                {
+                  "label": "B3′",
+                  "pair": "B3",
+                  "title": "Choosing guidance",
+                  "from": 64,
+                  "to": 65
+                }
+              ]
+            }
+          ]
+        },
+        "A′": {
+          "appliesTo": [
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "a-prime-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A18",
+                  "pair": "A18",
+                  "title": "Denying resurrection and accountability",
+                  "from": 66,
+                  "to": 74,
+                  "innerStructure": "A18"
+                },
+                {
+                  "label": "A19",
+                  "pair": "A19",
+                  "title": "The reality of resurrection and accountability",
+                  "from": 75,
+                  "to": 82,
+                  "innerStructure": "A19"
+                },
+                {
+                  "label": "A18′",
+                  "pair": "A18",
+                  "title": "Judgment, the great blasphemy and accountability",
+                  "from": 83,
+                  "to": 98,
+                  "innerStructure": "A18′"
+                }
+              ]
+            }
+          ]
+        },
+        "A18": {
+          "appliesTo": [
+            "A18"
+          ],
+          "views": [
+            {
+              "id": "a18-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A18.1",
+                  "pair": "A18.1",
+                  "title": "Denial of resurrection and judgment",
+                  "from": 66,
+                  "to": 71
+                },
+                {
+                  "label": "A18.2",
+                  "pair": "A18.2",
+                  "title": "Fate",
+                  "from": 72,
+                  "to": 72
+                },
+                {
+                  "label": "A18.1′",
+                  "pair": "A18.1",
+                  "title": "Denial of accountability",
+                  "from": 73,
+                  "to": 74
+                }
+              ]
+            }
+          ]
+        },
+        "A19": {
+          "appliesTo": [
+            "A19"
+          ],
+          "views": [
+            {
+              "id": "a19-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A19.1",
+                  "pair": "A19.1",
+                  "title": "Reality of resurrection and judgment",
+                  "from": 75,
+                  "to": 75
+                },
+                {
+                  "label": "A19.2",
+                  "pair": "A19.2",
+                  "title": "Fate of the believers",
+                  "from": 76,
+                  "to": 76
+                },
+                {
+                  "label": "A19.1′",
+                  "pair": "A19.1",
+                  "title": "Reality of accountability",
+                  "from": 77,
+                  "to": 82
+                }
+              ]
+            }
+          ]
+        },
+        "A18′": {
+          "appliesTo": [
+            "A18′"
+          ],
+          "views": [
+            {
+              "id": "a18p-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A18.3",
+                  "pair": "A18.3",
+                  "title": "Judgment",
+                  "from": 83,
+                  "to": 87
+                },
+                {
+                  "label": "A18.4",
+                  "pair": "A18.4",
+                  "title": "The great blasphemy",
+                  "from": 88,
+                  "to": 93
+                },
+                {
+                  "label": "A18.3′",
+                  "pair": "A18.3",
+                  "title": "Accountability",
+                  "from": 94,
+                  "to": 98
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "zakariyya-ring:A1": {
+          "heading": "A1 and A1′",
+          "paragraphs": [
+            "Allah's mention (*dhikr*) of His servant Zakariyyā is paired with Zakariyyā's servants mentioning and praising Allah (*sabbiḥū*)."
+          ]
+        },
+        "zakariyya-ring:A2": {
+          "heading": "A2 and A2′",
+          "paragraphs": [
+            "Zakariyyā begins by calling to Allah quietly so that no one else would hear, and ends the section only able to speak to Allah, with no one else able to hear him even if he wanted."
+          ]
+        },
+        "zakariyya-ring:A3": {
+          "heading": "A3 and A3′",
+          "paragraphs": [
+            "At first Zakariyyā explains that his old age and his wife's barrenness (*ʿāqiran*) mean they cannot have children by their own means. He then repeats these traits, old and barren (*ʿāqiran*), after being surprised with the good news of a son."
+          ]
+        },
+        "zakariyya-ring:A4": {
+          "heading": "A4 and A4′",
+          "paragraphs": [
+            "Zakariyyā prays for an heir who will inherit from him and is then given the good news of one. He is also told that his son will have a unique name, one inherited from no one before him."
+          ]
+        },
+        "zakariyya-ring:A5": {
+          "heading": "A5",
+          "paragraphs": [
+            "The ring centers on being pleasing to Allah (*raḍiyyā*). The motif of a good family runs throughout this *sūrah*, highlighting the importance of praying for righteous children who are pleasing to Allah."
+          ]
+        },
+        "yahya-ring:A6": {
+          "heading": "A6 and A6′",
+          "paragraphs": [
+            "The ring begins with Yaḥyā as a child, the beginning of his life. The corresponding āyah gives the rest of his life span: his death and his resurrection. His entire life is summarized in these paired āyāt."
+          ]
+        },
+        "yahya-ring:A7": {
+          "heading": "A7 and A7′",
+          "paragraphs": [
+            "Both parts give two praiseworthy attributes of Yaḥyā."
+          ]
+        },
+        "yahya-ring:A8": {
+          "heading": "A8",
+          "paragraphs": [
+            "The fifth description of Yaḥyā, in the middle of the ring, is that he was conscious of Allah (*taqiyyā*). Connecting back to the ring on Zakariyyā, the hallmark of a child who is pleasing to Allah (*raḍiyyā*) may be one who is always conscious of Allah (*taqiyyā*)."
+          ]
+        },
+        "maryam-parallel:A9": {
+          "heading": "A9 and A9′",
+          "paragraphs": [
+            "The structure begins with Maryam withdrawing (*intabadhat*) from her family to worship. The corresponding āyah also tells of her withdrawing (*intabadhat*), but this time with a child in her womb, suggesting a connection between pregnancy and increasing in worship."
+          ]
+        },
+        "maryam-parallel:A10": {
+          "heading": "A10 and A10′",
+          "paragraphs": [
+            "Maryam screening herself from people is paired with her labour and delivery. Besides the obvious connection of a woman being in private as she gives birth, there is a contrast between her attempt to be physically hidden when she withdrew for worship and her wish to be forgotten during childbirth."
+          ]
+        },
+        "maryam-parallel:A11": {
+          "heading": "A11 and A11′",
+          "paragraphs": [
+            "In both parts a messenger from Allah is sent to Maryam to give her good news and provide for her. She is given a child in one and food and drink in the other."
+          ]
+        },
+        "maryam-parallel:A12": {
+          "heading": "A12 and A12′",
+          "paragraphs": [
+            "Just as no man (*bashar*) had ever touched Maryam, she later vowed not even to speak to any person (*al-bashar*). We also learn that Maryam was not unchaste (*baghiyyā*), the same way her mother is described (*baghiyyā*)."
+          ]
+        },
+        "maryam-parallel:A13": {
+          "heading": "A13 and A13′",
+          "paragraphs": [
+            "The first half ends with the messenger telling Maryam that Allah will make ʿĪsā a sign (*āyah*) for people. The parallel āyāt show that sign as ʿĪsā speaks from the cradle to defend his mother's honor."
+          ]
+        },
+        "a12-mirror:A12.1": {
+          "heading": "A12.1 and A12.1′",
+          "paragraphs": [
+            "Maryam vowing not to speak (*ukallima*) to anyone is paired with her people's frustration at being asked to speak to (*nukallimu*) a child in the cradle, whom they presume cannot speak."
+          ]
+        },
+        "a12-mirror:A12.2": {
+          "heading": "A12.2 and A12.2′",
+          "paragraphs": [
+            "Both parts describe Maryam with her baby."
+          ]
+        },
+        "a12-mirror:A12.3": {
+          "heading": "A12.3 and A12.3′",
+          "paragraphs": [
+            "The center focuses on the shock of her people upon seeing her with a newborn. They call her by two different names and say she has done a thing unprecedented. The thing is not detailed, but the paired āyah gives an idea of what they were implying."
+          ]
+        },
+        "a13-mirror:A13.1": {
+          "heading": "A13.1 and A13.1′",
+          "paragraphs": [
+            "The outer parts make ʿĪsā's role very clear. He was an honorable servant of Allah, not a god."
+          ]
+        },
+        "a13-mirror:A13.2": {
+          "heading": "A13.2 and A13.2′",
+          "paragraphs": [
+            "By following the guidance of the Scripture, ʿĪsā will have *as-salām* at every point of life, including the Hereafter. Scholars explain that *salām* here is comprehensive: ʿĪsā will be protected from Satan, the punishments of the grave, and the trials of the Day of Judgment."
+          ]
+        },
+        "a13-mirror:A13.3": {
+          "heading": "A13.3 and A13.3′",
+          "paragraphs": [
+            "ʿĪsā tells us what he has and has not been made by Allah. He was made (*jaʿalanī*) a prophet and blessed wherever he goes, and was not made (*lam yajʿalnī*) arrogant and defiant."
+          ]
+        },
+        "a13-mirror:A13.4": {
+          "heading": "A13.4 and A13.4′",
+          "paragraphs": [
+            "The center gives two different timelines for ʿĪsā's tasks. He is to establish prayer and give *zakāt* for as long as he lives, but being dutiful to his mother is not tied to his life. One explanation is that he is foretelling that he would outlive his mother, especially when his second coming is taken into account."
+          ]
+        },
+        "son-parallel:A14": {
+          "heading": "A14 and A14′",
+          "paragraphs": [
+            "The structure begins with a statement about ʿĪsā, \"the word of truth about which they are in dispute.\" The parallel āyah follows the same vein: \"the factions differed [concerning Jesus].\""
+          ]
+        },
+        "son-parallel:A15": {
+          "heading": "A15 and A15′",
+          "paragraphs": [
+            "Allah declares Himself free of the attribution of a son. The corresponding āyāt describe the state of those who keep making this claim: they will clearly \"hear and see\" the truth when they stand before Allah. Allah also describes them as \"in clear error\" (*ḍalāl*), a callback to *al-Fātiḥah*, where many scholars say *aḍ-ḍāllīn* (those astray) refers to the Christians."
+          ]
+        },
+        "son-parallel:A16": {
+          "heading": "A16 and A16′",
+          "paragraphs": [
+            "These parts share vocabulary. Allah says, \"When He decrees an affair\" (*idhā qaḍā amran*), and in the parallel āyah, \"when the matter will be concluded\" (*idh quḍiya al-amru*). This links Allah's ability to decree matters at will, without any need for a son, with the fate of those who do not take this message to heart."
+          ]
+        },
+        "son-parallel:A17": {
+          "heading": "A17 and A17′",
+          "paragraphs": [
+            "The structure ends with a summary of what every prophet was sent to teach: Allah is our Lord, so worship Him. Why? Because we will all be returned to Him for accounting and judgment."
+          ]
+        },
+        "zakariyya-maryam-parallel:A20": {
+          "heading": "A20 and A20′",
+          "paragraphs": [
+            "Both stories open with a mention: \"a mention (*dhikru*) of the mercy of your Lord to His servant Zakariyyā\" and \"mention (*wadhkur*) in the Book Maryam.\""
+          ]
+        },
+        "zakariyya-maryam-parallel:A21": {
+          "heading": "A21 and A21′",
+          "paragraphs": [
+            "Both go into seclusion: Zakariyyā to pray privately, and Maryam to worship."
+          ]
+        },
+        "zakariyya-maryam-parallel:A22": {
+          "heading": "A22 and A22′",
+          "paragraphs": [
+            "Zakariyyā is afraid for the future of his family, and Maryam is afraid for her honor."
+          ]
+        },
+        "zakariyya-maryam-parallel:A23": {
+          "heading": "A23 and A23′",
+          "paragraphs": [
+            "Zakariyyā asks to be gifted (*hab lī*) a child and is granted a boy (*ghulām*). Maryam is told that she is being gifted (*li-ahaba laki*) a boy (*ghulām*)."
+          ]
+        },
+        "zakariyya-maryam-parallel:A24": {
+          "heading": "A24 and A24′",
+          "paragraphs": [
+            "Both ask, \"How can I have a boy\" (*annā yakūnu lī ghulāmun*), and each gives two reasons why it should not be possible."
+          ]
+        },
+        "zakariyya-maryam-parallel:A25": {
+          "heading": "A25 and A25′",
+          "paragraphs": [
+            "Both receive the same reply, nearly word for word: \"Thus [it will be]; your Lord says, 'It is easy for Me'\" (*qāla kadhālika qāla rabbuka huwa ʿalayya hayyinun*)."
+          ]
+        },
+        "zakariyya-maryam-parallel:A26": {
+          "heading": "A26 and A26′",
+          "paragraphs": [
+            "Allah reminds Zakariyyā that He created him when he was nothing, while Maryam wishes she had never existed and was forgotten. The labour and childbirth in these āyāt have no equivalent in the story of Zakariyyā, which may point to the magnitude of childbearing: there is nothing to compare it to."
+          ]
+        },
+        "zakariyya-maryam-parallel:A27": {
+          "heading": "A27 and A27′",
+          "paragraphs": [
+            "Zakariyyā asks for a sign (*āyah*) and is told he will not speak to people for three nights. Maryam does not ask, but is told to vow silence for the day, and ʿĪsā himself is made a sign."
+          ]
+        },
+        "zakariyya-maryam-parallel:A28": {
+          "heading": "A28 and A28′",
+          "paragraphs": [
+            "Zakariyyā goes out to his people (*fa-kharaja ʿalā qawmihi*) and signals to them. Maryam comes to her people (*fa-atat bihi qawmahā*) and points to her child."
+          ]
+        },
+        "zakariyya-maryam-parallel:A29": {
+          "heading": "A29 and A29′",
+          "paragraphs": [
+            "Yaḥyā is told to hold firmly to the Scripture (*al-kitāb*), and ʿĪsā is given the Scripture (*al-kitāb*). Yaḥyā is given wisdom as a child where ʿĪsā is made a prophet, which may support the view that Yaḥyā's wisdom foreshadowed his prophethood."
+          ]
+        },
+        "zakariyya-maryam-parallel:A30": {
+          "heading": "A30 and A30′",
+          "paragraphs": [
+            "Yaḥyā is given affection from Allah, purity (*zakāt*) and consciousness of Allah. ʿĪsā is made blessed wherever he is and is enjoined to pray and give the purifying dues (*az-zakāt*)."
+          ]
+        },
+        "zakariyya-maryam-parallel:A31": {
+          "heading": "A31 and A31′",
+          "paragraphs": [
+            "Both are dutiful to a parent and not tyrants: *wa barran bi-wālidayhi wa lam yakun jabbāran ʿaṣiyyā* and *wa barran bi-wālidatī wa lam yajʿalnī jabbāran shaqiyyā*."
+          ]
+        },
+        "zakariyya-maryam-parallel:A32": {
+          "heading": "A32 and A32′",
+          "paragraphs": [
+            "Both close with peace on the day of birth, the day of death, and the day of being raised alive. Allah juxtaposes the two stories so closely to show that ʿĪsā's miraculous birth is much like the divine intervention in the birth of Yaḥyā. Both were great prophets, but no more than that."
+          ]
+        },
+        "b-mirror:B1": {
+          "heading": "B1 and B1′",
+          "paragraphs": [
+            "Ibrāhīm is tested with his father's polytheism and presents his arguments before being rejected. This is paired with Allah's reward, the good news of not only children but grandchildren. Like Ibrāhīm, who was a man of truth (*ṣiddīqan*) and a prophet (*nabiyyā*), his descendants are made prophets (*nabiyyā*) and given a reputation of high honor (*lisāna ṣidqin ʿaliyyā*), suggesting his lineage will carry on his monotheism. He lost a father but gained so much more."
+          ]
+        },
+        "b-mirror:B2": {
+          "heading": "B2 and B2′",
+          "paragraphs": [
+            "The section centers on Ibrāhīm separating himself from his family and community, specifically from their polytheistic practices. Both parts contain a prayer from Ibrāhīm and his leaving them."
+          ]
+        },
+        "b1-ring:B1.1": {
+          "heading": "B1.1 and B1.1′",
+          "paragraphs": [
+            "The opening tells us who Ibrāhīm is: a man of truth and a prophet of Allah. The corresponding āyah shows his commitment to prophethood and monotheism as he is cast out by his own father for having \"no desire\" for his gods."
+          ]
+        },
+        "b1-ring:B1.2": {
+          "heading": "B1.2",
+          "paragraphs": [
+            "At the center lies Ibrāhīm's argument to his father. Each sentence begins with \"O my father\" (*yā abati*), showing the care behind his words. Twice he speaks of the irrationality of worshipping (*taʿbud*) other than Allah, and twice he gives his reason for saying what could sound harsh to his father."
+          ]
+        },
+        "b12-parallel:B1.2.1": {
+          "heading": "B1.2.1 and B1.2.1′",
+          "paragraphs": [
+            "Both parts are about worship (*taʿbud*). Ibrāhīm asks why his father worships what cannot hear, see or benefit him, then tells him not to worship Satan."
+          ]
+        },
+        "b12-parallel:B1.2.2": {
+          "heading": "B1.2.2 and B1.2.2′",
+          "paragraphs": [
+            "Both parts give Ibrāhīm's reason for speaking plainly: knowledge has come to him that has not come to his father, and he fears a punishment from the Most Merciful will touch him."
+          ]
+        },
+        "b2-parallel:B2.1": {
+          "heading": "B2.1 and B2.1′",
+          "paragraphs": [
+            "Both halves begin with Ibrāhīm turning to his Lord in prayer, and both times he adds a note of hope that his prayer will be answered."
+          ]
+        },
+        "b2-parallel:B2.2": {
+          "heading": "B2.2 and B2.2′",
+          "paragraphs": [
+            "Both halves end with Ibrāhīm leaving his family and community in almost the same words: \"I will leave you and those you invoke other than Allah\" (*wa aʿtazilukum wa mā tadʿūna min dūni-llāhi*) and \"when he had left them and those they worshipped other than Allah\" (*fa-lammā iʿtazalahum wa mā yaʿbudūna min dūni-llāhi*)."
+          ]
+        },
+        "b1p-parallel:B1.3": {
+          "heading": "B1.3 and B1.3′",
+          "paragraphs": [
+            "Both parts begin with Allah saying \"We gave\" (*wahabnā*) something to Ibrāhīm and his family."
+          ]
+        },
+        "b1p-parallel:B1.4": {
+          "heading": "B1.4 and B1.4′",
+          "paragraphs": [
+            "Both parts end with Allah saying \"We made\" (*jaʿalnā*) in reference to the family of Ibrāhīm."
+          ]
+        },
+        "c-ring:C1": {
+          "heading": "C1 and C1′",
+          "paragraphs": [
+            "The descendants of Isrāʾīl (Yaʿqūb) are paired with Mūsā and Hārūn. Yaʿqūb moving to Egypt to be with Yūsuf is the precursor to Mūsā and Hārūn facing Pharaoh there. Mūsā was \"especially chosen\" (*mukhlaṣan*), much like those whom Allah \"chose\" (*ijtabaynā*); the different word for Mūsā may indicate his elevated rank.",
+            "The opening āyāt mention Mūsā's conversation with Allah, and the corresponding part tells us what matters most: the verses of the Most Merciful were recited to him. Finally, Mūsā being gifted his brother Hārūn out of Allah's mercy is paired with the believers falling in prostration, weeping, which may hint at Mūsā's humbled and tearful response."
+          ]
+        },
+        "c-ring:C2": {
+          "heading": "C2 and C2′",
+          "paragraphs": [
+            "The descendants of Ibrāhīm are paired with Ismāʿīl. For the original Arab audience, this was a reminder that, as distant children of Ismāʿīl, they are from the lineage of Ibrāhīm and should be the most eager to revive his pure monotheism."
+          ]
+        },
+        "c-ring:C3": {
+          "heading": "C3 and C3′",
+          "paragraphs": [
+            "Moving toward the center, we find the first prophets who predate Ibrāhīm: Idrīs and Nūḥ. Both are tied to Ādam. Scholars of *tafsīr* describe Idrīs as the first prophet after Ādam, while Nūḥ is called the second father of mankind."
+          ]
+        },
+        "c-ring:C4": {
+          "heading": "C4",
+          "paragraphs": [
+            "At the center of this section and of the *sūrah* is the first human, Ādam. Like ʿĪsā, he was created without a father (and without a mother), and like ʿĪsā, his miraculous creation does not raise him above being a prophet (*nabiyy*)."
+          ]
+        },
+        "b-prime-ring:B3": {
+          "heading": "B3 and B3′",
+          "paragraphs": [
+            "The ring begins and ends with two contrasting groups. The first neglect prayer and follow their desires, while the latter are obedient to the commands of Allah. Unlike the disbelievers, the believer will \"worship Him\" and be patient in that worship."
+          ]
+        },
+        "b-prime-ring:B4": {
+          "heading": "B4 and B4′",
+          "paragraphs": [
+            "These two parts summarize one who is ready for salvation on the Day of Judgment: outward action combined with inner consciousness of Allah in all one does."
+          ]
+        },
+        "b-prime-ring:B5": {
+          "heading": "B5",
+          "paragraphs": [
+            "The center describes the reward in store for those with these qualities. Choose guidance over misguidance, act on it, and Paradise is the reward, by Allah's mercy."
+          ]
+        },
+        "a-prime-ring:A18": {
+          "heading": "A18 and A18′",
+          "paragraphs": [
+            "The opening part says Allah will save those who were conscious of Him (*ittaqaw*), and the corresponding part describes how: He \"will gather the righteous (*al-muttaqīn*) to the Most Merciful as a delegation.\" Both parts also link the disbelievers with the devils (*ash-shayāṭīn*): Allah swears to gather them with the devils, and later says He sent the devils upon them.",
+            "Everyone will be brought to Hell's edge (*wāriduhā*), and from the same root, the criminals will be driven to Hell \"in thirst\" (*wirdan*). Both parts also close with the same question: \"And how many a generation have We destroyed before them\" (*wa kam ahlaknā qablahum min qarnin*). These people boasted of their wealth, but Allah removed them so completely that no trace of them remains."
+          ]
+        },
+        "a-prime-ring:A19": {
+          "heading": "A19",
+          "paragraphs": [
+            "At the center, the reward of the believers is surrounded by the arrogance of the disbelievers. The center acts as a summary of the surrounding parts, touching on the denial, fate and accounting described in more detail around it."
+          ]
+        },
+        "a18-ring:A18.1": {
+          "heading": "A18.1 and A18.1′",
+          "paragraphs": [
+            "The outer parts describe the denial of every kind of accountability. The disbelievers deny being resurrected after death, deny being brought before Allah for judgment, and deny any accountability for their actions in this life or the next."
+          ]
+        },
+        "a18-ring:A18.2": {
+          "heading": "A18.2",
+          "paragraphs": [
+            "The center gives the fate of both believers and disbelievers. Those who feared standing before Allah, and acted on it, will be saved. Those who deny any accounting will be left on their knees before Hellfire."
+          ]
+        },
+        "a19-ring:A19.1": {
+          "heading": "A19.1 and A19.1′",
+          "paragraphs": [
+            "The ring begins with those who are arrogant because of their numbers and wealth, and ends with the disbeliever boasting that he \"will surely be given wealth and children.\" Allah uses the end of the ring to refute this claim. At the start Allah will extend (*madd*) the disbelievers in time and wealth, giving them a false sense of security; at the end He will extend (*madd*) their punishment."
+          ]
+        },
+        "a19-ring:A19.2": {
+          "heading": "A19.2",
+          "paragraphs": [
+            "The center describes the fate of the believers, who did not show the arrogance described around them."
+          ]
+        },
+        "a18p-ring:A18.3": {
+          "heading": "A18.3 and A18.3′",
+          "paragraphs": [
+            "The ring begins by telling the believers not to be impatient over the disbelievers: \"We only count out to them a [limited] number\" (*ʿaddā*). The corresponding part assures them that Allah \"has enumerated them and counted them a [full] counting\" (*ʿaddā*). The righteous (*al-muttaqīn*) are also mentioned in both parts: first gathered to the Most Merciful, then given good tidings through the Quran."
+          ]
+        },
+        "a18p-ring:A18.4": {
+          "heading": "A18.4",
+          "paragraphs": [
+            "The center is the final summary of the argument against the divinity of ʿĪsā. The greatest blasphemy is to associate partners with Allah, and in case the earlier arguments were too subtle, Allah spells out the crime of attributing a son to Him."
+          ]
+        }
+      }
+    }
+  ]
+}

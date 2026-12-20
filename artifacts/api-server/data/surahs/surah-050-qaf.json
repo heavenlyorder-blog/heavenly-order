@@ -1,0 +1,1201 @@
+{
+  "surah": 50,
+  "name": "Qāf",
+  "englishName": "Qāf",
+  "arabicName": "ق",
+  "ayahCount": 45,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 49,
+      "name": "al-Ḥujurāt"
+    },
+    "next": {
+      "surah": 51,
+      "name": "adh-Dhāriyāt"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "thirty-one-parts",
+      "label": "Thirty-one parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Oath by the honored Quran",
+          "from": 1,
+          "to": 1,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Amazed that a warner came from among them",
+          "from": 2,
+          "to": 2,
+          "words": [
+            1,
+            6
+          ],
+          "enStartsAt": "",
+          "innerStructure": "A"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "\"When we have died and become dust?\"",
+          "from": 2,
+          "to": 3,
+          "startWord": 7,
+          "enStartsAt": "and the disbelievers say",
+          "endWord": 4,
+          "innerStructure": "A"
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "\"That is a distant return\"",
+          "from": 3,
+          "to": 3,
+          "words": [
+            5,
+            7
+          ],
+          "enStartsAt": "That is a distant [i.e., unlikely] return",
+          "innerStructure": "A"
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "We know what the earth takes from them",
+          "from": 4,
+          "to": 4,
+          "words": [
+            1,
+            6
+          ],
+          "enStartsAt": "",
+          "innerStructure": "A"
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "With Us is a retaining record",
+          "from": 4,
+          "to": 4,
+          "words": [
+            7,
+            9
+          ],
+          "enStartsAt": "and with Us",
+          "innerStructure": "A"
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "They denied the truth and are confused",
+          "from": 5,
+          "to": 5,
+          "innerStructure": "G"
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Signs in the heavens, the earth and the rain",
+          "from": 6,
+          "to": 11,
+          "innerStructure": "G"
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Earlier nations denied the messengers",
+          "from": 12,
+          "to": 14,
+          "innerStructure": "G"
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "Were We worn out by the first creation?",
+          "from": 15,
+          "to": 15,
+          "innerStructure": "G"
+        },
+        {
+          "label": "K",
+          "pair": "K",
+          "title": "Closer to him than his jugular vein",
+          "from": 16,
+          "to": 16,
+          "innerStructure": "K"
+        },
+        {
+          "label": "L",
+          "pair": "L",
+          "title": "The two recorders",
+          "from": 17,
+          "to": 18,
+          "innerStructure": "K"
+        },
+        {
+          "label": "M",
+          "pair": "M",
+          "title": "Death, the Horn and the Day of the threat",
+          "from": 19,
+          "to": 22,
+          "innerStructure": "K"
+        },
+        {
+          "label": "N",
+          "pair": "N",
+          "title": "The record presented; throw him into Hell",
+          "from": 23,
+          "to": 26,
+          "innerStructure": "K"
+        },
+        {
+          "label": "O",
+          "pair": "O",
+          "title": "His companion disowns him",
+          "from": 27,
+          "to": 27,
+          "innerStructure": "K"
+        },
+        {
+          "label": "P",
+          "pair": "P",
+          "title": "\"Do not dispute before Me\"",
+          "from": 28,
+          "to": 29,
+          "innerStructure": "K"
+        },
+        {
+          "label": "O′",
+          "pair": "O",
+          "title": "Hell asks for more",
+          "from": 30,
+          "to": 30,
+          "innerStructure": "O′"
+        },
+        {
+          "label": "N′",
+          "pair": "N",
+          "title": "Paradise brought near",
+          "from": 31,
+          "to": 35,
+          "innerStructure": "O′"
+        },
+        {
+          "label": "M′",
+          "pair": "M",
+          "title": "Generations destroyed before them",
+          "from": 36,
+          "to": 36,
+          "innerStructure": "M′"
+        },
+        {
+          "label": "L′",
+          "pair": "L",
+          "title": "A reminder for whoever has a heart",
+          "from": 37,
+          "to": 37,
+          "innerStructure": "M′"
+        },
+        {
+          "label": "K′",
+          "pair": "K",
+          "title": "The heavens and the earth created in six days",
+          "from": 38,
+          "to": 38,
+          "words": [
+            1,
+            9
+          ],
+          "enStartsAt": "",
+          "innerStructure": "M′"
+        },
+        {
+          "label": "J′",
+          "pair": "J",
+          "title": "No weariness touched Us",
+          "from": 38,
+          "to": 38,
+          "words": [
+            10,
+            13
+          ],
+          "enStartsAt": "and there touched Us",
+          "innerStructure": "M′"
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "Be patient over what they say",
+          "from": 39,
+          "to": 39,
+          "words": [
+            1,
+            4
+          ],
+          "enStartsAt": "",
+          "innerStructure": "M′"
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Exalt your Lord morning, evening and night",
+          "from": 39,
+          "to": 40,
+          "startWord": 5,
+          "enStartsAt": "and exalt",
+          "innerStructure": "M′"
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "The Day of Emergence",
+          "from": 41,
+          "to": 42,
+          "innerStructure": "M′"
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "We give life and cause death",
+          "from": 43,
+          "to": 43,
+          "innerStructure": "M′"
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "The earth breaks away from them",
+          "from": 44,
+          "to": 44,
+          "words": [
+            1,
+            5
+          ],
+          "enStartsAt": "",
+          "innerStructure": "M′"
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "A gathering easy for Us",
+          "from": 44,
+          "to": 44,
+          "words": [
+            6,
+            9
+          ],
+          "enStartsAt": "that is a gathering",
+          "innerStructure": "M′"
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "We know best what they say",
+          "from": 45,
+          "to": 45,
+          "words": [
+            1,
+            4
+          ],
+          "enStartsAt": "",
+          "innerStructure": "M′"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "You are not a tyrant over them",
+          "from": 45,
+          "to": 45,
+          "words": [
+            5,
+            8
+          ],
+          "enStartsAt": "and you are not",
+          "innerStructure": "M′"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Remind by the Quran",
+          "from": 45,
+          "to": 45,
+          "words": [
+            9,
+            13
+          ],
+          "enStartsAt": "But remind",
+          "innerStructure": "M′"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins and ends with the Quran. Allah swears by the Quran, and concludes by telling the Messenger to remind by the Quran \"whoever fears My threat.\" An oath is sworn when the audience does not believe the message, so it fits that Allah adds the condition of fearing the threat: those who do not believe in the warning of Hell will not benefit from the Quran."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Both parts speak of the role of the Messenger. He was sent as a warner, not as a tyrant."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Allah acknowledges the mocking and hurtful things said to the Messenger."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "The disbelievers see resurrection as far-fetched, \"a distant return,\" but Allah tells us it is a gathering \"easy\" for Him."
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "We slowly decay in our graves in the earth, and the same earth will break away from us when we are raised for judgment."
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "The \"retaining record\" reminds us that the One who gave us life and death will also resurrect us and hold us to account by what is recorded. No deed goes unnoticed."
+          ]
+        },
+        "G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "They denied *al-ḥaqq* (the truth) of resurrection, but they will be resurrected by the blast of the Horn *bil-ḥaqq* (in truth)."
+          ]
+        },
+        "H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "We are told to look at the creation of the heaven, the earth, the rain and the provision in it as proof of resurrection. The corresponding section commands us to exalt our Lord through the day and night, the signs of those same creations. The One who created all of this is the One who will resurrect us and hold us to account."
+          ]
+        },
+        "I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "The Messenger is encouraged to be patient, just as the earlier prophets had to be when they were rejected."
+          ]
+        },
+        "J": {
+          "heading": "J and J′",
+          "paragraphs": [
+            "Allah does not tire from creating anything."
+          ]
+        },
+        "K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "Allah created mankind, and He created the heavens and the earth."
+          ]
+        },
+        "L": {
+          "heading": "L and L′",
+          "paragraphs": [
+            "Allah reminds us that angels record our deeds, a reminder for those with a sound heart. Just as the angels listen and observe, the one who benefits from the reminder is one who \"listens while he is present [in mind].\""
+          ]
+        },
+        "M": {
+          "heading": "M and M′",
+          "paragraphs": [
+            "Earlier generations were more powerful than us, but that did not stop death, nor will it stop resurrection. In the end, all will be told, \"You were certainly heedless of this.\""
+          ]
+        },
+        "N": {
+          "heading": "N and N′",
+          "paragraphs": [
+            "The people of Hell are set against the people of Paradise. The people of Hell are thrown into the Fire, while Paradise is brought near to the saved. Both groups are described by the qualities that earned them their place. Hell is \"the severe punishment,\" while Paradise is entered \"in safety and security.\""
+          ]
+        },
+        "O": {
+          "heading": "O and O′",
+          "paragraphs": [
+            "What the evil companion says is paired with what Hell says."
+          ]
+        },
+        "P": {
+          "heading": "P",
+          "paragraphs": [
+            "The whole *sūrah* centers on Allah's declaration on the Day of Judgment: \"Do not dispute before Me, while I had already presented to you the warning. The word will not be changed with Me, and never will I be unjust to the servants.\" The *sūrah* is a warning of what is to come, including the punishment for those who fail the test of life. The center reminds us to heed the warning now, while we are alive, and that when judgment comes, it will be in full justice."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "views": [
+            {
+              "id": "mirror-1-4",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "A",
+                  "pair": "A",
+                  "title": "Oath by the honored Quran",
+                  "from": 1,
+                  "to": 1
+                },
+                {
+                  "label": "B",
+                  "pair": "B",
+                  "title": "A warner from among them",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "C",
+                  "pair": "C",
+                  "title": "\"This is an amazing thing\"",
+                  "from": 2,
+                  "to": 2,
+                  "words": [
+                    7,
+                    11
+                  ],
+                  "enStartsAt": "and the disbelievers say"
+                },
+                {
+                  "label": "C′",
+                  "pair": "C",
+                  "title": "\"That is a distant return\"",
+                  "from": 3,
+                  "to": 3
+                },
+                {
+                  "label": "B′",
+                  "pair": "B",
+                  "title": "What the earth takes from them",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A′",
+                  "pair": "A",
+                  "title": "A retaining record",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    7,
+                    9
+                  ],
+                  "enStartsAt": "and with Us"
+                }
+              ]
+            }
+          ]
+        },
+        "G": {
+          "appliesTo": [
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "views": [
+            {
+              "id": "parallel-5-15",
+              "label": "Eight parts",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "title": "They denied",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    1,
+                    2
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "title": "The truth when it came to them",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    3,
+                    5
+                  ],
+                  "enStartsAt": "the truth when it came"
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "title": "In a confused condition",
+                  "from": 5,
+                  "to": 5,
+                  "words": [
+                    6,
+                    9
+                  ],
+                  "enStartsAt": "so they are in"
+                },
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "Signs in creation: thus is the resurrection",
+                  "from": 6,
+                  "to": 11
+                },
+                {
+                  "label": "D′",
+                  "pair": "D",
+                  "title": "Earlier nations denied the messengers",
+                  "from": 12,
+                  "to": 14,
+                  "endWord": 7
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "title": "The threat justly fulfilled",
+                  "from": 14,
+                  "to": 14,
+                  "words": [
+                    8,
+                    9
+                  ],
+                  "enStartsAt": "so My threat"
+                },
+                {
+                  "label": "F′",
+                  "pair": "F",
+                  "title": "Did We fail in the first creation? Confused",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "G′",
+                  "pair": "G",
+                  "title": "Over a new creation",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    8,
+                    10
+                  ],
+                  "enStartsAt": "over a new creation"
+                }
+              ]
+            }
+          ]
+        },
+        "K": {
+          "appliesTo": [
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "views": [
+            {
+              "id": "mirror-16-18",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "H",
+                  "pair": "H",
+                  "title": "He knows what his soul whispers",
+                  "from": 16,
+                  "to": 16,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "Closer than the jugular vein",
+                  "from": 16,
+                  "to": 16,
+                  "words": [
+                    9,
+                    14
+                  ],
+                  "enStartsAt": "and We are closer"
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "Seated on the right and on the left",
+                  "from": 17,
+                  "to": 17
+                },
+                {
+                  "label": "H′",
+                  "pair": "H",
+                  "title": "An observer prepared for every word",
+                  "from": 18,
+                  "to": 18
+                }
+              ]
+            },
+            {
+              "id": "parallel-19-22",
+              "label": "Four parts",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "The throes of death come with the truth",
+                  "from": 19,
+                  "to": 19,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "K",
+                  "pair": "K",
+                  "title": "What you tried to avoid; the Day of the threat",
+                  "from": 19,
+                  "to": 20,
+                  "startWord": 5,
+                  "enStartsAt": "that is what you were"
+                },
+                {
+                  "label": "J′",
+                  "pair": "J",
+                  "title": "Every soul comes with a driver and a witness",
+                  "from": 21,
+                  "to": 21
+                },
+                {
+                  "label": "K′",
+                  "pair": "K",
+                  "title": "\"You were heedless of this\"",
+                  "from": 22,
+                  "to": 22
+                }
+              ]
+            },
+            {
+              "id": "mirror-23-27",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "L",
+                  "pair": "L",
+                  "title": "The angel companion: the record is ready",
+                  "from": 23,
+                  "to": 23
+                },
+                {
+                  "label": "M",
+                  "pair": "M",
+                  "title": "Throw into Hell every obstinate disbeliever",
+                  "from": 24,
+                  "to": 26,
+                  "endWord": 6
+                },
+                {
+                  "label": "M′",
+                  "pair": "M",
+                  "title": "Throw him into the severe punishment",
+                  "from": 26,
+                  "to": 26,
+                  "words": [
+                    7,
+                    10
+                  ],
+                  "enStartsAt": "then throw him"
+                },
+                {
+                  "label": "L′",
+                  "pair": "L",
+                  "title": "The devil companion: \"I did not make him transgress\"",
+                  "from": 27,
+                  "to": 27
+                }
+              ]
+            },
+            {
+              "id": "parallel-28-29",
+              "label": "Four parts",
+              "shape": "parallel",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "N",
+                  "pair": "N",
+                  "title": "Do not dispute before Me",
+                  "from": 28,
+                  "to": 28,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "O",
+                  "pair": "O",
+                  "title": "The warning was already given",
+                  "from": 28,
+                  "to": 28,
+                  "words": [
+                    5,
+                    8
+                  ],
+                  "enStartsAt": "while I had"
+                },
+                {
+                  "label": "N′",
+                  "pair": "N",
+                  "title": "The word will not be changed with Me",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "O′",
+                  "pair": "O",
+                  "title": "Never unjust to the servants",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    5,
+                    8
+                  ],
+                  "enStartsAt": "and never will I"
+                }
+              ]
+            },
+            {
+              "id": "nak-17-29",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "W",
+                  "pair": "W",
+                  "title": "Every word recorded",
+                  "from": 17,
+                  "to": 18
+                },
+                {
+                  "label": "X",
+                  "pair": "X",
+                  "title": "The throes of death",
+                  "from": 19,
+                  "to": 19
+                },
+                {
+                  "label": "Y",
+                  "pair": "Y",
+                  "title": "The Day of the threat; the angel companion",
+                  "from": 20,
+                  "to": 26
+                },
+                {
+                  "label": "Y′",
+                  "pair": "Y",
+                  "title": "The devil companion",
+                  "from": 27,
+                  "to": 27
+                },
+                {
+                  "label": "X′",
+                  "pair": "X",
+                  "title": "Do not dispute; the warning was given",
+                  "from": 28,
+                  "to": 28
+                },
+                {
+                  "label": "W′",
+                  "pair": "W",
+                  "title": "The word will not be changed",
+                  "from": 29,
+                  "to": 29
+                }
+              ]
+            }
+          ]
+        },
+        "O′": {
+          "appliesTo": [
+            "O′",
+            "N′"
+          ],
+          "views": [
+            {
+              "id": "mirror-30-35",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "P",
+                  "pair": "P",
+                  "title": "Hell asks for more",
+                  "from": 30,
+                  "to": 30
+                },
+                {
+                  "label": "Q",
+                  "pair": "Q",
+                  "title": "Paradise brought near",
+                  "from": 31,
+                  "to": 31
+                },
+                {
+                  "label": "R",
+                  "pair": "R",
+                  "title": "For every returner and keeper",
+                  "from": 32,
+                  "to": 32
+                },
+                {
+                  "label": "R′",
+                  "pair": "R",
+                  "title": "A heart returning in repentance",
+                  "from": 33,
+                  "to": 33
+                },
+                {
+                  "label": "Q′",
+                  "pair": "Q",
+                  "title": "Enter it in safety",
+                  "from": 34,
+                  "to": 34
+                },
+                {
+                  "label": "P′",
+                  "pair": "P",
+                  "title": "And with Us is more",
+                  "from": 35,
+                  "to": 35
+                }
+              ]
+            }
+          ]
+        },
+        "M′": {
+          "appliesTo": [
+            "M′",
+            "L′",
+            "K′",
+            "J′",
+            "I′",
+            "H′",
+            "G′",
+            "F′",
+            "E′",
+            "D′",
+            "C′",
+            "B′",
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "mirror-36-45",
+              "label": "Eight parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "S",
+                  "pair": "S",
+                  "title": "Generations destroyed; is there any escape?",
+                  "from": 36,
+                  "to": 36
+                },
+                {
+                  "label": "T",
+                  "pair": "T",
+                  "title": "A reminder for whoever has a heart",
+                  "from": 37,
+                  "to": 37
+                },
+                {
+                  "label": "U",
+                  "pair": "U",
+                  "title": "Creation without weariness; be patient and exalt Him",
+                  "from": 38,
+                  "to": 41
+                },
+                {
+                  "label": "V",
+                  "pair": "V",
+                  "title": "The Day of Emergence",
+                  "from": 42,
+                  "to": 42
+                },
+                {
+                  "label": "V′",
+                  "pair": "V",
+                  "title": "We give life and cause death",
+                  "from": 43,
+                  "to": 43
+                },
+                {
+                  "label": "U′",
+                  "pair": "U",
+                  "title": "A gathering easy for Us; We know what they say",
+                  "from": 44,
+                  "to": 45,
+                  "endWord": 8
+                },
+                {
+                  "label": "T′",
+                  "pair": "T",
+                  "title": "Remind by the Quran",
+                  "from": 45,
+                  "to": 45,
+                  "words": [
+                    9,
+                    10
+                  ],
+                  "enStartsAt": "But remind"
+                },
+                {
+                  "label": "S′",
+                  "pair": "S",
+                  "title": "Whoever fears My threat",
+                  "from": 45,
+                  "to": 45,
+                  "words": [
+                    11,
+                    13
+                  ],
+                  "enStartsAt": "whoever fears"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "mirror-1-4": {
+          "A": {
+            "heading": "A and A′",
+            "paragraphs": [
+              "The passage begins with an oath by the honored Quran, a scripture preserved for all time, and ends with a retaining record kept with Allah, which preserves every deed of creation."
+            ]
+          },
+          "B": {
+            "heading": "B and B′",
+            "paragraphs": [
+              "The disbelievers wonder that a warner has come *minhum* (from among them), which Allah pairs with His reminder that He knows what the earth takes *minhum* (from them). They doubt what is in front of them, yet are certain about what they cannot know."
+            ]
+          },
+          "C": {
+            "heading": "C and C′",
+            "paragraphs": [
+              "The passage centers on a contrast. The disbelievers call the claim of resurrection *hādhā* (this) amazing thing, and *dhālika* (that) a distant return. They deny both the present and the future."
+            ]
+          }
+        },
+        "parallel-5-15": {
+          "D": {
+            "heading": "D and D′",
+            "paragraphs": [
+              "The disbelievers *kadhdhabū* (denied), but the Messenger is reassured that it is not his failing: the corresponding part shows the earlier nations who *kadhdhaba* (denied) their messengers."
+            ]
+          },
+          "E": {
+            "heading": "E and E′",
+            "paragraphs": [
+              "They denied *al-ḥaqq* (the truth), so Allah's threat was *ḥaqqa* (justly fulfilled) upon them."
+            ]
+          },
+          "F": {
+            "heading": "F and F′",
+            "paragraphs": [
+              "The disbelievers are confused about resurrection. In the connected part, Allah asks whether He failed in the first creation, pointing to the root of their confusion."
+            ]
+          },
+          "G": {
+            "heading": "G and G′",
+            "paragraphs": [
+              "Allah points to His creation and asks us to reflect: the heaven He structured and adorned, the earth He spread out with firm mountains, and every kind of plant. All this should show that He gives life to a dead land: \"Thus is the resurrection.\" The paired part says the disbelievers are confused over a new creation, which the earlier passage already showed should be undeniable for anyone who reflects."
+            ]
+          }
+        },
+        "mirror-16-18": {
+          "H": {
+            "heading": "H and H′",
+            "paragraphs": [
+              "Allah knowing what man's soul whispers to him pairs with the observer assigned to record every word he says."
+            ]
+          },
+          "I": {
+            "heading": "I and I′",
+            "paragraphs": [
+              "Allah is closer to us than our jugular vein, and the two recorders are seated on the right and the left. We are surrounded by His knowledge."
+            ]
+          }
+        },
+        "parallel-19-22": {
+          "J": {
+            "heading": "J and J′",
+            "paragraphs": [
+              "The throes of death \"will come\" to every person, and every soul \"will come\" to Allah."
+            ]
+          },
+          "K": {
+            "heading": "K and K′",
+            "paragraphs": [
+              "People try to avoid death, but will be brought out for the Day of accounting. They will be told they were heedless of what they tried to avoid, and on this Day they will see with full clarity."
+            ]
+          }
+        },
+        "mirror-23-27": {
+          "L": {
+            "heading": "L and L′",
+            "paragraphs": [
+              "The outer parts contrast the angel *qarīn* (companion) with the devil *qarīn* (companion)."
+            ]
+          },
+          "M": {
+            "heading": "M and M′",
+            "paragraphs": [
+              "Twice the disbeliever is ordered thrown (*alqiyā*) into Hell."
+            ]
+          }
+        },
+        "parallel-28-29": {
+          "N": {
+            "heading": "N and N′",
+            "paragraphs": [
+              "Allah forbids disputing *ladayya* (before Me), because the word is not changed *ladayya* (with Me)."
+            ]
+          },
+          "O": {
+            "heading": "O and O′",
+            "paragraphs": [
+              "Allah warned us in this life, so His judgment on the Day of Resurrection will not be unjust."
+            ]
+          }
+        },
+        "nak-17-29": {
+          "W": {
+            "heading": "W and W′",
+            "paragraphs": [
+              "[W] shows that not a single word goes unrecorded, and [W′] says the word will not be changed."
+            ]
+          },
+          "X": {
+            "heading": "X and X′",
+            "paragraphs": [
+              "Earlier we were warned about death and how heedless we had been of it. In [X] death comes, and in [X′] we are told no one may dispute before Allah, because the warning came before death."
+            ]
+          },
+          "Y": {
+            "heading": "Y and Y′",
+            "paragraphs": [
+              "In the middle are the statements of the *qarīn* (close companion). One brings the record that sends a person to Hell, and the other goes to Hell himself."
+            ]
+          }
+        },
+        "mirror-30-35": {
+          "P": {
+            "heading": "P and P′",
+            "paragraphs": [
+              "The *mazīd* (more) that Hell asks for is set against the *mazīd* (more) the people of Paradise will have."
+            ]
+          },
+          "Q": {
+            "heading": "Q and Q′",
+            "paragraphs": [
+              "Paradise is brought right up to the believers, and they are invited to enter it in safety."
+            ]
+          },
+          "R": {
+            "heading": "R and R′",
+            "paragraphs": [
+              "The *awwāb* (one who returns to Allah) is described as having a *munīb* (returning) heart. Both words carry the sense of turning back to Allah."
+            ]
+          }
+        },
+        "mirror-36-45": {
+          "S": {
+            "heading": "S and S′",
+            "paragraphs": [
+              "Allah's destruction of earlier generations should serve as a warning to those who consider their ruins, and the passage ends with those who fear His threat."
+            ]
+          },
+          "T": {
+            "heading": "T and T′",
+            "paragraphs": [
+              "The earlier āyāt are a *dhikrā* (reminder), and the Messenger is commanded to *dhakkir* (remind) by the Quran."
+            ]
+          },
+          "U": {
+            "heading": "U and U′",
+            "paragraphs": [
+              "Both the creation of the heavens and the earth and the resurrection are easy for Allah; neither tires Him. The Messenger is also told to be patient over *mā yaqūlūna* (what they say), and Allah assures him that He knows best *mā yaqūlūna* (what they say)."
+            ]
+          },
+          "V": {
+            "heading": "V and V′",
+            "paragraphs": [
+              "The center sums up the Day of Emergence. Allah gives us life, causes us to die, and gathers us to Him."
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "surah": 41,
+  "name": "Fuṣṣilat",
+  "englishName": "Explained in Detail",
+  "arabicName": "فصلت",
+  "ayahCount": 54,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 40,
+      "name": "Ghāfir"
+    },
+    "next": {
+      "surah": 42,
+      "name": "ash-Shūrā"
+    }
+  },
+  "readings": [
+    {
+      "id": "eight-parts",
+      "label": "Eight parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Description of Allah",
+          "from": 1,
+          "to": 2
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The message and the Messenger",
+          "from": 3,
+          "to": 8
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Allah's creation",
+          "from": 9,
+          "to": 12
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Hell-bound people",
+          "from": 13,
+          "to": 29
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Paradise-bound people",
+          "from": 30,
+          "to": 36
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Allah's creation",
+          "from": 37,
+          "to": 39
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The message and the Messenger",
+          "from": 40,
+          "to": 45
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Description of Allah",
+          "from": 46,
+          "to": 54
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins with a short description of Allah, \"the Entirely Merciful, the Especially Merciful,\" and ends with a much fuller one. The closing āyāt describe Him as not unjust to His servants, the One to whom knowledge of the Hour is referred, the One who grants mercy and favor, a witness over all things, and the One who encompasses all things."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Both sections begin by describing the message, the Quran. Section [B] calls it a Book whose verses have been detailed, an Arabic Quran, and a giver of good tidings and a warner. Section [B′] adds that it is the Reminder and a mighty Book that falsehood cannot approach from before it or from behind it, a revelation from the Wise, the Praiseworthy.",
+            "Both sections then turn to the Messenger and his call. In [B], the disbelievers mock him, saying their hearts are covered from what he calls them to. The Messenger is told to say that he is only a man like them, that their god is one God, so take a straight course to Him and seek His forgiveness, and to warn those who do not give *zakāh* and give good tidings to those who believe and do righteous deeds.",
+            "In a similar way, [B′] mentions the rejection of the message and ends with an example from the past: \"And We had certainly given Moses the Scripture, but it came under disagreement. And if not for a word that preceded from your Lord, it would have been concluded between them. And indeed they are in disquieting doubt about it.\""
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Both sections speak of Allah's power to create and His major creations. Together they mention the earth, the mountains, the heavens, the stars, the sun, the moon, the night and the day."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "The two center passages complement each other. [D] describes at length the transgressions of past nations and the result of their denial. It ends on an ominous note: the recompense of the enemies of Allah is the Fire, their eternal home, for having rejected His signs, and those who disbelieved will ask to be shown those among the jinn and men who misled them, to put them beneath their feet.",
+            "In contrast, [D′] describes those who obey Allah and their reward: \"Indeed, those who have said, 'Our Lord is Allah' and then remained on a right course, the angels will descend upon them, [saying], 'Do not fear and do not grieve but receive good tidings of Paradise, which you were promised.'\" They will have therein whatever their souls desire and whatever they request, as accommodation from One Forgiving and Merciful."
+          ]
+        }
+      }
+    }
+  ]
+}

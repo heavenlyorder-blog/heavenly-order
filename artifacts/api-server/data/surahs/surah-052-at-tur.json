@@ -1,0 +1,172 @@
+{
+  "surah": 52,
+  "name": "aṭ-Ṭūr",
+  "englishName": "The Mount",
+  "arabicName": "الطور",
+  "ayahCount": 49,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 51,
+      "name": "adh-Dhāriyāt"
+    },
+    "next": {
+      "surah": 53,
+      "name": "an-Najm"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "thirteen-parts",
+      "label": "Thirteen parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Symbols of worship",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Punishment is inevitable",
+          "from": 5,
+          "to": 10
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "The destiny of those who deny",
+          "from": 11,
+          "to": 16
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Protected from the Fire",
+          "from": 17,
+          "to": 18
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Eat and drink in satisfaction for what you used to do",
+          "from": 19,
+          "to": 19
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "The reward",
+          "from": 20,
+          "to": 21,
+          "endWord": 14
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Every person will reap only what they sowed",
+          "from": 21,
+          "to": 21,
+          "words": [
+            15,
+            19
+          ],
+          "enStartsAt": "Every person"
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "The reward",
+          "from": 22,
+          "to": 24
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "What they used to do",
+          "from": 25,
+          "to": 26
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Protected from the Fire",
+          "from": 27,
+          "to": 28
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "The excuses of those who deny",
+          "from": 29,
+          "to": 44
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Punishment is inevitable",
+          "from": 45,
+          "to": 47
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Worship Allah day and night",
+          "from": 48,
+          "to": 49
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins with a series of oaths, and the first things sworn by all symbolize worship. The Mount is where Mūsā received the Torah, the \"Book inscribed in parchment spread open\" is widely held to be the Quran, and the \"frequented House\" has been understood as either the Kaʿbah or the house of worship visited by angels in the seventh heaven. This lines up with how the *sūrah* ends: the command to exalt and praise Allah at all times, when you arise, in the night, and after the stars have set."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "The oaths build to the statement, \"Indeed, the punishment of your Lord will occur. Of it there is no preventer.\" The linked section shows punishment coming down and that it cannot be stopped: \"So leave them until they meet their Day in which they will be struck insensible. The Day their plan will not avail them at all, nor will they be helped.\""
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "The first section describes the destiny of the deniers as they are driven into Hell, where they are mocked: \"Then is this magic, or do you not see? [Enter to] burn therein; then be patient or impatient, it is all the same for you. You are only being recompensed [for] what you used to do.\"",
+            "On the other side of the *sūrah* we hear the excuses the deniers used to make, which explain that mockery. They would say of the Messenger, \"A poet for whom we await a misfortune of time,\" which explains why they are told that patience or impatience is all the same. They called him a soothsayer and a madman and said, \"He made it up,\" which is why they are asked, \"Then is this magic?\": in other words, does this look made up to you?"
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "Both sections say the righteous will be in bliss and name their protection from the Fire: \"and their Lord protected them from the punishment of Hellfire (*wa waqāhum rabbuhum ʿadhāba al-jaḥīm*)\" and \"and protected us from the punishment of the Scorching Fire (*wa waqānā ʿadhāba as-samūm*).\""
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "The people of Paradise are told, \"Eat and drink in satisfaction for what you used to do,\" and in the matching section they describe what they did: \"Indeed, we were previously among our people fearful [of displeasing Allah].\""
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "On either side of the center is a list of the rewards the righteous will enjoy in Paradise."
+          ]
+        },
+        "G": {
+          "heading": "G",
+          "paragraphs": [
+            "The *sūrah* centers on what may be its main theme: every person will have what they earned. Whether believer or disbeliever, described on either side of this statement, each will receive what their deeds deserve."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -58,6 +58,7 @@ export interface InnerStructurePartData {
   startWord?: number;
   endWord?: number;
   enStartsAt?: string | null;
+  innerStructure?: string | null;
 }
 
 export interface InnerStructureViewData {
@@ -66,11 +67,13 @@ export interface InnerStructureViewData {
   shape: string;
   credit: string | null;
   parts: InnerStructurePartData[];
+  innerStructures?: Record<string, InnerStructureGroupData>;
 }
 
 export interface InnerStructureGroupData {
   appliesTo: string[];
   views: InnerStructureViewData[];
+  innerStructures?: Record<string, InnerStructureGroupData>;
 }
 
 export interface SurahReadingData {
@@ -99,6 +102,40 @@ export interface SurahFileData {
     next: SurahNeighborData | null;
   };
   readings: SurahReadingData[];
+}
+
+function isConnectionNote(value: unknown): value is ConnectionNoteData {
+  if (!value || typeof value !== "object") return false;
+  const note = value as Partial<ConnectionNoteData>;
+  return (
+    typeof note.heading === "string" &&
+    Array.isArray(note.paragraphs) &&
+    note.paragraphs.every((paragraph) => typeof paragraph === "string")
+  );
+}
+
+function normalizeInnerConnections(
+  value: unknown,
+): Record<string, ConnectionNoteData> | undefined {
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    return undefined;
+  }
+
+  const normalized: Record<string, ConnectionNoteData> = {};
+  for (const [key, entry] of Object.entries(value)) {
+    if (isConnectionNote(entry)) {
+      normalized[key] = entry;
+      continue;
+    }
+    if (!entry || typeof entry !== "object" || Array.isArray(entry)) continue;
+
+    for (const [subKey, note] of Object.entries(entry)) {
+      if (isConnectionNote(note)) {
+        normalized[`${key}:${subKey}`] = note;
+      }
+    }
+  }
+  return normalized;
 }
 
 export interface SurahSummaryData {
@@ -154,6 +191,15 @@ function normalizeSurahData(data: SurahFileData): SurahFileData {
     ...data,
     name: data.name.normalize("NFC"),
     englishName: data.englishName.normalize("NFC"),
+    readings: data.readings.map((reading) => {
+      const innerConnections = normalizeInnerConnections(
+        reading.innerConnections,
+      );
+      return {
+        ...reading,
+        ...(innerConnections ? { innerConnections } : {}),
+      };
+    }),
     neighbors: {
       previous: data.neighbors?.previous
         ? {

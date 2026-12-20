@@ -1,0 +1,934 @@
+{
+  "surah": 33,
+  "name": "al-Aḥzāb",
+  "englishName": "The Coalition Forces",
+  "arabicName": "الأحزاب",
+  "ayahCount": 73,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 32,
+      "name": "as-Sajdah"
+    },
+    "next": {
+      "surah": 34,
+      "name": "Sabaʾ"
+    }
+  },
+  "readings": [
+    {
+      "id": "twenty-five-parts",
+      "label": "Twenty-five parts",
+      "shape": "ring",
+      "credit": "Proposed by S. Kiradoh (@suudkiradoh), with slight modifications",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Place your trust in Allah",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The manner in which Allah speaks",
+          "from": 4,
+          "to": 5
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "The Prophet takes precedence",
+          "from": 6,
+          "to": 8
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "The coalition forces as a blessing",
+          "from": 9,
+          "to": 11
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Hypocrisy of the three groups exposed",
+          "from": 12,
+          "to": 20
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "The Messenger as the ultimate role model",
+          "from": 21,
+          "to": 21
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Actual believers",
+          "from": 22,
+          "to": 24
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Deniers and hypocrites overcome",
+          "from": 25,
+          "to": 27
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Expectations for the People of the House",
+          "from": 28,
+          "to": 34
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "Believers' special qualities",
+          "from": 35,
+          "to": 35
+        },
+        {
+          "label": "K",
+          "pair": "K",
+          "title": "Allah's mandate on the Prophet",
+          "from": 36,
+          "to": 40
+        },
+        {
+          "label": "L",
+          "pair": "L",
+          "title": "Mention Allah",
+          "from": 41,
+          "to": 42
+        },
+        {
+          "label": "M",
+          "pair": "M",
+          "title": "Allah mentions you",
+          "from": 43,
+          "to": 44
+        },
+        {
+          "label": "L′",
+          "pair": "L",
+          "title": "Remember the deliverer of His message",
+          "from": 45,
+          "to": 48
+        },
+        {
+          "label": "K′",
+          "pair": "K",
+          "title": "Allah's mandate on the believers",
+          "from": 49,
+          "to": 49
+        },
+        {
+          "label": "J′",
+          "pair": "J",
+          "title": "The Prophet's special qualities and concessions",
+          "from": 50,
+          "to": 52
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "Expectations toward the People of the House",
+          "from": 53,
+          "to": 56
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "The source of the defeat",
+          "from": 57,
+          "to": 57
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "Allah backs the actual believers",
+          "from": 58,
+          "to": 58
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "An action the Messenger cannot model himself",
+          "from": 59,
+          "to": 59
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "A stern warning to the three groups",
+          "from": 60,
+          "to": 62
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "The Hour as a consequence",
+          "from": 63,
+          "to": 68
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Moses was not given precedence",
+          "from": 69,
+          "to": 69
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The manner in which you should speak",
+          "from": 70,
+          "to": 71
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "You yourself have been entrusted",
+          "from": 72,
+          "to": 73
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins and ends with a warning about following the disbelievers, hypocrites and polytheists. Both also call the believers to follow what Allah revealed and to trust themselves to Him completely, in line with the Trust that mankind agreed to bear over all other creatures."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Allah gives several examples of things people label wrongly. We call them one thing, but Allah gives them their proper names. This pairs with Allah's command to \"speak words of appropriate justice,\" and in return He promises to amend our deeds and forgive our sins."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Allah speaks at length about the honor owed to the Messenger, so much so that his wives are given a higher station of respect. The Messenger is part of a long line of prophets who took a covenant with Allah and fulfilled it. In contrast, we are told not to be like the followers of Moses, who abused him; Allah cleared him of what they said, because he, like the other prophets, fulfilled his covenant."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "The arrival of the coalition forces is a chance for Allah to remind us of the blessings He sent down. Instead of focusing on the enemy, Allah speaks to the strengths and advantages of the believers. At the other end of the *sūrah*, Allah shows us the consequences of the Day of Judgment. In particular, He highlights a group in the Fire who blame their worldly leaders: \"Our Lord, indeed we obeyed our masters and our dignitaries, and they led us astray from the [right] way. Our Lord, give them double the punishment and curse them with a great curse.\""
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "In both halves, Allah calls out the three groups of enemies, \"the hypocrites and those in whose hearts is disease and those who spread rumors,\" for what they did and failed to do."
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "The Messenger is praised as the ultimate role model whose example should be followed. The later section mentions one action, female modesty, that the Messenger cannot model himself, though we look to his family to see how best to do it."
+          ]
+        },
+        "G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "The praise and promised reward of the true believers is complemented in the later section, where Allah promises a humiliating punishment for those who would harm them."
+          ]
+        },
+        "H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "The Muslims are described as completely overcoming their enemies. In connection with this, Allah says of those who abuse Allah and His Messenger, \"Allah has cursed them in this world and the Hereafter and prepared for them a humiliating punishment.\""
+          ]
+        },
+        "I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "The first section is addressed to the wives of the Messenger, explaining their situation and station. The complementary section is addressed to the believers, reminding them how to treat the Messenger and his family."
+          ]
+        },
+        "J": {
+          "heading": "J and J′",
+          "paragraphs": [
+            "Allah gives two descriptions of special qualities. The first is for believing men and women, listing the ways we may distinguish ourselves as Muslims. The second is for the Messenger, the rules that apply to him alone as a messenger of Allah."
+          ]
+        },
+        "K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "Both sections concern marriage and divorce, but the earlier one concerns the Messenger's life in particular, while the later one applies to all Muslims."
+          ]
+        },
+        "L": {
+          "heading": "L and L′",
+          "paragraphs": [
+            "The first section commands us to mention Allah as often as we can. On the other side of the ring, the Messenger is described as one who invites us to Allah and brings good tidings of our reward with Him."
+          ]
+        },
+        "M": {
+          "heading": "M",
+          "paragraphs": [
+            "At the center of the *sūrah* is Allah mentioning the believers, praising them, and on the Day they meet Him, greeting them with *salām* (peace)."
+          ]
+        }
+      }
+    },
+    {
+      "id": "seventeen-parts",
+      "label": "Seventeen parts",
+      "shape": "ring",
+      "credit": "Shared by Samin",
+      "note": null,
+      "sections": [
+        {
+          "label": "N",
+          "pair": "N",
+          "title": "Fear Allah; do not obey the disbelievers and hypocrites",
+          "from": 1,
+          "to": 1
+        },
+        {
+          "label": "O",
+          "pair": "O",
+          "title": "Follow Allah's guidance and trust Him",
+          "from": 2,
+          "to": 3
+        },
+        {
+          "label": "P",
+          "pair": "P",
+          "title": "Good conduct",
+          "from": 4,
+          "to": 6
+        },
+        {
+          "label": "Q",
+          "pair": "Q",
+          "title": "Covenant from the prophets",
+          "from": 7,
+          "to": 8
+        },
+        {
+          "label": "R",
+          "pair": "R",
+          "title": "Battle with the disbelievers and betrayal of the hypocrites",
+          "from": 9,
+          "to": 27,
+          "innerStructure": "R"
+        },
+        {
+          "label": "S",
+          "pair": "S",
+          "title": "The Prophet's family",
+          "from": 28,
+          "to": 35
+        },
+        {
+          "label": "T",
+          "pair": "T",
+          "title": "About marriage",
+          "from": 36,
+          "to": 37
+        },
+        {
+          "label": "U",
+          "pair": "U",
+          "title": "Seal of the prophets",
+          "from": 38,
+          "to": 40
+        },
+        {
+          "label": "V",
+          "pair": "V",
+          "title": "Worship Allah; the believers in Paradise",
+          "from": 41,
+          "to": 44
+        },
+        {
+          "label": "U′",
+          "pair": "U",
+          "title": "The Prophet is a witness",
+          "from": 45,
+          "to": 48
+        },
+        {
+          "label": "T′",
+          "pair": "T",
+          "title": "About marriage",
+          "from": 49,
+          "to": 52
+        },
+        {
+          "label": "S′",
+          "pair": "S",
+          "title": "The Prophet's family",
+          "from": 53,
+          "to": 59,
+          "innerStructure": "S′"
+        },
+        {
+          "label": "R′",
+          "pair": "R",
+          "title": "Disbelievers and hypocrites in the Hereafter",
+          "from": 60,
+          "to": 68
+        },
+        {
+          "label": "Q′",
+          "pair": "Q",
+          "title": "Do not be like those who abused Moses",
+          "from": 69,
+          "to": 69
+        },
+        {
+          "label": "P′",
+          "pair": "P",
+          "title": "Speak truly and fairly",
+          "from": 70,
+          "to": 71
+        },
+        {
+          "label": "O′",
+          "pair": "O",
+          "title": "Mankind took on the Trust from Allah",
+          "from": 72,
+          "to": 72
+        },
+        {
+          "label": "N′",
+          "pair": "N",
+          "title": "Allah punishes the hypocrites and disbelievers, and accepts the believers' repentance",
+          "from": 73,
+          "to": 73
+        }
+      ],
+      "connections": {
+        "N": {
+          "heading": "N and N′",
+          "paragraphs": [
+            "The *sūrah* begins with the command to fear Allah and a warning not to obey the disbelievers and hypocrites. It ends with Allah saying He will punish those same hypocrites and polytheists, but accepts the repentance of the believers, those who were conscious of Him and so turned back to Him."
+          ]
+        },
+        "O": {
+          "heading": "O and O′",
+          "paragraphs": [
+            "We are commanded to follow what has been revealed to the Messenger and to place our trust in Allah. This links to the Trust that mankind took on, which some understand as the Quran and the guidance it provides. Without it, we could hardly follow the command given at the beginning."
+          ]
+        },
+        "P": {
+          "heading": "P and P′",
+          "paragraphs": [
+            "This section emphasizes the correct way to speak of things. How you divorce someone matters, adopted children are called by their own fathers' names, and the wives of the Prophet are mothers to the believers. This complements the mirrored passage, a clear command to \"speak words of appropriate justice.\" In return, Allah \"will amend for you your deeds and forgive you your sins.\""
+          ]
+        },
+        "Q": {
+          "heading": "Q and Q′",
+          "paragraphs": [
+            "Allah reminds us of the covenant He took from the prophets and names some of them, including Moses. The later section uses Moses as an example, clearing him of blame despite the failure of his followers. Moses was true to his covenant with Allah, whatever it looked like outwardly."
+          ]
+        },
+        "R": {
+          "heading": "R and R′",
+          "paragraphs": [
+            "Both sections place heavy emphasis on the hypocrites and disbelievers. In both, Allah names \"*al-munāfiqūna wa-lladhīna fī qulūbihim maraḍ*\" (the hypocrites and those in whose hearts is disease). Both also say these groups will fight, enjoy life or remain as neighbors only *illā qalīlā* (except a little).",
+            "Of the believers, Allah says they did not alter their commitment *tabdīlā* (by any alteration). This praise is then tied to Allah Himself in the later section: \"you will not find in the way of Allah any *tabdīlā* (change).\"",
+            "Finally, the worldly treachery described in the first half meets its end in the second half, where Allah tells of the punishment in store in the Hereafter."
+          ]
+        },
+        "S": {
+          "heading": "S and S′",
+          "paragraphs": [
+            "This section focuses on the wives of the Messenger: their role, their status and their relationship to the other believers. Allah wants to *yuṭahhirakum taṭhīrā* (purify you with [extensive] purification). Similarly, He tells the believers to ask the wives of the Messenger from behind a partition because \"that is *aṭhar* (purer) for your hearts and their hearts.\"",
+            "The first section ends with a long list of praiseworthy believers, including *al-muʾminīna wal-muʾmināt* (the believing men and believing women), and the forgiveness and reward prepared for them. The linked section speaks more broadly of the whole family, including the Messenger himself, and toward its end says, \"those who harm *al-muʾminīna wal-muʾmināt* (believing men and believing women) for [something] other than what they have earned have certainly borne upon themselves a slander and manifest sin.\""
+          ]
+        },
+        "T": {
+          "heading": "T and T′",
+          "paragraphs": [
+            "Both sections address whom the Messenger may marry, why, and the limits of his marriages. Allah warns that no believer has a choice once Allah and His Messenger have decided a matter. The linked passage gives commands on marriage and divorce, two areas full of emotion that need God-consciousness to stay within bounds.",
+            "Allah also mentions the Messenger's marriage to Zaynab, Zayd's former wife, and the later section clarifies whom the Messenger may marry."
+          ]
+        },
+        "U": {
+          "heading": "U and U′",
+          "paragraphs": [
+            "Between the two sections, the role of the Messenger is explained. He is the seal of the prophets, a witness, a bringer of good tidings, a warner and one who invites to Allah. He does not obey the disbelievers, and relies fully on Allah."
+          ]
+        },
+        "V": {
+          "heading": "V",
+          "paragraphs": [
+            "The center reminds us of our role as believers: to mention Allah as much as we can. In return, Allah and His angels send blessings upon us, He brings us out into the light, and He grants us Paradise."
+          ]
+        }
+      },
+      "innerStructures": {
+        "R": {
+          "appliesTo": [
+            "R"
+          ],
+          "views": [
+            {
+              "id": "r-ring",
+              "label": "Five parts",
+              "shape": "ring",
+              "credit": "Shared by Samin",
+              "parts": [
+                {
+                  "label": "R1",
+                  "pair": "R1",
+                  "title": "The disbelievers attack; the believers are terrified",
+                  "from": 9,
+                  "to": 11
+                },
+                {
+                  "label": "R2",
+                  "pair": "R2",
+                  "title": "The hypocrites call Allah's promise a delusion and flee despite their covenant",
+                  "from": 12,
+                  "to": 20
+                },
+                {
+                  "label": "R3",
+                  "pair": "R3",
+                  "title": "An excellent pattern in the Messenger",
+                  "from": 21,
+                  "to": 21
+                },
+                {
+                  "label": "R2′",
+                  "pair": "R2",
+                  "title": "The believers see Allah's promise is true and keep their covenant",
+                  "from": 22,
+                  "to": 24
+                },
+                {
+                  "label": "R1′",
+                  "pair": "R1",
+                  "title": "Allah turns back the attack; the disbelievers are terrified",
+                  "from": 25,
+                  "to": 27
+                }
+              ]
+            }
+          ]
+        },
+        "S′": {
+          "appliesTo": [
+            "S′"
+          ],
+          "views": [
+            {
+              "id": "s-prime-mirror",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": "Shared by Samin",
+              "parts": [
+                {
+                  "label": "S1",
+                  "pair": "S1",
+                  "title": "Proper boundaries and coverings",
+                  "from": 53,
+                  "to": 55
+                },
+                {
+                  "label": "S2",
+                  "pair": "S2",
+                  "title": "Blessings upon the Messenger",
+                  "from": 56,
+                  "to": 56
+                },
+                {
+                  "label": "S2′",
+                  "pair": "S2",
+                  "title": "Those who abuse Allah and the Messenger",
+                  "from": 57,
+                  "to": 58
+                },
+                {
+                  "label": "S1′",
+                  "pair": "S1",
+                  "title": "The command to cover",
+                  "from": 59,
+                  "to": 59
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "r-ring:R1": {
+          "heading": "R1 and R1′",
+          "paragraphs": [
+            "The section begins with Allah reminding the believers of their fear when the disbelievers attacked: the hearts (*al-qulūb*) reached the throats. The connected section tells how Allah turned the attack back and cast terror into *qulūbihim* (their hearts)."
+          ]
+        },
+        "r-ring:R2": {
+          "heading": "R2 and R2′",
+          "paragraphs": [
+            "Facing the Arab armies, the hypocrites say, \"*Mā waʿadanā-llāhu wa rasūluhu* (Allah and His Messenger did not promise us) except delusion.\" The believers, seeing the same armies, say, \"This is *mā waʿadanā-llāhu wa rasūluhu* (what Allah and His Messenger had promised us), and Allah and His Messenger spoke the truth.\"",
+            "The hypocrites then flee, though they had already *ʿāhadū-llāha* (promised Allah) not to turn their backs. The believers are praised for the opposite: \"Among the believers are men true to what they *ʿāhadū-llāha* (promised Allah).\""
+          ]
+        },
+        "r-ring:R3": {
+          "heading": "R3",
+          "paragraphs": [
+            "At the center of this passage contrasting the believers and the hypocrites is a reminder of the best example to follow: \"There has certainly been for you in the Messenger of Allah an excellent pattern for anyone whose hope is in Allah and the Last Day and [who] remembers Allah often.\""
+          ]
+        },
+        "s-prime-mirror:S1": {
+          "heading": "S1 and S1′",
+          "paragraphs": [
+            "The section begins with the proper boundaries regarding the Messenger and the respect owed to his wives, including asking them from behind a partition. The other outer part is a command for believing women to cover themselves."
+          ]
+        },
+        "s-prime-mirror:S2": {
+          "heading": "S2 and S2′",
+          "paragraphs": [
+            "At the center, Allah sets the blessings He and His angels send upon the Messenger against those who abuse Allah and His Messenger. In contrast to the blessings upon the Messenger, Allah \"has cursed them in this world and the Hereafter and prepared for them a humiliating punishment.\""
+          ]
+        }
+      }
+    },
+    {
+      "id": "thirty-parts",
+      "label": "Thirty parts",
+      "shape": "mirror",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "W",
+          "pair": "W",
+          "title": "Be conscious of Allah",
+          "from": 1,
+          "to": 1,
+          "words": [
+            1,
+            4
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "X",
+          "pair": "X",
+          "title": "Do not follow the disbelievers and hypocrites",
+          "from": 1,
+          "to": 1,
+          "words": [
+            5,
+            13
+          ],
+          "enStartsAt": "and do not obey"
+        },
+        {
+          "label": "Y",
+          "pair": "Y",
+          "title": "Follow revelation and trust Allah",
+          "from": 2,
+          "to": 3
+        },
+        {
+          "label": "Z",
+          "pair": "Z",
+          "title": "The proper way to speak of others",
+          "from": 4,
+          "to": 6
+        },
+        {
+          "label": "AA",
+          "pair": "AA",
+          "title": "Prophets, like Moses, took the covenant with Allah",
+          "from": 7,
+          "to": 8
+        },
+        {
+          "label": "AB",
+          "pair": "AB",
+          "title": "What happened to the believers when the coalition came",
+          "from": 9,
+          "to": 11
+        },
+        {
+          "label": "AC",
+          "pair": "AC",
+          "title": "Hypocrisy of the three groups",
+          "from": 12,
+          "to": 20
+        },
+        {
+          "label": "AD",
+          "pair": "AD",
+          "title": "The Messenger as the ultimate role model",
+          "from": 21,
+          "to": 21
+        },
+        {
+          "label": "AE",
+          "pair": "AE",
+          "title": "True believers",
+          "from": 22,
+          "to": 24
+        },
+        {
+          "label": "AF",
+          "pair": "AF",
+          "title": "The humiliating punishment",
+          "from": 25,
+          "to": 27
+        },
+        {
+          "label": "AG",
+          "pair": "AG",
+          "title": "Expectations for the Messenger's family",
+          "from": 28,
+          "to": 34
+        },
+        {
+          "label": "AH",
+          "pair": "AH",
+          "title": "Believers' special qualities",
+          "from": 35,
+          "to": 35
+        },
+        {
+          "label": "AI",
+          "pair": "AI",
+          "title": "Warning to those who disobey Allah and His Messenger",
+          "from": 36,
+          "to": 36
+        },
+        {
+          "label": "AJ",
+          "pair": "AJ",
+          "title": "The Messenger as an example for the greater good",
+          "from": 37,
+          "to": 40
+        },
+        {
+          "label": "AK",
+          "pair": "AK",
+          "title": "Mention Allah as often as you can",
+          "from": 41,
+          "to": 42
+        },
+        {
+          "label": "AK′",
+          "pair": "AK",
+          "title": "Allah mentions the believers and greets them in Paradise",
+          "from": 43,
+          "to": 44
+        },
+        {
+          "label": "AJ′",
+          "pair": "AJ",
+          "title": "The Messenger's role as our guide and warner",
+          "from": 45,
+          "to": 47
+        },
+        {
+          "label": "AI′",
+          "pair": "AI",
+          "title": "Do not obey the disbelievers; a command to believers",
+          "from": 48,
+          "to": 49
+        },
+        {
+          "label": "AH′",
+          "pair": "AH",
+          "title": "The Messenger's special qualities and concessions",
+          "from": 50,
+          "to": 52
+        },
+        {
+          "label": "AG′",
+          "pair": "AG",
+          "title": "Expectations toward the Messenger's family",
+          "from": 53,
+          "to": 56
+        },
+        {
+          "label": "AF′",
+          "pair": "AF",
+          "title": "Warning of humiliation",
+          "from": 57,
+          "to": 57
+        },
+        {
+          "label": "AE′",
+          "pair": "AE",
+          "title": "Warning to those who would harm believers",
+          "from": 58,
+          "to": 58
+        },
+        {
+          "label": "AD′",
+          "pair": "AD",
+          "title": "An action the Messenger cannot model himself",
+          "from": 59,
+          "to": 59
+        },
+        {
+          "label": "AC′",
+          "pair": "AC",
+          "title": "Stern warning to the three groups",
+          "from": 60,
+          "to": 62
+        },
+        {
+          "label": "AB′",
+          "pair": "AB",
+          "title": "What happened to the coalition forces",
+          "from": 63,
+          "to": 68
+        },
+        {
+          "label": "AA′",
+          "pair": "AA",
+          "title": "Moses cleared of blame because he fulfilled his covenant",
+          "from": 69,
+          "to": 69
+        },
+        {
+          "label": "Z′",
+          "pair": "Z",
+          "title": "Speak straight and true",
+          "from": 70,
+          "to": 71
+        },
+        {
+          "label": "Y′",
+          "pair": "Y",
+          "title": "Mankind accepted the Trust",
+          "from": 72,
+          "to": 72
+        },
+        {
+          "label": "X′",
+          "pair": "X",
+          "title": "Allah will punish the hypocrites and polytheists",
+          "from": 73,
+          "to": 73,
+          "words": [
+            1,
+            6
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "W′",
+          "pair": "W",
+          "title": "Allah accepts the repentance of believers",
+          "from": 73,
+          "to": 73,
+          "words": [
+            7,
+            15
+          ],
+          "enStartsAt": "and that Allāh may accept"
+        }
+      ],
+      "connections": {
+        "W": {
+          "heading": "W and W′",
+          "paragraphs": [
+            "The *sūrah* opens with a direct command to the Messenger to fear Allah. This complements the closing, where Allah accepts the repentance of the believing men and women, \"and ever is Allah Forgiving and Merciful.\" The believers worthy of that acceptance are those who fear Allah enough to turn back to Him."
+          ]
+        },
+        "X": {
+          "heading": "X and X′",
+          "paragraphs": [
+            "The command not to obey the disbelievers and hypocrites is paired with Allah punishing the hypocrites and polytheists."
+          ]
+        },
+        "Y": {
+          "heading": "Y and Y′",
+          "paragraphs": [
+            "Instead of following the disbelievers, Allah gives the alternative: follow revelation and rely fully on Him. At the other end of the *sūrah*, Allah mentions a different kind of trust, the Trust of reason and moral responsibility. The heavens, the earth and the mountains declined it, and mankind took it on. Others hold that the Trust is the Quran itself, which strengthens the connection: we should follow what was revealed to us, since we took it on and need it to trust Allah properly."
+          ]
+        },
+        "Z": {
+          "heading": "Z and Z′",
+          "paragraphs": [
+            "The next āyāt correct how we address people. The station of wife, mother, adopted son and wife of the Messenger are all defined, and other names for them are set aside. This pairs with Allah's command to \"fear Allah and speak words of appropriate justice.\" How we speak matters."
+          ]
+        },
+        "AA": {
+          "heading": "AA and AA′",
+          "paragraphs": [
+            "Allah tells us that the prophets took a covenant with Him, naming Noah, Abraham, Moses and Jesus, the son of Mary, so that He may question the truthful about their truth. This helps explain the warning near the end: \"O you who have believed, be not like those who abused Moses; then Allah cleared him of what they said. And he, in the sight of Allah, was distinguished.\" Moses was among those named for taking the covenant, and because he fulfilled it, Allah cleared his name."
+          ]
+        },
+        "AB": {
+          "heading": "AB and AB′",
+          "paragraphs": [
+            "The arrival of the coalition forces is a chance for Allah to remind us of the blessings He sent down. Instead of focusing on the enemy, Allah speaks to the strengths and advantages of the believers. At the other end of the *sūrah*, Allah shows us the consequences of the Day of Judgment. In particular, He highlights a group in the Fire who blame their worldly leaders: \"Our Lord, indeed we obeyed our masters and our dignitaries, and they led us astray from the [right] way. Our Lord, give them double the punishment and curse them with a great curse.\"",
+            "The latter section opens, \"People ask you concerning the Hour. Say, 'Knowledge of it is only with Allah.'\" The mention of the Hour has many parallels in the language of the earlier section, where the believers' eyes shifted in fear, their hearts reached their throats, and they were \"shaken with a severe shaking.\" Shifting eyes describe the people of Hell elsewhere (see 38:63), the soul reaching the throat recalls death and the start of judgment (see 56:83), and the severe shaking recalls the earthquake of the Last Day that opens *Sūrat az-Zalzalah* (see 99:1)."
+          ]
+        },
+        "AC": {
+          "heading": "AC and AC′",
+          "paragraphs": [
+            "In both halves, Allah calls out the three groups of enemies, \"the hypocrites and those in whose hearts is disease and those who spread rumors,\" for what they did and failed to do."
+          ]
+        },
+        "AD": {
+          "heading": "AD and AD′",
+          "paragraphs": [
+            "The Messenger is praised as the ultimate role model whose example should be followed. The later section mentions one action, female modesty, that the Messenger cannot model himself, though we look to his family to see how best to do it."
+          ]
+        },
+        "AE": {
+          "heading": "AE and AE′",
+          "paragraphs": [
+            "The praise and promised reward of the true believers is complemented in the later section, where Allah promises a humiliating punishment for those who would harm them."
+          ]
+        },
+        "AF": {
+          "heading": "AF and AF′",
+          "paragraphs": [
+            "The Muslims are described as completely overcoming their enemies. In connection with this, Allah says of those who abuse Allah and His Messenger, \"Allah has cursed them in this world and the Hereafter and prepared for them a humiliating punishment.\""
+          ]
+        },
+        "AG": {
+          "heading": "AG and AG′",
+          "paragraphs": [
+            "The first half of the *sūrah* sets out expectations upon the Messenger's family: a level of faith and conduct above others. The other half sets out expectations toward the Messenger's family: how believers should treat them. It culminates in our greatest show of respect toward the Messenger: \"Indeed, Allah confers blessing upon the Prophet, and His angels [ask Him to do so]. O you who have believed, ask [Allah to confer] blessing upon him and ask [Allah to grant him] peace.\""
+          ]
+        },
+        "AH": {
+          "heading": "AH and AH′",
+          "paragraphs": [
+            "The long āyah listing the special qualities of the believers is matched with the special allowances given only to the Messenger because of his status."
+          ]
+        },
+        "AI": {
+          "heading": "AI and AI′",
+          "paragraphs": [
+            "Allah states, \"It is not for a believing man or a believing woman, when Allah and His Messenger have decided a matter, that they should [thereafter] have any choice about their affair. And whoever disobeys Allah and His Messenger has certainly strayed into clear error.\" The connected āyāt repeat the point: do not obey the disbelievers and the hypocrites, followed by a command the believers are bound to follow."
+          ]
+        },
+        "AJ": {
+          "heading": "AJ and AJ′",
+          "paragraphs": [
+            "Allah comments on the Messenger's marriage to Zaynab, one of the most controversial events of his life at the time, as it went against many Arab customs. He went through it for the good of the future Muslim community, because, as the paired āyāt stress, he is a witness, a bringer of good tidings, a warner, one who invites to Allah, and an illuminating lamp. He is our example and guiding light."
+          ]
+        },
+        "AK": {
+          "heading": "AK and AK′",
+          "paragraphs": [
+            "In this structure, the center contrasts how the believers mention Allah with how He answers in an infinitely better way, mentioning them with His angels and greeting them directly in Paradise."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import {
   useState,
   type CSSProperties,
 } from "react";
-import { useQueryClient } from "@tanstack/react-query";
+import { keepPreviousData, useQueryClient } from "@tanstack/react-query";
 import { Link, useParams } from "wouter";
 import {
   useGetSurah,
@@ -20,10 +20,19 @@ import type {
   SurahSection,
 } from "@workspace/api-client-react";
 import { AccountMenu } from "@/components/AccountMenu";
+import {
+  ReadingSettingsButton,
+  ReadingSettingsPopover,
+} from "@/components/ReadingSettings";
 import { SearchTriggerButton } from "@/components/SearchOverlay";
 import { SurahPicker } from "@/components/SurahPicker";
 import { useSearch } from "@/lib/search-context";
 import { getSurahMeta } from "@/lib/surah-names";
+import {
+  DEFAULT_TRANSLATION_ID,
+  readStoredTranslationId,
+  writeStoredTranslationId,
+} from "@/lib/translations";
 import {
   ConnectionsPanel,
   ConnectionsSheet,
@@ -121,15 +130,24 @@ export default function SurahPage() {
   const valid =
     Number.isInteger(surahNumber) && surahNumber >= 1 && surahNumber <= 114;
 
-  const { data, isLoading, isError, error, refetch } = useGetSurah(
+  const [translationId, setTranslationId] = useState<number>(() =>
+    readStoredTranslationId(),
+  );
+
+  const { data, isLoading, isFetching, isError, error, refetch } = useGetSurah(
     surahNumber,
+    { translationId },
     {
       query: {
         enabled: valid,
-        queryKey: getGetSurahQueryKey(surahNumber),
+        queryKey: getGetSurahQueryKey(surahNumber, { translationId }),
+        placeholderData: keepPreviousData,
       },
     },
   );
+  const isDefaultTranslation =
+    (data?.attribution.translationId ?? translationId) ===
+    DEFAULT_TRANSLATION_ID;
   const displayName = data
     ? (getSurahMeta(data.surah)?.name ?? data.name)
     : "";
@@ -200,6 +218,10 @@ export default function SurahPage() {
   const [howOpen, setHowOpen] = useState(false);
   const [reciterOpen, setReciterOpen] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const [shareInnerTarget, setShareInnerTarget] = useState<{
+    structureKey: string;
+    viewId: string;
+  } | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [popover, setPopover] = useState<AyahPopoverState | null>(null);
   const [backTarget, setBackTarget] = useState<number | null>(null);
@@ -225,6 +247,7 @@ export default function SurahPage() {
   const lastScrolledAyahRef = useRef<number | null>(null);
   const sectionRefs = useRef<Array<HTMLElement | null>>([]);
   const midScrollRef = useRef<HTMLDivElement | null>(null);
+  const programmaticJumpTimerRef = useRef<number | null>(null);
   const backTimerRef = useRef<number | null>(null);
   const toastTimerRef = useRef<number | null>(null);
 
@@ -244,6 +267,10 @@ export default function SurahPage() {
     writeStorage("ho_reciter_id", String(reciterId));
   }, [reciterId]);
 
+  useEffect(() => {
+    writeStoredTranslationId(translationId);
+  }, [translationId]);
+
   // Reset reading & audio selection when navigating to a different sūrah
   useEffect(() => {
     if (audioRef.current) {
@@ -259,6 +286,10 @@ export default function SurahPage() {
     shouldAutoResumeRef.current = false;
     setReadingId(null);
     setCurIndex(0);
+    if (programmaticJumpTimerRef.current !== null) {
+      window.clearTimeout(programmaticJumpTimerRef.current);
+      programmaticJumpTimerRef.current = null;
+    }
     setSheetPair(null);
     setPanelSectionOverride(null);
     setMapOpen(false);
@@ -407,39 +438,64 @@ export default function SurahPage() {
     [auth, bookmarkBusyAyah, bookmarkedSet, queryClient, showToast, surahNumber],
   );
 
-  // Track active section while scrolling (switches when section top passes 40% down viewport/pane)
+  // Track active section while scrolling (aligned with scrollToSection's top offset)
   useEffect(() => {
     if (sectionCount === 0) return;
+
+    const clearProgrammaticLock = () => {
+      if (programmaticJumpTimerRef.current !== null) {
+        window.clearTimeout(programmaticJumpTimerRef.current);
+        programmaticJumpTimerRef.current = null;
+      }
+    };
 
     if (isWide) {
       const pane = midScrollRef.current;
       if (!pane) return;
 
       const handlePaneScroll = () => {
-        const line = pane.scrollTop + pane.clientHeight * 0.4;
+        setPopover((prev) => (prev ? null : prev));
+        if (programmaticJumpTimerRef.current !== null) return;
+
+        const paneRect = pane.getBoundingClientRect();
+        const triggerOffset = 56;
         let active = 0;
         for (let i = 0; i < sectionCount; i++) {
           const el = sectionRefs.current[i];
           if (!el) continue;
-          if (el.offsetTop <= line) {
+          const topInPane = el.getBoundingClientRect().top - paneRect.top;
+          if (topInPane <= triggerOffset) {
             active = i;
           }
         }
-        if (pane.scrollTop + pane.clientHeight >= pane.scrollHeight - 12) {
+        if (
+          pane.scrollTop > 4 &&
+          pane.scrollTop + pane.clientHeight >= pane.scrollHeight - 12
+        ) {
           active = sectionCount - 1;
         }
         setCurIndex((prev) => (prev === active ? prev : active));
         if (isExtraWide) setPanelSectionOverride(null);
-        setPopover((prev) => (prev ? null : prev));
       };
 
       pane.addEventListener("scroll", handlePaneScroll, { passive: true });
+      pane.addEventListener("wheel", clearProgrammaticLock, { passive: true });
+      pane.addEventListener("touchmove", clearProgrammaticLock, {
+        passive: true,
+      });
       handlePaneScroll();
-      return () => pane.removeEventListener("scroll", handlePaneScroll);
+      return () => {
+        pane.removeEventListener("scroll", handlePaneScroll);
+        pane.removeEventListener("wheel", clearProgrammaticLock);
+        pane.removeEventListener("touchmove", clearProgrammaticLock);
+      };
     }
 
     const handleWindowScroll = () => {
-      const triggerY = window.innerHeight * 0.4;
+      setPopover((prev) => (prev ? null : prev));
+      if (programmaticJumpTimerRef.current !== null) return;
+
+      const triggerY = 148;
       let active = 0;
       for (let i = 0; i < sectionCount; i++) {
         const el = sectionRefs.current[i];
@@ -450,25 +506,48 @@ export default function SurahPage() {
         }
       }
       const docHeight = document.documentElement.scrollHeight;
-      if (window.scrollY + window.innerHeight >= docHeight - 12) {
+      if (
+        window.scrollY > 4 &&
+        window.scrollY + window.innerHeight >= docHeight - 12
+      ) {
         active = sectionCount - 1;
       }
       setCurIndex((prev) => (prev === active ? prev : active));
-      setPopover((prev) => (prev ? null : prev));
     };
 
     window.addEventListener("scroll", handleWindowScroll, { passive: true });
+    window.addEventListener("wheel", clearProgrammaticLock, { passive: true });
+    window.addEventListener("touchmove", clearProgrammaticLock, {
+      passive: true,
+    });
     handleWindowScroll();
-    return () => window.removeEventListener("scroll", handleWindowScroll);
+    return () => {
+      window.removeEventListener("scroll", handleWindowScroll);
+      window.removeEventListener("wheel", clearProgrammaticLock);
+      window.removeEventListener("touchmove", clearProgrammaticLock);
+    };
   }, [sectionCount, reading?.id, isWide, isExtraWide]);
 
   const scrollToSection = useCallback(
     (index: number) => {
       const el = sectionRefs.current[index];
       if (!el) return;
+      setCurIndex(index);
+      if (isExtraWide) setPanelSectionOverride(null);
+      if (programmaticJumpTimerRef.current !== null) {
+        window.clearTimeout(programmaticJumpTimerRef.current);
+      }
+      programmaticJumpTimerRef.current = window.setTimeout(() => {
+        programmaticJumpTimerRef.current = null;
+      }, 750);
+
       if (isWide && midScrollRef.current) {
-        midScrollRef.current.scrollTo({
-          top: Math.max(0, el.offsetTop - 16),
+        const pane = midScrollRef.current;
+        const paneRect = pane.getBoundingClientRect();
+        const elTop =
+          el.getBoundingClientRect().top - paneRect.top + pane.scrollTop;
+        pane.scrollTo({
+          top: Math.max(0, elTop - 16),
           behavior: "smooth",
         });
       } else {
@@ -478,7 +557,7 @@ export default function SurahPage() {
         window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
       }
     },
-    [isWide],
+    [isWide, isExtraWide],
   );
 
   const jumpToSection = useCallback(
@@ -487,11 +566,15 @@ export default function SurahPage() {
       setMapOpen(false);
       setPopover(null);
       if (backTimerRef.current) window.clearTimeout(backTimerRef.current);
-      setBackTarget(fromIndex);
-      backTimerRef.current = window.setTimeout(
-        () => setBackTarget(null),
-        6000,
-      );
+      if (toIndex !== fromIndex) {
+        setBackTarget(fromIndex);
+        backTimerRef.current = window.setTimeout(
+          () => setBackTarget(null),
+          6000,
+        );
+      } else {
+        setBackTarget(null);
+      }
     },
     [scrollToSection],
   );
@@ -499,6 +582,10 @@ export default function SurahPage() {
   const switchReading = useCallback(
     (nextId: string) => {
       if (backTimerRef.current) window.clearTimeout(backTimerRef.current);
+      if (programmaticJumpTimerRef.current !== null) {
+        window.clearTimeout(programmaticJumpTimerRef.current);
+        programmaticJumpTimerRef.current = null;
+      }
       setReadingId(nextId);
       setCurIndex(0);
       setSheetPair(null);
@@ -1192,10 +1279,11 @@ export default function SurahPage() {
     ? (sectionConnectionKey(panelSection) ?? panelSection.label)
     : null;
 
-  const renderFoldCell = (sec: SurahSection) => {
+  const renderFoldCell = (sec: SurahSection, key = sec.label) => {
     const { color, tint } = pairColor(sec.pair, dark);
     return (
       <span
+        key={key}
         className="flex-1 min-w-0 flex items-center gap-[7px] text-left px-[9px] py-[7px] rounded-[8px] font-serif text-[14px] font-medium leading-[1.25]"
         style={{ background: tint, color: "var(--ho-ink)" }}
       >
@@ -1654,7 +1742,9 @@ export default function SurahPage() {
                   data-testid={`both-grid-${sec.label}`}
                 >
                   {verses.map((v) => {
-                    const sliced = sliceAyahForPart(sections, sec, v);
+                    const sliced = sliceAyahForPart(sections, sec, v, [], {
+                      fullAyahFallback: !isDefaultTranslation,
+                    });
                     const isFirstPartOfAyah =
                       sections.findIndex(
                         (s) => v.number >= s.from && v.number <= s.to,
@@ -1750,7 +1840,9 @@ export default function SurahPage() {
                   }}
                 >
                   {verses.map((v, vIdx) => {
-                    const sliced = sliceAyahForPart(sections, sec, v);
+                    const sliced = sliceAyahForPart(sections, sec, v, [], {
+                      fullAyahFallback: !isDefaultTranslation,
+                    });
                     const isFirstPartOfAyah =
                       sections.findIndex(
                         (s) => v.number >= s.from && v.number <= s.to,
@@ -1823,7 +1915,9 @@ export default function SurahPage() {
                   }}
                 >
                   {verses.map((v, vIdx) => {
-                    const sliced = sliceAyahForPart(sections, sec, v);
+                    const sliced = sliceAyahForPart(sections, sec, v, [], {
+                      fullAyahFallback: !isDefaultTranslation,
+                    });
                     const isFirstPartOfAyah =
                       !sec.words ||
                       sections.findIndex(
@@ -2293,19 +2387,14 @@ export default function SurahPage() {
                   setSettingsOpen(false);
                 }}
               />
-              <button
-                type="button"
-                aria-label="Reading settings"
+              <ReadingSettingsButton
+                open={settingsOpen}
                 onClick={() => {
                   setPopover(null);
                   setSettingsOpen((prev) => !prev);
                 }}
-                data-testid="button-settings"
-                className="w-[44px] h-[44px] border-0 bg-transparent cursor-pointer font-serif text-[19px] font-medium flex items-center justify-center"
-                style={{ color: "var(--ho-ink)" }}
-              >
-                Aa
-              </button>
+                className="w-[44px] h-[44px] border-0 bg-transparent cursor-pointer flex items-center justify-center rounded-full"
+              />
               <AccountMenu
                 authenticated={auth.authenticated}
                 user={auth.user}
@@ -2337,6 +2426,7 @@ export default function SurahPage() {
             onOpenShare={() => {
               setPopover(null);
               setSettingsOpen(false);
+              setShareInnerTarget(null);
               setShareOpen(true);
             }}
             onJumpSection={(idx) => jumpToSection(idx, curIndex)}
@@ -2387,6 +2477,10 @@ export default function SurahPage() {
             reading={reading}
             ayahs={data.ayahs}
             dark={dark}
+            onShareInnerView={(structureKey, viewId) => {
+              setShareInnerTarget({ structureKey, viewId });
+              setShareOpen(true);
+            }}
             width={rightW}
             sticky={isExtraWide}
             activeSection={panelSection}
@@ -2442,19 +2536,14 @@ export default function SurahPage() {
                       setSettingsOpen(false);
                     }}
                   />
-                  <button
-                    type="button"
-                    aria-label="Reading settings"
+                  <ReadingSettingsButton
+                    open={settingsOpen}
                     onClick={() => {
                       setPopover(null);
                       setSettingsOpen((prev) => !prev);
                     }}
-                    data-testid="button-settings"
-                    className="w-[44px] h-[44px] max-[360px]:h-10 max-[360px]:w-10 border-0 bg-transparent cursor-pointer font-serif text-[18px] font-medium flex items-center justify-center"
-                    style={{ color: "var(--ho-ink)" }}
-                  >
-                    Aa
-                  </button>
+                    className="w-[44px] h-[44px] max-[360px]:h-10 max-[360px]:w-10 border-0 bg-transparent cursor-pointer flex items-center justify-center rounded-full"
+                  />
                   <AccountMenu
                     authenticated={auth.authenticated}
                     user={auth.user}
@@ -2602,6 +2691,7 @@ export default function SurahPage() {
                       onClick={() => {
                         setPopover(null);
                         setSettingsOpen(false);
+                        setShareInnerTarget(null);
                         setShareOpen(true);
                       }}
                       data-testid="button-share-shape"
@@ -2658,8 +2748,9 @@ export default function SurahPage() {
 
                 {/* Fold pair rows */}
                 {foldShapeRows.map((row, rowIdx) => {
-                  if (row.rightIndex === null) {
-                    const centerSec = sections[row.leftIndex];
+                  if (row.sectionIndexes.length === 1) {
+                    const centerIndex = row.sectionIndexes[0];
+                    const centerSec = sections[centerIndex];
                     return (
                       <button
                         key={`center-${centerSec.label}-${rowIdx}`}
@@ -2674,12 +2765,12 @@ export default function SurahPage() {
                             sectionConnectionKey(centerSec) ?? centerSec.label,
                             "text",
                             null,
-                            row.leftIndex,
+                            centerIndex,
                           )
                         }
                         data-testid={
                           row.fullWidth
-                            ? `fold-opening-${row.leftIndex}`
+                            ? `fold-opening-${centerIndex}`
                             : `fold-center-${centerSec.pair}`
                         }
                         className={`flex w-full min-h-[40px] border-0 bg-transparent cursor-pointer ${
@@ -2690,28 +2781,33 @@ export default function SurahPage() {
                       </button>
                     );
                   }
-                  const leftSec = sections[row.leftIndex];
-                  const rightSec = sections[row.rightIndex];
+                  const rowSections = row.sectionIndexes.map((index) => sections[index]);
+                  const firstSection = rowSections[0];
                   const pad = Math.min(row.indentLevel * 6, 24);
                   return (
                     <button
-                      key={`${leftSec.pair}-${rowIdx}`}
+                      key={`${firstSection.pair}-${rowIdx}`}
                       type="button"
-                      aria-label={`Compare ${leftSec.label} and ${rightSec.label}`}
+                      aria-label={`Compare ${rowSections.map((section) => section.label).join(", ")}`}
                       onClick={() =>
                         openConnections(
-                          sectionConnectionKey(leftSec) ?? leftSec.label,
+                          sectionConnectionKey(firstSection) ?? firstSection.label,
                           "text",
                           null,
-                          row.leftIndex,
+                          row.sectionIndexes[0],
                         )
                       }
-                      data-testid={`fold-row-${leftSec.pair ?? leftSec.label}`}
-                      className="flex gap-[6px] w-full min-h-[40px] border-0 bg-transparent cursor-pointer"
-                      style={{ paddingLeft: pad, paddingRight: pad }}
+                      data-testid={`fold-row-${firstSection.pair ?? firstSection.label}`}
+                      className="grid gap-[6px] w-full min-h-[40px] border-0 bg-transparent cursor-pointer"
+                      style={{
+                        paddingLeft: pad,
+                        paddingRight: pad,
+                        gridTemplateColumns: `repeat(${rowSections.length}, minmax(0, 1fr))`,
+                      }}
                     >
-                      {renderFoldCell(leftSec)}
-                      {renderFoldCell(rightSec)}
+                      {rowSections.map((section, index) =>
+                        renderFoldCell(section, `${section.label}-${index}`),
+                      )}
                     </button>
                   );
                 })}
@@ -2815,6 +2911,10 @@ export default function SurahPage() {
             reading={reading}
             ayahs={data.ayahs}
             dark={dark}
+            onShareInnerView={(structureKey, viewId) => {
+              setShareInnerTarget({ structureKey, viewId });
+              setShareOpen(true);
+            }}
           />}
 
           {reading && (
@@ -2830,6 +2930,7 @@ export default function SurahPage() {
               onOpenShare={() => {
                 setMapOpen(false);
                 setPopover(null);
+                setShareInnerTarget(null);
                 setShareOpen(true);
               }}
             />
@@ -3041,109 +3142,20 @@ export default function SurahPage() {
         </>
       )}
 
-      {/* Reading settings popover (Aa) */}
-      {settingsOpen && (
-        <>
-          <button
-            type="button"
-            aria-label="Close"
-            onClick={() => setSettingsOpen(false)}
-            className="fixed inset-0 z-40 border-0 bg-transparent cursor-default"
-          />
-          <div
-            role="dialog"
-            aria-label="Reading settings"
-            className="fixed z-50 w-[262px] rounded-[14px] px-[14px] pt-3 pb-[14px] flex flex-col gap-[10px]"
-            style={{
-              top: isWide ? 58 : 52,
-              right: isWide ? 24 : 12,
-              background: "var(--ho-card)",
-              border: "1px solid var(--ho-line)",
-              boxShadow: "0 10px 30px rgba(20, 18, 15, 0.25)",
-            }}
-          >
-            <p
-              className="m-0 font-sans text-[11px] font-semibold uppercase tracking-[0.1em]"
-              style={{ color: "var(--ho-muted)" }}
-            >
-              Text size
-            </p>
-            <div className="flex items-center justify-between">
-              <button
-                type="button"
-                aria-label="Smaller text"
-                disabled={fsIndex === 0}
-                onClick={() => setFsIndex((i) => Math.max(0, i - 1))}
-                className="w-[44px] h-[44px] rounded-full bg-transparent cursor-pointer font-serif text-[15px] font-medium disabled:opacity-40"
-                style={{
-                  border: "1px solid var(--ho-line2)",
-                  color: "var(--ho-ink)",
-                }}
-              >
-                A−
-              </button>
-              <span
-                className="font-serif"
-                style={{ fontSize, color: "var(--ho-ink)" }}
-              >
-                Aa · {fontSize}px
-              </span>
-              <button
-                type="button"
-                aria-label="Larger text"
-                disabled={fsIndex === FONT_SIZES.length - 1}
-                onClick={() =>
-                  setFsIndex((i) => Math.min(FONT_SIZES.length - 1, i + 1))
-                }
-                className="w-[44px] h-[44px] rounded-full bg-transparent cursor-pointer font-serif text-[19px] font-medium disabled:opacity-40"
-                style={{
-                  border: "1px solid var(--ho-line2)",
-                  color: "var(--ho-ink)",
-                }}
-              >
-                A+
-              </button>
-            </div>
-            <p
-              className="m-0 mt-1 font-sans text-[11px] font-semibold uppercase tracking-[0.1em]"
-              style={{ color: "var(--ho-muted)" }}
-            >
-              Theme
-            </p>
-            <div
-              className="flex gap-[2px] rounded-[22px] p-[3px]"
-              style={{ background: "var(--ho-well)" }}
-            >
-              <button
-                type="button"
-                aria-pressed={!dark}
-                onClick={() => setDark(false)}
-                className="flex-1 min-h-[38px] rounded-[19px] border-0 cursor-pointer font-sans text-[13px] font-semibold"
-                style={
-                  !dark
-                    ? { background: "var(--ho-ink)", color: "var(--ho-card)" }
-                    : { background: "transparent", color: "var(--ho-ink)" }
-                }
-              >
-                Light
-              </button>
-              <button
-                type="button"
-                aria-pressed={dark}
-                onClick={() => setDark(true)}
-                className="flex-1 min-h-[38px] rounded-[19px] border-0 cursor-pointer font-sans text-[13px] font-semibold"
-                style={
-                  dark
-                    ? { background: "var(--ho-ink)", color: "var(--ho-card)" }
-                    : { background: "transparent", color: "var(--ho-ink)" }
-                }
-              >
-                Dark
-              </button>
-            </div>
-          </div>
-        </>
-      )}
+      {/* Reading settings popover */}
+      <ReadingSettingsPopover
+        open={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        top={isWide ? 58 : 52}
+        right={isWide ? 24 : 12}
+        fsIndex={fsIndex}
+        onChangeFsIndex={setFsIndex}
+        dark={dark}
+        onChangeDark={setDark}
+        translationId={translationId}
+        onChangeTranslationId={setTranslationId}
+        translationLoading={isFetching && !isLoading}
+      />
 
       <HowToReadSheet open={howOpen} onClose={() => setHowOpen(false)} />
 
@@ -3158,9 +3170,14 @@ export default function SurahPage() {
       {reading && (
         <ShareShapeModal
           open={shareOpen}
-          onClose={() => setShareOpen(false)}
+          onClose={() => {
+            setShareOpen(false);
+            setShareInnerTarget(null);
+          }}
           data={data}
           initialReadingId={reading.id}
+          innerStructureKey={shareInnerTarget?.structureKey}
+          innerViewId={shareInnerTarget?.viewId}
           onToast={showToast}
         />
       )}

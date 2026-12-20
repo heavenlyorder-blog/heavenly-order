@@ -1,0 +1,190 @@
+{
+  "surah": 56,
+  "name": "al-Wāqiʿah",
+  "englishName": "The Inevitable Event",
+  "arabicName": "الواقعة",
+  "ayahCount": 96,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 55,
+      "name": "ar-Raḥmān"
+    },
+    "next": {
+      "surah": 57,
+      "name": "al-Ḥadīd"
+    }
+  },
+  "translation": "Sahih International",
+  "readings": [
+    {
+      "id": "seven-parts",
+      "label": "Seven parts",
+      "shape": "ring",
+      "credit": "Proposed by Raymond Farrin in *Structure and Qur'anic Interpretation* (2014), with slight modifications",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "When the Inevitable Event comes, no one will deny it",
+          "from": 1,
+          "to": 10
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "The three groups on the Inevitable Day",
+          "from": 11,
+          "to": 56,
+          "innerStructure": "B"
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Rhetorical questions for the disbelievers",
+          "from": 57,
+          "to": 74
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "The Quran's message is noble and preserved",
+          "from": 75,
+          "to": 80
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Rhetorical questions for the disbelievers",
+          "from": 81,
+          "to": 87
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "The three groups on the Inevitable Day",
+          "from": 88,
+          "to": 94,
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "This message is the certain truth",
+          "from": 95,
+          "to": 96
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* opens by announcing the Inevitable Event, whose occurrence no one can deny: a Day when Allah displays His might, bringing some down and raising others, and crumbling the mountains to dust. It closes by reminding the audience, \"Indeed, this is the true certainty,\" so \"exalt the name of your Lord, the Most Great.\""
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "The *sūrah* then describes the three groups into which people will be divided on the Day of Judgment: the foremost, the companions of the right, and the companions of the left, each a level below the one before.",
+            "Their stations are described in detail, then repeated near the end of the *sūrah* in the same order. So [B] and [B′] run parallel in how they set out the three groups."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Both sections ask the disbelievers rhetorical questions that show their powerlessness and lack of reflection. Did you create yourselves? Do you make the crops grow? Do you bring down the rain? Did you produce the tree for your fire? Is it this discourse you take lightly, and do you make your provision that you deny it? Can you bring back the soul when it reaches the throat? The answer to every question is an undeniable no."
+          ]
+        },
+        "D": {
+          "heading": "D",
+          "paragraphs": [
+            "At the center of the *sūrah* is the Quran and its nobility. It is described as a noble Quran, in a well-protected Book, touched only by the purified, a revelation from the Lord of the worlds."
+          ]
+        }
+      },
+      "innerStructures": {
+        "B": {
+          "appliesTo": [
+            "B",
+            "B′"
+          ],
+          "views": [
+            {
+              "id": "b-parallel",
+              "label": "Six parts",
+              "shape": "parallel",
+              "credit": "Proposed by Raymond Farrin in *Structure and Qur'anic Interpretation* (2014), with slight modifications",
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "title": "The foremost will be nearest to Allah",
+                  "from": 11,
+                  "to": 26
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "title": "The companions of the right, at ease and cared for",
+                  "from": 27,
+                  "to": 40
+                },
+                {
+                  "label": "B3",
+                  "pair": "B3",
+                  "title": "The companions of the left, in punishment and pain",
+                  "from": 41,
+                  "to": 56
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "title": "The foremost in a Garden of Pleasure",
+                  "from": 88,
+                  "to": 89
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "title": "The companions of the right, in peace",
+                  "from": 90,
+                  "to": 91
+                },
+                {
+                  "label": "B3′",
+                  "pair": "B3",
+                  "title": "The deniers who went astray, in Hellfire",
+                  "from": 92,
+                  "to": 94
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "b-parallel": {
+          "B1": {
+            "heading": "B1 and B1′",
+            "paragraphs": [
+              "The foremost are described first in both sections: brought near to Allah, and in a Garden of Pleasure."
+            ]
+          },
+          "B2": {
+            "heading": "B2 and B2′",
+            "paragraphs": [
+              "The companions of the right come second in both: at ease and cared for, and greeted with peace."
+            ]
+          },
+          "B3": {
+            "heading": "B3 and B3′",
+            "paragraphs": [
+              "The companions of the left come last in both: in punishment and pain, among the deniers who went astray."
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

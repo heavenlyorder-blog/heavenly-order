@@ -1,0 +1,934 @@
+{
+  "surah": 36,
+  "name": "Yā Sīn",
+  "englishName": "Yā Sīn",
+  "arabicName": "يس",
+  "ayahCount": 83,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 35,
+      "name": "Fāṭir"
+    },
+    "next": {
+      "surah": 37,
+      "name": "aṣ-Ṣāffāt"
+    }
+  },
+  "translation": "Sahih International (loaded from Quran Foundation, never stored here)",
+  "readings": [
+    {
+      "id": "six-parts",
+      "label": "Six parts",
+      "shape": "mirror",
+      "credit": "Proposed by Nouman Ali Khan",
+      "note": null,
+      "sections": [
+        {
+          "label": "U",
+          "pair": "U",
+          "title": "The Quran and our record",
+          "from": 1,
+          "to": 12,
+          "innerStructure": "U"
+        },
+        {
+          "label": "V",
+          "pair": "V",
+          "title": "History: the wall behind us",
+          "from": 13,
+          "to": 32,
+          "innerStructure": "V"
+        },
+        {
+          "label": "W",
+          "pair": "W",
+          "title": "The world around us: the wall in front of us",
+          "from": 33,
+          "to": 44,
+          "innerStructure": "W"
+        },
+        {
+          "label": "W′",
+          "pair": "W",
+          "title": "The blind: the covering",
+          "from": 45,
+          "to": 47,
+          "innerStructure": "W′"
+        },
+        {
+          "label": "V′",
+          "pair": "V",
+          "title": "Judgment in the afterlife: guidance from above",
+          "from": 48,
+          "to": 68,
+          "innerStructure": "V′"
+        },
+        {
+          "label": "U′",
+          "pair": "U",
+          "title": "The Quran and Allah's decree",
+          "from": 69,
+          "to": 83,
+          "innerStructure": "U′"
+        }
+      ],
+      "connections": {
+        "U": {
+          "heading": "U and U′",
+          "paragraphs": [
+            "The *sūrah* opens and closes with the document of Allah (the Quran) and the command of Allah (His decree)."
+          ]
+        },
+        "V": {
+          "heading": "V and V′",
+          "paragraphs": [
+            "Learning from our past is coupled with judgment in the future."
+          ]
+        },
+        "W": {
+          "heading": "W and W′",
+          "paragraphs": [
+            "Observing the world around us is coupled with blindness and the inability to do so."
+          ]
+        }
+      },
+      "innerStructures": {
+        "U": {
+          "appliesTo": [
+            "U"
+          ],
+          "views": [
+            {
+              "id": "u-ring",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": "Proposed by Nouman Ali Khan, building on Neal Robinson in *Discovering the Qur'an* (1996)",
+              "parts": [
+                {
+                  "label": "A",
+                  "pair": "A",
+                  "title": "The Quran and the Messenger",
+                  "from": 1,
+                  "to": 5
+                },
+                {
+                  "label": "B",
+                  "pair": "B",
+                  "title": "Sent to warn a people not warned before",
+                  "from": 6,
+                  "to": 6
+                },
+                {
+                  "label": "C",
+                  "pair": "C",
+                  "title": "Most of them do not believe",
+                  "from": 7,
+                  "to": 7
+                },
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "title": "Collars and barriers: they do not see",
+                  "from": 8,
+                  "to": 9
+                },
+                {
+                  "label": "C′",
+                  "pair": "C",
+                  "title": "Warned or not, they will not believe",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "B′",
+                  "pair": "B",
+                  "title": "Only the God-fearing take the warning",
+                  "from": 11,
+                  "to": 11
+                },
+                {
+                  "label": "A′",
+                  "pair": "A",
+                  "title": "Reviving the dead and recording deeds",
+                  "from": 12,
+                  "to": 12
+                }
+              ]
+            }
+          ]
+        },
+        "V": {
+          "appliesTo": [
+            "V"
+          ],
+          "views": [
+            {
+              "id": "v-ring",
+              "label": "Five parts",
+              "shape": "ring",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "title": "The town and its messengers",
+                  "from": 13,
+                  "to": 14
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "title": "The people reject the messengers",
+                  "from": 15,
+                  "to": 19
+                },
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "The man from the farthest end of the city",
+                  "from": 20,
+                  "to": 27
+                },
+                {
+                  "label": "F′",
+                  "pair": "F",
+                  "title": "A single cry, and they were extinguished",
+                  "from": 28,
+                  "to": 29
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "title": "Every messenger mocked, generations destroyed",
+                  "from": 30,
+                  "to": 32
+                }
+              ]
+            }
+          ]
+        },
+        "W": {
+          "appliesTo": [
+            "W"
+          ],
+          "views": [
+            {
+              "id": "w-mirror",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "H",
+                  "pair": "H",
+                  "title": "The dead earth brought to life",
+                  "from": 33,
+                  "to": 36
+                },
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "The night and the day",
+                  "from": 37,
+                  "to": 37
+                },
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "The sun and the moon",
+                  "from": 38,
+                  "to": 39
+                },
+                {
+                  "label": "J′",
+                  "pair": "J",
+                  "title": "The sun does not reach the moon",
+                  "from": 40,
+                  "to": 40,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "The night does not overtake the day",
+                  "from": 40,
+                  "to": 40,
+                  "words": [
+                    8,
+                    15
+                  ],
+                  "enStartsAt": "nor does the night"
+                },
+                {
+                  "label": "H′",
+                  "pair": "H",
+                  "title": "Carried in a laden ship",
+                  "from": 41,
+                  "to": 44
+                }
+              ]
+            }
+          ]
+        },
+        "W′": {
+          "appliesTo": [
+            "W′"
+          ],
+          "views": [
+            {
+              "id": "w2-ring",
+              "label": "Three parts",
+              "shape": "ring",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "K",
+                  "pair": "K",
+                  "title": "When it is said to them: beware",
+                  "from": 45,
+                  "to": 45
+                },
+                {
+                  "label": "L",
+                  "pair": "L",
+                  "title": "Turning away from every sign",
+                  "from": 46,
+                  "to": 46
+                },
+                {
+                  "label": "K′",
+                  "pair": "K",
+                  "title": "When it is said to them: spend",
+                  "from": 47,
+                  "to": 47
+                }
+              ]
+            }
+          ]
+        },
+        "V′": {
+          "appliesTo": [
+            "V′"
+          ],
+          "views": [
+            {
+              "id": "v2-ring",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": "Proposed by Nouman Ali Khan",
+              "parts": [
+                {
+                  "label": "M",
+                  "pair": "M",
+                  "title": "When is this promise?",
+                  "from": 48,
+                  "to": 48
+                },
+                {
+                  "label": "N",
+                  "pair": "N",
+                  "title": "A single cry, and no return",
+                  "from": 49,
+                  "to": 50
+                },
+                {
+                  "label": "O",
+                  "pair": "O",
+                  "title": "The Horn and the Judgment",
+                  "from": 51,
+                  "to": 54
+                },
+                {
+                  "label": "P",
+                  "pair": "P",
+                  "title": "The companions of Paradise",
+                  "from": 55,
+                  "to": 58
+                },
+                {
+                  "label": "O′",
+                  "pair": "O",
+                  "title": "The criminals set apart",
+                  "from": 59,
+                  "to": 65
+                },
+                {
+                  "label": "N′",
+                  "pair": "N",
+                  "title": "Blinded and unable to return",
+                  "from": 66,
+                  "to": 67
+                },
+                {
+                  "label": "M′",
+                  "pair": "M",
+                  "title": "Reversed in old age",
+                  "from": 68,
+                  "to": 68
+                }
+              ]
+            }
+          ]
+        },
+        "U′": {
+          "appliesTo": [
+            "U′"
+          ],
+          "views": [
+            {
+              "id": "u2-ring",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": "Proposed by Nouman Ali Khan, building on Neal Robinson in *Discovering the Qur'an* (1996)",
+              "parts": [
+                {
+                  "label": "Q",
+                  "pair": "Q",
+                  "title": "Not poetry, but a clear Quran",
+                  "from": 69,
+                  "to": 70
+                },
+                {
+                  "label": "R",
+                  "pair": "R",
+                  "title": "Cattle to ride, eat and drink from",
+                  "from": 71,
+                  "to": 73
+                },
+                {
+                  "label": "S",
+                  "pair": "S",
+                  "title": "Gods that cannot help them",
+                  "from": 74,
+                  "to": 75
+                },
+                {
+                  "label": "T",
+                  "pair": "T",
+                  "title": "Do not let their speech grieve you",
+                  "from": 76,
+                  "to": 76
+                },
+                {
+                  "label": "S′",
+                  "pair": "S",
+                  "title": "Created from a sperm-drop, yet arguing",
+                  "from": 77,
+                  "to": 78
+                },
+                {
+                  "label": "R′",
+                  "pair": "R",
+                  "title": "Life again, and fire from the green tree",
+                  "from": 79,
+                  "to": 81
+                },
+                {
+                  "label": "Q′",
+                  "pair": "Q",
+                  "title": "\"Be,\" and it is",
+                  "from": 82,
+                  "to": 83
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "This section highlights two contrasting, but otherworldly, documents. The first is the Quran, a document sent down from the heavens to the earth. The second is our book of deeds, which is written on earth and then presented to Allah above the seven heavens."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "These passages share meaning as well as wording. Both use *tundhir* (you warn) to address the Messenger. First, the Messenger is told that he received revelation in order to warn people, and later he is told that only those who are fearful of Allah can be warned."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Here we find another shared phrase. Both parts say *lā yuʾminūn* (they do not believe) in reference to the disbelievers. At first, we are told that they simply do not believe, but by the conclusion we learn that despite the warnings, they will never believe."
+          ]
+        },
+        "D": {
+          "heading": "D",
+          "paragraphs": [
+            "The center informs us of the consequences of their stubbornness to believe even when the truth has been made clear.",
+            "In the Quran, Allah highlights three avenues for guidance. From the front, by reflecting on the physical world in front of us. From the back, by reflecting on history behind us. From above, by reflecting on revelation, since we cannot observe certain realities before death, such as the Day of Judgment, Paradise and Hell; these can only come from Allah.",
+            "In this section, Allah says of those who disbelieve that He has put a wall in front of them and behind them, and He has put collars on their necks. They look up, yet they have been covered and they cannot see. Guidance has been cut off for them in all three directions, so they cannot see it from any side."
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "Allah begins the section by giving us an example of a town which had messengers sent to it. The corresponding passage addresses those who reject the messengers. It is as if the latter section is rhetorically asking, \"How many other towns are there? How many more examples do you need?\""
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "Section [F] describes the messengers speaking softly and lovingly to their audience. In response, the disbelievers mocked and cursed them. As a consequence of their misdeeds, they are destroyed by a loud cry that brings death."
+          ]
+        },
+        "G": {
+          "heading": "G",
+          "paragraphs": [
+            "This section beautifully transitions between the outer sections. It describes a man who came from the furthest part of the city (sections [E] and [E′]) and delivered a message (sections [F] and [F′])."
+          ]
+        },
+        "H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "Of Allah's signs is that He brings the dead earth back to life. The corresponding section describes a situation where mankind was in the middle of the sea, as good as dead, but Allah kept them alive, granting them another chance at life.",
+            "Allah mentions fruits and provisions, which matches those embarking on the ship seeking provisions. He sends down water to give life, while those on the boat are reminded that, had He wanted, the water could also serve as a source of death. Finally, Allah mentions His creation of spouses and of things in pairs. The complementary section speaks of children and offspring, the outcome of spouses being paired together, boarding the ship."
+          ]
+        },
+        "I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "Both sections describe *al-layl* (the night) and *an-nahār* (the day), and in that order."
+          ]
+        },
+        "J": {
+          "heading": "J and J′",
+          "paragraphs": [
+            "Both sections describe *ash-shams* (the sun) and *al-qamar* (the moon), and in that order."
+          ]
+        },
+        "K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "Both sections begin with *wa idhā qīla la-hum* (and when it is said to them) and converge on highlighting the crimes of the disbelievers. [K] mentions their lack of God-consciousness (\"beware\") while [K′] mentions their lack of care for humanity."
+          ]
+        },
+        "L": {
+          "heading": "L",
+          "paragraphs": [
+            "The disbelievers are heedless of the \"signs of their Master,\" with the Master, Allah, representing \"what is above.\" They have resolved to deny all advice and miracles sent to them. They have become willfully blind by \"turning away.\""
+          ]
+        },
+        "M": {
+          "heading": "M and M′",
+          "paragraphs": [
+            "This ring begins with the disbelievers asking, \"When is this promise?\" They mockingly want to know when they will be resurrected and presented before Allah. Their question is answered in [M′] when they are told that we are all aging. In other words, \"Look at your body deteriorating. As you age, the promise is being fulfilled. You are already slowly being brought back to Allah.\""
+          ]
+        },
+        "N": {
+          "heading": "N and N′",
+          "paragraphs": [
+            "Both parts use the same wording, *wa lā yarjiʿūn* (they will not return), to describe the desperate situation of the disbelievers on the Day of Judgment. They both also refer to sight, with words such as *yubṣirūn* (they see), *aʿyuni-him* (their eyes) and *yanẓurūn* (they look)."
+          ]
+        },
+        "O": {
+          "heading": "O and O′",
+          "paragraphs": [
+            "Both [O] and [O′] describe scenes from the Day of Judgment. [O] ends with Allah saying, \"you will not be recompensed except for what you used to do,\" and [O′] ends with the limbs testifying against their owners \"about what they used to earn.\""
+          ]
+        },
+        "P": {
+          "heading": "P",
+          "paragraphs": [
+            "The chaos depicted in the surrounding sections is centered by a pleasant description of the people of Paradise."
+          ]
+        },
+        "Q": {
+          "heading": "Q and Q′",
+          "paragraphs": [
+            "The section begins by describing the words of Allah (the Quran) and ends with mention of Allah's word (His decree). The Quran is the primary means through which we learn of Allah's decree."
+          ]
+        },
+        "R": {
+          "heading": "R and R′",
+          "paragraphs": [
+            "Here Allah mentions His favors and creation. In particular, He highlights the provision He gives mankind in the form of livestock. In the corresponding section, Allah again speaks of His ability to create and again mentions provision, but this time He focuses on the natural resources He provides for mankind in the form of wood and fuel."
+          ]
+        },
+        "S": {
+          "heading": "S and S′",
+          "paragraphs": [
+            "This section begins with the tragedy of human beings taking gods besides Allah, even though those false gods cannot aid them. This is paralleled by the tragedy of human beings forgetting their own creation. At this point the disbeliever has shed all humility and incredulously asks, \"Who will bring bones back to life while they are decaying?\""
+          ]
+        },
+        "T": {
+          "heading": "T",
+          "paragraphs": [
+            "The entire passage centers on the words of others (\"Do not let their speech grieve you\"), which ties back to the opening and closing in [Q] and [Q′]."
+          ]
+        }
+      }
+    },
+    {
+      "id": "thirty-three-parts",
+      "label": "Thirty-three parts",
+      "shape": "ring",
+      "credit": "Based on a proposal by The Gold Mine Initiative (2018)",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "What Allah sent",
+          "from": 1,
+          "to": 4
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Allah's word",
+          "from": 5,
+          "to": 7
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Hell",
+          "from": 8,
+          "to": 10
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Implicit reference to Paradise",
+          "from": 11,
+          "to": 11
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "The revival and our record",
+          "from": 12,
+          "to": 12
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Examples for them",
+          "from": 13,
+          "to": 14
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "\"Human beings like us\"",
+          "from": 15,
+          "to": 17
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Disbelievers abuse the messengers, and the messengers respond",
+          "from": 18,
+          "to": 19
+        },
+        {
+          "label": "I",
+          "pair": "I",
+          "title": "Worship the Creator or face the consequences",
+          "from": 20,
+          "to": 29
+        },
+        {
+          "label": "J",
+          "pair": "J",
+          "title": "Alas for the servants! How many generations were destroyed before them?",
+          "from": 30,
+          "to": 31
+        },
+        {
+          "label": "K",
+          "pair": "K",
+          "title": "All will be presented before Allah for judgment",
+          "from": 32,
+          "to": 32
+        },
+        {
+          "label": "L",
+          "pair": "L",
+          "title": "Worldly gardens, fruits and pairs",
+          "from": 33,
+          "to": 36
+        },
+        {
+          "label": "M",
+          "pair": "M",
+          "title": "Night and day",
+          "from": 37,
+          "to": 40
+        },
+        {
+          "label": "N",
+          "pair": "N",
+          "title": "Offspring carried on the boat",
+          "from": 41,
+          "to": 42
+        },
+        {
+          "label": "O",
+          "pair": "O",
+          "title": "Could drown with no one to answer their cry",
+          "from": 43,
+          "to": 44
+        },
+        {
+          "label": "P",
+          "pair": "P",
+          "title": "Said to them...",
+          "from": 45,
+          "to": 45
+        },
+        {
+          "label": "Q",
+          "pair": "Q",
+          "title": "No sign except they turn away",
+          "from": 46,
+          "to": 46
+        },
+        {
+          "label": "P′",
+          "pair": "P",
+          "title": "Said to them...",
+          "from": 47,
+          "to": 47
+        },
+        {
+          "label": "O′",
+          "pair": "O",
+          "title": "A single cry takes them away",
+          "from": 48,
+          "to": 49
+        },
+        {
+          "label": "N′",
+          "pair": "N",
+          "title": "No bequest and no going back to family",
+          "from": 50,
+          "to": 50
+        },
+        {
+          "label": "M′",
+          "pair": "M",
+          "title": "Resurrection and accounting",
+          "from": 51,
+          "to": 54
+        },
+        {
+          "label": "L′",
+          "pair": "L",
+          "title": "Paradise, fruits and pairs",
+          "from": 55,
+          "to": 58
+        },
+        {
+          "label": "K′",
+          "pair": "K",
+          "title": "The guilty separated out for judgment",
+          "from": 59,
+          "to": 59
+        },
+        {
+          "label": "J′",
+          "pair": "J",
+          "title": "Did I not warn you? Satan led many generations astray",
+          "from": 60,
+          "to": 62
+        },
+        {
+          "label": "I′",
+          "pair": "I",
+          "title": "Worship the Creator or face the consequences",
+          "from": 63,
+          "to": 75
+        },
+        {
+          "label": "H′",
+          "pair": "H",
+          "title": "Do not let what they say grieve you",
+          "from": 76,
+          "to": 76
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "Creation of human beings",
+          "from": 77,
+          "to": 77
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "An example for Us",
+          "from": 78,
+          "to": 78,
+          "words": [
+            1,
+            5
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Who will revive decayed bones? He knows all",
+          "from": 78,
+          "to": 79,
+          "startWord": 6,
+          "enStartsAt": "He says"
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "The green tree",
+          "from": 80,
+          "to": 80,
+          "words": [
+            1,
+            6
+          ],
+          "enStartsAt": ""
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Fire",
+          "from": 80,
+          "to": 80,
+          "words": [
+            7,
+            11
+          ],
+          "enStartsAt": "fire"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "\"Be,\" and it is",
+          "from": 81,
+          "to": 82
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "We will return to Allah",
+          "from": 83,
+          "to": 83
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins with Allah swearing an oath by the Quran. This oath emphasizes what He has sent, the Messenger. The ending emphasizes our return to Him."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "The Revelation (Allah's word) is spoken of next, along with the fact that the *qawl* (word), meaning judgment, has been established upon most of them, yet they still refuse to believe. The corresponding section gives us a taste of the power of Allah's speech. All He needs to do is *yaqūl* (say) \"Be,\" and it is."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Allah describes the state of the people bound for Hell as having collars around their necks, with barriers in front of and behind them. The paired section mentions fuel for fire, which might be a subtle reference to another attribute of those condemned to Hell (see 2:24: \"fear the Fire, whose fuel is men and stones, prepared for the disbelievers\")."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "There is an implicit reference to Paradise where Allah says to give good news of \"forgiveness and a generous reward.\" The complementary section gives another implicit reference to gardens with the mention of the green tree."
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "Allah informs us that He is the One who will *nuḥyī* (revive) the dead and that He records every detail of our lives. Similarly, the end has the disbelievers asking, \"Who will *yuḥyī* (revive) decayed bones?\" Allah immediately responds, \"He will *yuḥyī* (revive) them who produced them the first time.\" He continues, again referring to His knowledge of all things, \"and He is, of all creation, Knowing.\""
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "Allah introduces the story of the town saying, *waḍrib la-hum mathalan* (present to them an example) of the people of the town, when the messengers came to them. Similarly, in the corresponding section He says, *wa ḍaraba la-nā mathalan* (and he presents for Us an example), while forgetting his own creation. At first it is Allah presenting the example to mankind, but the latter half shows the disbeliever arrogantly trying to present an example back to Allah."
+          ]
+        },
+        "G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "The disbelievers' initial rejection of the messengers was that they were just \"human beings like us.\" Allah turns this rejection on its head in the complementary section, where He says, \"Does man not consider that We created him from a [mere] sperm-drop, then at once he is a clear adversary?\" They want to argue using human origins as a proof against the messengers, and Allah replies that it is their very humanity that should prevent them from making such haughty arguments."
+          ]
+        },
+        "H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "The disbelievers of the town begin to verbally abuse their messengers, but the messengers respond to their provocateurs. The linked section tells the Messenger not to grieve over their words. He is similarly being mocked by his people, but in this instance, Allah goes on the attack for the Messenger. He does not need to defend himself."
+          ]
+        },
+        "I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "Following the messengers' rejection, a believing man came from the end of the town to reinforce their message. He says, \"*A-attakhidhu min dūni-hi ālihatan* (Should I take other than Him [false] gods)? If the Most Merciful intends for me some adversity, their intercession will not avail me at all, nor can they save me.\" Similarly, Allah says toward the end of the *sūrah*, \"*Wa-ttakhadhū min dūni-llāhi ālihatan* (But they have taken besides Allah [false] gods) that perhaps they would be helped. They are not able to help them.\"",
+            "The man further says, \"I have believed in your Lord, so listen to me.\" The complementary section speaks of Allah's creation of cattle and livestock, and how He made them subservient to us. The connection may not be immediately obvious, but cattle are used in the Quran to describe people who do not listen and only follow blindly (see 25:44).",
+            "After the man is rejected, Allah alludes to his death, saying that he was entered into Paradise. In the corresponding section, Allah speaks of the disbelievers' destiny, saying that they will be entered into Hell because of their disbelief. Their limbs will testify against them, presumably with regard to the killing they did.",
+            "In this life, in retaliation for their crime of murder, Allah did not send a *jund* (army), but instead took them out with a single cry. The irony is that they used to worship idols for which they themselves had to act as the *jund* (army), since the idols could not speak or defend themselves."
+          ]
+        },
+        "J": {
+          "heading": "J and J′",
+          "paragraphs": [
+            "Allah laments the state of those who reject faith, asking them to reflect on all the past generations that He destroyed for similar transgressions. Later, Allah reiterates this point, saying that they should have worshiped Him. Satan has led astray many generations before them."
+          ]
+        },
+        "K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "We are told that all will be brought before Allah on the Day of Judgment for their full accounting. Allah provides further detail later, when He tells us how the criminals will be commanded to stand apart as a form of humiliation before their judgment comes."
+          ]
+        },
+        "L": {
+          "heading": "L and L′",
+          "paragraphs": [
+            "Among Allah's miraculous signs are the fruits we eat and *al-azwāj* (the spouses and pairs) He created. In the linked section Allah describes believers in Paradise eating any fruits they wish, reclining with *azwāju-hum* (their spouses) in bliss. Those who heed the signs in this life will enjoy them in the next."
+          ]
+        },
+        "M": {
+          "heading": "M and M′",
+          "paragraphs": [
+            "Another miraculous sign from Allah is the night and day. Darkness suddenly replaces the day, the sun moves toward its stopping point, and the moon goes through phases that help us mark the passing of time. Similarly, Allah describes the Horn being blown and people suddenly rushing out of their graves toward Allah. They will say, \"Who has raised us up from our sleeping place?\" The Horn is then further described as a single cry, after which everyone is brought before Allah without a moment's notice. No time is lost between the steps of the Afterlife."
+          ]
+        },
+        "N": {
+          "heading": "N and N′",
+          "paragraphs": [
+            "Allah then describes carrying our offspring on ships as another miraculous sign from Him. In the same vein, Allah says that on the Day of Judgment no one will be able to leave a final will for their family, nor will they be able to return to their families, unlike those who leave on ships."
+          ]
+        },
+        "O": {
+          "heading": "O and O′",
+          "paragraphs": [
+            "If Allah wanted, He could drown those on the ship and no one would respond to their cries, but in His mercy He gives them respite. On the same note, the Horn will be blown and take away the argumentative disbelievers with a single cry, and no one will be able to help them."
+          ]
+        },
+        "P": {
+          "heading": "P and P′",
+          "paragraphs": [
+            "Both sections begin, *wa idhā qīla la-hum* (and when it is said to them). First, they are told to be conscious of their actions and of the deeds they are putting forth for the Afterlife. In the second instance they are scolded, because when they are asked to spend on the poor, they refuse and mock Allah, which will lead to consequences in the next life."
+          ]
+        },
+        "Q": {
+          "heading": "Q",
+          "paragraphs": [
+            "At the center of this *sūrah* appears to be a summary of all the outlying parts: \"And no sign comes to them from the signs of their Lord except that they are turning away from it.\" Over and over again, Allah gives examples and signs to guide people to His worship, but they continuously reject faith and go as far as to mock it."
+          ]
+        }
+      }
+    }
+  ]
+}

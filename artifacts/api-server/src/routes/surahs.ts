@@ -3,6 +3,7 @@ import {
   GetSurahAudioParams,
   GetSurahAudioResponse,
   GetSurahParams,
+  GetSurahQueryParams,
   GetSurahResponse,
   ListSurahsResponse,
 } from "@workspace/api-zod";
@@ -11,6 +12,7 @@ import {
   fetchSurahAudio,
   fetchSurahChapterMetadata,
   fetchSurahVerses,
+  resolveTranslation,
 } from "../lib/quran-foundation";
 
 const router: IRouter = Router();
@@ -36,6 +38,10 @@ router.get("/surahs/:surahNumber", async (req, res): Promise<void> => {
   }
 
   const { surahNumber } = parsedParams.data;
+  const parsedQuery = GetSurahQueryParams.safeParse(req.query);
+  const translation = resolveTranslation(
+    parsedQuery.success ? parsedQuery.data.translationId : undefined,
+  );
   try {
     const chapterCatalog = await fetchSurahChapterMetadata();
     const summaries = listAvailableSurahs(chapterCatalog);
@@ -54,7 +60,7 @@ router.get("/surahs/:surahNumber", async (req, res): Promise<void> => {
       summaryIndex < summaries.length - 1
         ? summaries[summaryIndex + 1]
         : null;
-    const ayahs = await fetchSurahVerses(surahNumber);
+    const ayahs = await fetchSurahVerses(surahNumber, translation.id);
 
     const payload = {
       surah: summary.surah,
@@ -100,7 +106,8 @@ router.get("/surahs/:surahNumber", async (req, res): Promise<void> => {
       attribution: {
         provider: "Quran Foundation",
         providerUrl: "https://quran.foundation",
-        translationName: "Sahih International",
+        translationId: translation.id,
+        translationName: translation.name,
         fetchedAt: new Date().toISOString(),
       },
     };

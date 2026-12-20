@@ -5,9 +5,11 @@
  * API specification for Heavenly Order
  * OpenAPI spec version: 0.1.0
  */
+import type { InnerStructureGroupInnerStructures } from './innerStructureGroupInnerStructures';
 import type { InnerStructureView } from './innerStructureView';
 
 export interface InnerStructureGroup {
   appliesTo: string[];
   views: InnerStructureView[];
+  innerStructures?: InnerStructureGroupInnerStructures;
 }

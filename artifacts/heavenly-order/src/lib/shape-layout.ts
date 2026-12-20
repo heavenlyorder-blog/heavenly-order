@@ -1,8 +1,7 @@
 import type { SurahReading, SurahSection } from "@workspace/api-client-react";
 
 export interface ShapeRow {
-  leftIndex: number;
-  rightIndex: number | null;
+  sectionIndexes: number[];
   indentLevel: number;
   fullWidth?: boolean;
 }
@@ -35,14 +34,23 @@ export function sectionConnectionKey(
   return section.role === "opening" ? "Opening" : section.pair;
 }
 
+export function parallelRound(label: string): number {
+  const suffix = label.trim().replace(/^[A-Z]/iu, "");
+  if (suffix.includes("″") || suffix.includes('"')) return 2;
+  if (/[′’']/.test(suffix)) return 1;
+  return 0;
+}
+
 /**
  * Builds visual rows for the shape map and share cards:
- * - Parallel: one row per pair in file order (unprimed left, primed right),
- *   no inward indent, no center row.
+ * - Parallel: one row per pair in file order, with each parallel round in its
+ *   own column and no inward indent.
  * - Mirror / Ring: paired from outside in with inward indent, plus optional
  *   centered solo row when there is an odd number of sections.
  */
-export function buildShapeRows(reading: SurahReading): ShapeRow[] {
+export function buildShapeRows(
+  reading: Pick<SurahReading, "shape" | "sections">,
+): ShapeRow[] {
   const secs = reading.sections;
   const openingRows: ShapeRow[] = [];
   const ringSections = secs
@@ -53,45 +61,35 @@ export function buildShapeRows(reading: SurahReading): ShapeRow[] {
   secs.forEach((section, index) => {
     if (section.role === "opening") {
       openingRows.push({
-        leftIndex: index,
-        rightIndex: null,
+        sectionIndexes: [index],
         indentLevel: 0,
         fullWidth: true,
       });
     }
   });
 
-  if (isParallelReading(reading)) {
-    const pairRows = new Map<
-      string,
-      { firstIndex: number; unprimedIndex: number | null; primedIndex: number | null }
-    >();
+  if (reading.shape?.toLowerCase() === "parallel") {
+    const pairRows = new Map<string, { indexes: number[] }>();
     for (const { section, index } of ringSections) {
       const pair = section.pair ?? section.label;
       const row = pairRows.get(pair) ?? {
-        firstIndex: index,
-        unprimedIndex: null,
-        primedIndex: null,
+        indexes: [],
       };
-      if (/[′’']/.test(section.label)) {
-        row.primedIndex = index;
-      } else {
-        row.unprimedIndex = index;
-      }
+      row.indexes.push(index);
       pairRows.set(pair, row);
     }
 
-    return [...openingRows, ...[...pairRows.values()].map((row) => {
-      const leftIndex = row.unprimedIndex ?? row.firstIndex;
-      return {
-        leftIndex,
-        rightIndex:
-          row.unprimedIndex !== null && row.primedIndex !== null
-            ? row.primedIndex
-            : null,
+    return [
+      ...openingRows,
+      ...[...pairRows.values()].map((row) => ({
+        sectionIndexes: [...row.indexes].sort(
+          (left, right) =>
+            parallelRound(secs[left].label) - parallelRound(secs[right].label) ||
+            left - right,
+        ),
         indentLevel: 0,
-      };
-    })];
+      })),
+    ];
   }
 
   const total = ringSections.length;
@@ -99,15 +97,16 @@ export function buildShapeRows(reading: SurahReading): ShapeRow[] {
   const rows: ShapeRow[] = [...openingRows];
   for (let i = 0; i < half; i++) {
     rows.push({
-      leftIndex: ringSections[i].index,
-      rightIndex: ringSections[total - 1 - i].index,
+      sectionIndexes: [
+        ringSections[i].index,
+        ringSections[total - 1 - i].index,
+      ],
       indentLevel: i,
     });
   }
   if (total % 2 === 1) {
     rows.push({
-      leftIndex: ringSections[half].index,
-      rightIndex: null,
+      sectionIndexes: [ringSections[half].index],
       indentLevel: half,
     });
   }

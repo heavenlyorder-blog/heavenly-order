@@ -15,6 +15,8 @@ export interface SlicedAyahText {
   showEndMarker: boolean;
   /** True when an English boundary could not be matched to the translation. */
   isFallbackPart: boolean;
+  /** True when showing the full English āyah because a non-default translation is active. */
+  isFullAyahNote?: boolean;
 }
 
 function findPhraseIndexCaseInsensitive(haystack: string, needle: string): number {
@@ -42,6 +44,7 @@ export function sliceAyahForPart<T extends PartialAyahRangeItem>(
   currentItem: T,
   ayah: AyahText,
   boundaryItems: PartialAyahRangeItem[] = [],
+  options?: { fullAyahFallback?: boolean },
 ): SlicedAyahText {
   const getWordRangeForAyah = (
     item: PartialAyahRangeItem,
@@ -122,6 +125,18 @@ export function sliceAyahForPart<T extends PartialAyahRangeItem>(
 
   // Show the āyah number marker ONLY after the last part of the āyah
   const showEndMarker = nextSibling === null;
+
+  // When a non-Sahih translation is active, enStartsAt phrases won't match its
+  // wording. Show the full āyah in the chosen translation with a brief note.
+  if (options?.fullAyahFallback) {
+    return {
+      arabic,
+      translation: ayah.translation,
+      showEndMarker: true,
+      isFallbackPart: false,
+      isFullAyahNote: true,
+    };
+  }
 
   // Some Arabic word splits cannot be mirrored in English word order. Keep the
   // Arabic split, but show the full English translation only on the final part.

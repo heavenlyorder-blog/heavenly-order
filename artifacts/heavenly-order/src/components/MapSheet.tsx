@@ -29,6 +29,10 @@ export function MapSheet({
   const sections = activeReading.sections;
   const total = sections.length;
   const shapeRows = buildShapeRows(activeReading);
+  const roundCount = Math.max(
+    1,
+    ...shapeRows.map((row) => row.sectionIndexes.length),
+  );
   const currentSection = sections[Math.min(currentIndex, Math.max(0, total - 1))];
 
   const renderCell = (idx: number) => {
@@ -59,7 +63,16 @@ export function MapSheet({
           {sec.label}
         </span>
         <span className="flex flex-col min-w-0">
-          <span>{sec.title}</span>
+          {roundCount > 2 ? (
+            <span
+              className="font-sans text-[11px] font-semibold"
+              style={{ color: "var(--ho-ink)" }}
+            >
+              {formatSectionAyahRange(sections, idx)}
+            </span>
+          ) : (
+            <span>{sec.title}</span>
+          )}
           <span
             className="font-sans text-[11px] font-medium mt-[3px]"
             style={{ color: "var(--ho-muted)" }}
@@ -102,15 +115,35 @@ export function MapSheet({
           </p>
         )}
 
+        {roundCount > 2 && (
+          <div
+            className="grid gap-[6px] px-1"
+            style={{
+              gridTemplateColumns: `repeat(${roundCount}, minmax(0, 1fr))`,
+            }}
+            aria-label="Parallel rounds"
+          >
+            {Array.from({ length: roundCount }, (_, index) => (
+              <span
+                key={`round-${index + 1}`}
+                className="text-center font-sans text-[10px] font-semibold uppercase tracking-[0.06em]"
+                style={{ color: "var(--ho-muted)" }}
+              >
+                Round {index + 1}
+              </span>
+            ))}
+          </div>
+        )}
         {shapeRows.map((row, rowIdx) => {
-          if (row.rightIndex === null) {
+          if (row.sectionIndexes.length === 1) {
+            const [index] = row.sectionIndexes;
             return (
               <div
-                key={`center-${row.leftIndex}`}
+                key={`center-${index}`}
                 className="flex"
                 style={{ paddingLeft: row.fullWidth ? 0 : 56, paddingRight: row.fullWidth ? 0 : 56 }}
               >
-                {renderCell(row.leftIndex)}
+                {renderCell(index)}
               </div>
             );
           }
@@ -118,11 +151,14 @@ export function MapSheet({
           return (
             <div
               key={`row-${rowIdx}`}
-              className="flex gap-[6px]"
-              style={{ paddingLeft: pad, paddingRight: pad }}
+              className="grid gap-[6px]"
+              style={{
+                paddingLeft: pad,
+                paddingRight: pad,
+                gridTemplateColumns: `repeat(${row.sectionIndexes.length}, minmax(0, 1fr))`,
+              }}
             >
-              {renderCell(row.leftIndex)}
-              {renderCell(row.rightIndex)}
+              {row.sectionIndexes.map(renderCell)}
             </div>
           );
         })}

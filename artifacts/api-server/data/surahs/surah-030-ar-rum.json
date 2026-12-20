@@ -1,0 +1,201 @@
+{
+  "surah": 30,
+  "name": "ar-Rūm",
+  "englishName": "The Byzantines",
+  "arabicName": "الروم",
+  "ayahCount": 60,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 29,
+      "name": "al-ʿAnkabūt"
+    },
+    "next": {
+      "surah": 31,
+      "name": "Luqmān"
+    }
+  },
+  "readings": [
+    {
+      "id": "fifteen-parts",
+      "label": "Fifteen parts",
+      "shape": "ring",
+      "credit": "Proposed by The Gold Mine Initiative (2018)",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Two groups; Allah's promise; the Day of Judgment",
+          "from": 1,
+          "to": 8
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Travel in the land and see the fate of those before you",
+          "from": 9,
+          "to": 10
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "Allah returns people to Him on the Day of Judgment",
+          "from": 11,
+          "to": 16
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "Day and night; life and death",
+          "from": 17,
+          "to": 19
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Multiplication and wealth",
+          "from": 20,
+          "to": 23
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Fear and hope",
+          "from": 24,
+          "to": 24
+        },
+        {
+          "label": "G",
+          "pair": "G",
+          "title": "Divinely ordained behavior",
+          "from": 25,
+          "to": 25
+        },
+        {
+          "label": "H",
+          "pair": "H",
+          "title": "Allah is the loftiest; other gods are false",
+          "from": 26,
+          "to": 29
+        },
+        {
+          "label": "G′",
+          "pair": "G",
+          "title": "Divinely ordained behavior",
+          "from": 30,
+          "to": 32
+        },
+        {
+          "label": "F′",
+          "pair": "F",
+          "title": "Disasters and good times",
+          "from": 33,
+          "to": 36
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Wealth and multiplication",
+          "from": 37,
+          "to": 39
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "Life and death; land and sea",
+          "from": 40,
+          "to": 41,
+          "endWord": 9
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "Allah returns people to goodness",
+          "from": 41,
+          "to": 41,
+          "words": [
+            10,
+            15
+          ],
+          "enStartsAt": "so He [i.e., Allāh] may let them taste"
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "Travel in the land and see the fate of those before you",
+          "from": 42,
+          "to": 43,
+          "endWord": 14
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Two groups; Allah's promise; the Day of Judgment",
+          "from": 43,
+          "to": 60,
+          "startWord": 15,
+          "enStartsAt": "That Day"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins with the prediction that the Byzantines, having just lost a great battle, would defeat the Persians within a few years. To the original audience, the Byzantines, as People of the Book, stood for the believers, while the Persian Empire stood for the polytheists. As was decreed, the Byzantines turned the war around and won. The end of the *sūrah* also speaks of two groups, but now divided explicitly by their beliefs. Each group will have what it earned in the Hereafter, which complements the worldly outcome in the opening āyāt.",
+            "In the opening, the believers (*al-muʾminūn*) will rejoice in the help (*naṣr*) of Allah. At the end, Allah declares, \"incumbent upon Us was support of the believers\" (*naṣru al-muʾminīn*).",
+            "The opening also says, \"[It is] the promise of Allah (*waʿda-llāh*). Allah does not fail in His promise, but most of the people do not know.\" Near the end, Allah says, \"So be patient. Indeed, the promise of Allah (*waʿda-llāh*) is truth.\"",
+            "In the opening, the disbelievers know only the outer affairs of this world and are heedless of the Hereafter: \"Do they not contemplate within themselves?\" This complements what Allah tells the Messenger near the end: he cannot make the dead hear or the deaf hear the call, nor guide the blind away from their error; only those who believe in His signs will hear.",
+            "Finally, [A] closes with our meeting with Allah, and many people deny the meeting with their Lord. Similarly, at the end, the criminals will swear on the Day the Hour comes that they remained but an hour, and that Day their excuses will not benefit those who wronged."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Both sections begin almost word for word the same. [B] says, \"Have they not traveled through the land and observed how was the end of those before them\" (*a-wa-lam yasīrū fī al-arḍi fa-yanẓurū kayfa kāna ʿāqibatu alladhīna min qablihim*), and [B′] begins, \"Travel through the land and observe how was the end of those before\" (*sīrū fī al-arḍi fa-nẓurū kayfa kāna ʿāqibatu alladhīna min qabl*). Both go on to describe the earlier nations and warn us to believe lest we end up like them."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "[C] speaks at length of the Day of Judgment and man's inevitable return (*turjaʿūn*) to Allah: false partners will fail those who worshipped them, and good and bad deeds will be rewarded and punished. The corresponding part also refers to deeds, but says Allah lets people taste part of what they have done so that they may realize their error and return (*yarjiʿūn*) to doing good."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "The section begins by declaring Allah's perfection (*subḥāna-llāhi*) in the evening and morning. All praise in the heavens and the earth is His, and He brings the living (*al-ḥayy*) out of the dead (*al-mayyit*) and the dead out of the living. The complementary āyāt also declare His perfection (*subḥānahu wa taʿālā*), and He causes death (*yumītu*) and gives life (*yuḥyī*). In contrast to the praise in the heavens and the earth, corruption has appeared on land and sea because of what people's hands have earned."
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "[E] speaks of mankind's creation and their ability to spread and increase through marriage and children. [E′] also speaks of increase, but an immoral increase of wealth through usury.",
+            "Several āyāt in [E] end, \"Indeed in that are signs\" (*inna fī dhālika la-āyātin*), for people who reflect, for those of knowledge, and for people who listen. [E′] also has an āyah ending \"Indeed in that are signs\" (*inna fī dhālika la-āyātin*), for people who believe.",
+            "Both sections also mention Allah's provision. He made the day a time to seek His bounty, and in the later section He extends provision for whom He wills and restricts it. We pursue our livelihoods, but Allah is the One in control of what we earn."
+          ]
+        },
+        "F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "Allah shows us lightning as a sign, causing both fear (of fire and the thunder that comes with it) and hope (for rain).",
+            "In the paired passage, the disbelievers have the wrong balance of fear and hope. When harm touches them, they turn to Allah, then turn away once things are good again. When their life is good and a little misfortune strikes, because of what their own hands did, they fall into despair."
+          ]
+        },
+        "G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "Allah tells us that the heaven and earth stand (*taqūma*) by His command. Their position and stability come from His divine order.",
+            "In the matching passage, Allah tells us to set (*aqim*) our faces wholeheartedly toward His religion, for it is the correct (*al-qayyim*) way of life, and to establish (*aqīmū*) prayer. In this way, humans have the choice to align themselves with Allah's divine command."
+          ]
+        },
+        "H": {
+          "heading": "H",
+          "paragraphs": [
+            "At the center of the *sūrah* is a summary of Allah's Oneness, His absolute control, and an example for those who would associate partners with Him. Allah explains His signs, the āyāt referred to again and again around the center, for people who use reason. Whoever reflects on what comes before and after the center can have no doubt that Allah alone is worthy of worship and obedience."
+          ]
+        }
+      }
+    }
+  ]
+}

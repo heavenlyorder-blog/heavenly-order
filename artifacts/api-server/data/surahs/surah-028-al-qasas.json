@@ -1,0 +1,2122 @@
+{
+  "surah": 28,
+  "name": "al-Qaṣaṣ",
+  "englishName": "The Story",
+  "arabicName": "القصص",
+  "ayahCount": 88,
+  "revelation": "Makkan",
+  "neighbors": {
+    "previous": {
+      "surah": 27,
+      "name": "an-Naml"
+    },
+    "next": {
+      "surah": 29,
+      "name": "al-ʿAnkabūt"
+    }
+  },
+  "readings": [
+    {
+      "id": "three-parts",
+      "label": "Three parts",
+      "shape": "ring",
+      "credit": "With help from Hasan Mangrio",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Story of Moses",
+          "from": 1,
+          "to": 52,
+          "innerStructure": "A"
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "Belief versus disbelief",
+          "from": 53,
+          "to": 68,
+          "innerStructure": "B"
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "Story of Qārūn",
+          "from": 69,
+          "to": 88,
+          "innerStructure": "A′"
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* mentions the Book at its beginning and its end: \"These are verses of the clear Book (*al-kitāb*)\" and \"you were not expecting that the Book (*al-kitāb*) would be conveyed to you.\"",
+            "Near the end, Allah promises to \"take you back (*rādduka*) to a place of return,\" meaning the Messenger's homeland. This recalls His promise to the mother of Moses: \"Indeed, We will return him (*rādduhu*) to you.\"",
+            "The end also says, \"So do not be an assistant (*ẓahīran*) to the disbelievers.\" This recalls Pharaoh, who was destroyed together with all who supported him, and the words of Moses: \"I will never be an assistant (*ẓahīran*) to the criminals.\" These parallels follow Fāḍil Ṣāliḥ as-Sāmarrāʾī."
+          ]
+        },
+        "B": {
+          "heading": "B",
+          "paragraphs": [
+            "Between the story of Moses and the story of Qārūn, the center turns from story to lesson. Those who accept guidance and those who reject it are set side by side."
+          ]
+        }
+      },
+      "innerStructures": {
+        "A": {
+          "appliesTo": [
+            "A"
+          ],
+          "views": [
+            {
+              "id": "a-mirror",
+              "label": "Twelve parts",
+              "shape": "mirror",
+              "credit": "With help from Hasan Mangrio",
+              "parts": [
+                {
+                  "label": "A1",
+                  "pair": "A1",
+                  "title": "Prologue",
+                  "from": 1,
+                  "to": 6,
+                  "innerStructure": "A1"
+                },
+                {
+                  "label": "A2",
+                  "pair": "A2",
+                  "title": "Moses is thrown in the water and lives",
+                  "from": 7,
+                  "to": 8,
+                  "innerStructure": "A2"
+                },
+                {
+                  "label": "A3",
+                  "pair": "A3",
+                  "title": "Pharaoh's wife asks him for a favor",
+                  "from": 9,
+                  "to": 9,
+                  "innerStructure": "A2"
+                },
+                {
+                  "label": "A4",
+                  "pair": "A4",
+                  "title": "Moses' sister is sent to Pharaoh and her speech is accepted",
+                  "from": 10,
+                  "to": 12,
+                  "innerStructure": "A2"
+                },
+                {
+                  "label": "A5",
+                  "pair": "A5",
+                  "title": "Moses is returned to his mother",
+                  "from": 13,
+                  "to": 13,
+                  "innerStructure": "A2"
+                },
+                {
+                  "label": "A6",
+                  "pair": "A6",
+                  "title": "Moses tries twice to help a man and fails",
+                  "from": 14,
+                  "to": 22,
+                  "innerStructure": "A6"
+                },
+                {
+                  "label": "A6′",
+                  "pair": "A6",
+                  "title": "Moses helps two women and succeeds",
+                  "from": 23,
+                  "to": 24,
+                  "innerStructure": "A6"
+                },
+                {
+                  "label": "A5′",
+                  "pair": "A5",
+                  "title": "Moses meets his father-in-law",
+                  "from": 25,
+                  "to": 28,
+                  "innerStructure": "A5′"
+                },
+                {
+                  "label": "A4′",
+                  "pair": "A4",
+                  "title": "Moses is sent to Pharaoh and his speech is rejected",
+                  "from": 29,
+                  "to": 37,
+                  "innerStructure": "A4′"
+                },
+                {
+                  "label": "A3′",
+                  "pair": "A3",
+                  "title": "Pharaoh asks Haman for a favor",
+                  "from": 38,
+                  "to": 38,
+                  "innerStructure": "A4′"
+                },
+                {
+                  "label": "A2′",
+                  "pair": "A2",
+                  "title": "Pharaoh and his army are drowned",
+                  "from": 39,
+                  "to": 42,
+                  "innerStructure": "A4′"
+                },
+                {
+                  "label": "A1′",
+                  "pair": "A1",
+                  "title": "Epilogue",
+                  "from": 43,
+                  "to": 52,
+                  "innerStructure": "A4′"
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "appliesTo": [
+            "B"
+          ],
+          "views": [
+            {
+              "id": "b-mirror",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": "With help from Hasan Mangrio",
+              "parts": [
+                {
+                  "label": "B1",
+                  "pair": "B1",
+                  "title": "Believers accept guidance",
+                  "from": 53,
+                  "to": 57,
+                  "innerStructure": "B1"
+                },
+                {
+                  "label": "B2",
+                  "pair": "B2",
+                  "title": "Destruction",
+                  "from": 58,
+                  "to": 59,
+                  "innerStructure": "B2"
+                },
+                {
+                  "label": "B2′",
+                  "pair": "B2",
+                  "title": "Salvation",
+                  "from": 60,
+                  "to": 61,
+                  "innerStructure": "B2′"
+                },
+                {
+                  "label": "B1′",
+                  "pair": "B1",
+                  "title": "Disbelievers reject guidance",
+                  "from": 62,
+                  "to": 68,
+                  "innerStructure": "B1′"
+                }
+              ]
+            }
+          ]
+        },
+        "A′": {
+          "appliesTo": [
+            "A′"
+          ],
+          "views": [
+            {
+              "id": "a-prime-mirror",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": "With help from Hasan Mangrio",
+              "parts": [
+                {
+                  "label": "A7",
+                  "pair": "A7",
+                  "title": "Prologue",
+                  "from": 69,
+                  "to": 75,
+                  "innerStructure": "A7"
+                },
+                {
+                  "label": "A8",
+                  "pair": "A8",
+                  "title": "Crimes of Qārūn",
+                  "from": 76,
+                  "to": 78,
+                  "innerStructure": "A7"
+                },
+                {
+                  "label": "A8′",
+                  "pair": "A8",
+                  "title": "Consequences of Qārūn's crimes",
+                  "from": 79,
+                  "to": 83,
+                  "innerStructure": "A7"
+                },
+                {
+                  "label": "A7′",
+                  "pair": "A7",
+                  "title": "Epilogue",
+                  "from": 84,
+                  "to": 88,
+                  "innerStructure": "A7"
+                }
+              ]
+            }
+          ]
+        },
+        "A1": {
+          "appliesTo": [
+            "A1"
+          ],
+          "views": [
+            {
+              "id": "ring-1-6",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "Opening",
+                  "pair": null,
+                  "role": "opening",
+                  "title": "Ṭā Sīn Mīm: the story of Moses and Pharaoh",
+                  "from": 1,
+                  "to": 3
+                },
+                {
+                  "label": "A",
+                  "pair": "A",
+                  "title": "Pharaoh exalted himself in the land",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "B",
+                  "pair": "B",
+                  "title": "He divided its people, oppressing one group",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    6,
+                    11
+                  ],
+                  "enStartsAt": "and made its people"
+                },
+                {
+                  "label": "C",
+                  "pair": "C",
+                  "title": "Slaughtering sons, sparing women",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    12,
+                    15
+                  ],
+                  "enStartsAt": "slaughtering their"
+                },
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "title": "He was one of the corrupters",
+                  "from": 4,
+                  "to": 4,
+                  "words": [
+                    16,
+                    19
+                  ],
+                  "enStartsAt": "Indeed, he was"
+                },
+                {
+                  "label": "C′",
+                  "pair": "C",
+                  "title": "The oppressed made leaders and heirs",
+                  "from": 5,
+                  "to": 5
+                },
+                {
+                  "label": "B′",
+                  "pair": "B",
+                  "title": "Established in the land",
+                  "from": 6,
+                  "to": 6,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A′",
+                  "pair": "A",
+                  "title": "Pharaoh shown what he feared",
+                  "from": 6,
+                  "to": 6,
+                  "words": [
+                    5,
+                    12
+                  ],
+                  "enStartsAt": "and show Pharaoh"
+                }
+              ]
+            }
+          ]
+        },
+        "A2": {
+          "appliesTo": [
+            "A2",
+            "A3",
+            "A4",
+            "A5"
+          ],
+          "views": [
+            {
+              "id": "mirror-7-13",
+              "label": "Ten parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "title": "Cast him into the river; do not fear or grieve",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    1,
+                    16
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "title": "\"We will return him to you\"",
+                  "from": 7,
+                  "to": 7,
+                  "words": [
+                    17,
+                    22
+                  ],
+                  "enStartsAt": "Indeed, We will return"
+                },
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "Pharaoh's family picks him up",
+                  "from": 8,
+                  "to": 8
+                },
+                {
+                  "label": "H",
+                  "pair": "H",
+                  "title": "Pharaoh's wife: \"Do not kill him\"",
+                  "from": 9,
+                  "to": 9
+                },
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "His mother's heart becomes empty",
+                  "from": 10,
+                  "to": 10,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "Her heart made firm",
+                  "from": 10,
+                  "to": 10,
+                  "words": [
+                    6,
+                    17
+                  ],
+                  "enStartsAt": "She was about to"
+                },
+                {
+                  "label": "H′",
+                  "pair": "H",
+                  "title": "His sister follows him",
+                  "from": 11,
+                  "to": 11
+                },
+                {
+                  "label": "G′",
+                  "pair": "G",
+                  "title": "\"Shall I direct you to a household?\"",
+                  "from": 12,
+                  "to": 12
+                },
+                {
+                  "label": "F′",
+                  "pair": "F",
+                  "title": "Returned to his mother",
+                  "from": 13,
+                  "to": 13,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "title": "Content and not grieving",
+                  "from": 13,
+                  "to": 13,
+                  "words": [
+                    4,
+                    17
+                  ],
+                  "enStartsAt": "that she might be content"
+                }
+              ]
+            }
+          ]
+        },
+        "A6": {
+          "appliesTo": [
+            "A6",
+            "A6′"
+          ],
+          "views": [
+            {
+              "id": "mirror-14-16",
+              "label": "Eight parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "Judgment and knowledge given",
+                  "from": 14,
+                  "to": 14
+                },
+                {
+                  "label": "K",
+                  "pair": "K",
+                  "title": "Entering the city unnoticed",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "L",
+                  "pair": "L",
+                  "title": "Two men fighting",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    8,
+                    11
+                  ],
+                  "enStartsAt": "and found therein"
+                },
+                {
+                  "label": "M",
+                  "pair": "M",
+                  "title": "One from his faction, one from his enemy",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    12,
+                    17
+                  ],
+                  "enStartsAt": "one from his faction and one"
+                },
+                {
+                  "label": "M′",
+                  "pair": "M",
+                  "title": "His man calls to him for help",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    18,
+                    25
+                  ],
+                  "enStartsAt": "And the one from his faction called"
+                },
+                {
+                  "label": "L′",
+                  "pair": "L",
+                  "title": "Moses strikes and kills him",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    26,
+                    29
+                  ],
+                  "enStartsAt": "so Moses struck"
+                },
+                {
+                  "label": "K′",
+                  "pair": "K",
+                  "title": "\"This is from the work of Satan\"",
+                  "from": 15,
+                  "to": 15,
+                  "words": [
+                    30,
+                    38
+                  ],
+                  "enStartsAt": "[Moses] said"
+                },
+                {
+                  "label": "J′",
+                  "pair": "J",
+                  "title": "\"Forgive me,\" and He forgave him",
+                  "from": 16,
+                  "to": 16
+                }
+              ]
+            },
+            {
+              "id": "mirror-17-21",
+              "label": "Eight parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "N",
+                  "pair": "N",
+                  "title": "\"I will never assist the criminals\"",
+                  "from": 17,
+                  "to": 17
+                },
+                {
+                  "label": "O",
+                  "pair": "O",
+                  "title": "Fearful in the city",
+                  "from": 18,
+                  "to": 18,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "P",
+                  "pair": "P",
+                  "title": "\"You are an evident deviator\"",
+                  "from": 18,
+                  "to": 18,
+                  "words": [
+                    6,
+                    16
+                  ],
+                  "enStartsAt": "when suddenly"
+                },
+                {
+                  "label": "Q",
+                  "pair": "Q",
+                  "title": "He wants to strike the enemy",
+                  "from": 19,
+                  "to": 19,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Q′",
+                  "pair": "Q",
+                  "title": "\"You only want to be a tyrant\"",
+                  "from": 19,
+                  "to": 19,
+                  "words": [
+                    10,
+                    32
+                  ],
+                  "enStartsAt": "he said"
+                },
+                {
+                  "label": "P′",
+                  "pair": "P",
+                  "title": "A man runs to warn him",
+                  "from": 20,
+                  "to": 20
+                },
+                {
+                  "label": "O′",
+                  "pair": "O",
+                  "title": "He leaves the city, fearful",
+                  "from": 21,
+                  "to": 21,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "N′",
+                  "pair": "N",
+                  "title": "\"Save me from the wrongdoing people\"",
+                  "from": 21,
+                  "to": 21,
+                  "words": [
+                    5,
+                    10
+                  ],
+                  "enStartsAt": "He said"
+                }
+              ]
+            },
+            {
+              "id": "ring-22-24",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "R",
+                  "pair": "R",
+                  "title": "Toward Madyan: \"Perhaps my Lord will guide me\"",
+                  "from": 22,
+                  "to": 22
+                },
+                {
+                  "label": "S",
+                  "pair": "S",
+                  "title": "A crowd watering at the well",
+                  "from": 23,
+                  "to": 23,
+                  "words": [
+                    1,
+                    10
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "T",
+                  "pair": "T",
+                  "title": "Two women holding back",
+                  "from": 23,
+                  "to": 23,
+                  "words": [
+                    11,
+                    15
+                  ],
+                  "enStartsAt": "and he found aside"
+                },
+                {
+                  "label": "U",
+                  "pair": "U",
+                  "title": "\"What is the matter with you two?\"",
+                  "from": 23,
+                  "to": 23,
+                  "words": [
+                    16,
+                    18
+                  ],
+                  "enStartsAt": "He said"
+                },
+                {
+                  "label": "T′",
+                  "pair": "T",
+                  "title": "\"Our father is an old man\"",
+                  "from": 23,
+                  "to": 23,
+                  "words": [
+                    19,
+                    27
+                  ],
+                  "enStartsAt": "They said"
+                },
+                {
+                  "label": "S′",
+                  "pair": "S",
+                  "title": "He waters for them",
+                  "from": 24,
+                  "to": 24,
+                  "words": [
+                    1,
+                    2
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "R′",
+                  "pair": "R",
+                  "title": "\"My Lord, I am in need\"",
+                  "from": 24,
+                  "to": 24,
+                  "words": [
+                    3,
+                    15
+                  ],
+                  "enStartsAt": "then he went back"
+                }
+              ]
+            }
+          ]
+        },
+        "A5′": {
+          "appliesTo": [
+            "A5′"
+          ],
+          "views": [
+            {
+              "id": "mirror-25-27a",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "V",
+                  "pair": "V",
+                  "title": "One of them comes, walking shyly",
+                  "from": 25,
+                  "to": 25,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "W",
+                  "pair": "W",
+                  "title": "\"My father invites you\"",
+                  "from": 25,
+                  "to": 25,
+                  "words": [
+                    6,
+                    14
+                  ],
+                  "enStartsAt": "She said"
+                },
+                {
+                  "label": "X",
+                  "pair": "X",
+                  "title": "He tells him his story",
+                  "from": 25,
+                  "to": 25,
+                  "words": [
+                    15,
+                    19
+                  ],
+                  "enStartsAt": "So when he came"
+                },
+                {
+                  "label": "X′",
+                  "pair": "X",
+                  "title": "\"Fear not, you have escaped\"",
+                  "from": 25,
+                  "to": 25,
+                  "words": [
+                    20,
+                    26
+                  ],
+                  "enStartsAt": "he said, \"Fear not"
+                },
+                {
+                  "label": "W′",
+                  "pair": "W",
+                  "title": "\"Hire him\"",
+                  "from": 26,
+                  "to": 26
+                },
+                {
+                  "label": "V′",
+                  "pair": "V",
+                  "title": "\"I wish to wed you one of my daughters\"",
+                  "from": 27,
+                  "to": 27,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                }
+              ]
+            },
+            {
+              "id": "mirror-27b-28",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "Y",
+                  "pair": "Y",
+                  "title": "Eight years, or ten as a favor",
+                  "from": 27,
+                  "to": 27,
+                  "words": [
+                    9,
+                    18
+                  ],
+                  "enStartsAt": "on [the condition]"
+                },
+                {
+                  "label": "Z",
+                  "pair": "Z",
+                  "title": "\"I do not wish to put you in difficulty\"",
+                  "from": 27,
+                  "to": 27,
+                  "words": [
+                    19,
+                    29
+                  ],
+                  "enStartsAt": "And I do not wish"
+                },
+                {
+                  "label": "Z′",
+                  "pair": "Z",
+                  "title": "\"That is between me and you\"",
+                  "from": 28,
+                  "to": 28,
+                  "words": [
+                    1,
+                    4
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Y′",
+                  "pair": "Y",
+                  "title": "\"Whichever of the two terms I complete\"",
+                  "from": 28,
+                  "to": 28,
+                  "words": [
+                    5,
+                    15
+                  ],
+                  "enStartsAt": "Whichever"
+                }
+              ]
+            }
+          ]
+        },
+        "A4′": {
+          "appliesTo": [
+            "A4′",
+            "A3′",
+            "A2′",
+            "A1′"
+          ],
+          "views": [
+            {
+              "id": "mirror-29-35",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": "With help from Hasan Mangrio",
+              "parts": [
+                {
+                  "label": "A",
+                  "pair": "A",
+                  "title": "Moses sees a fire",
+                  "from": 29,
+                  "to": 29
+                },
+                {
+                  "label": "B",
+                  "pair": "B",
+                  "title": "\"I am Allah, Lord of the worlds\"",
+                  "from": 30,
+                  "to": 30
+                },
+                {
+                  "label": "C",
+                  "pair": "C",
+                  "title": "The staff",
+                  "from": 31,
+                  "to": 31
+                },
+                {
+                  "label": "C′",
+                  "pair": "C",
+                  "title": "The hand",
+                  "from": 32,
+                  "to": 32
+                },
+                {
+                  "label": "B′",
+                  "pair": "B",
+                  "title": "\"My Lord, I killed one of them\"",
+                  "from": 33,
+                  "to": 33
+                },
+                {
+                  "label": "A′",
+                  "pair": "A",
+                  "title": "Hārūn sent to support him",
+                  "from": 34,
+                  "to": 35
+                }
+              ]
+            },
+            {
+              "id": "mirror-36-43a",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": "With help from Hasan Mangrio",
+              "parts": [
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "title": "\"Invented magic\"",
+                  "from": 36,
+                  "to": 36
+                },
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "title": "\"Wrongdoers do not succeed\"",
+                  "from": 37,
+                  "to": 37
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "title": "Pharaoh: \"Make for me a tower\"",
+                  "from": 38,
+                  "to": 38
+                },
+                {
+                  "label": "F′",
+                  "pair": "F",
+                  "title": "Pharaoh's arrogance",
+                  "from": 39,
+                  "to": 39
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "title": "Thrown into the sea",
+                  "from": 40,
+                  "to": 42
+                },
+                {
+                  "label": "D′",
+                  "pair": "D",
+                  "title": "The Scripture given to Moses",
+                  "from": 43,
+                  "to": 43,
+                  "words": [
+                    1,
+                    12
+                  ],
+                  "enStartsAt": ""
+                }
+              ]
+            },
+            {
+              "id": "ring-43b-46",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "Guidance and mercy, that they might be reminded",
+                  "from": 43,
+                  "to": 43,
+                  "words": [
+                    13,
+                    16
+                  ],
+                  "enStartsAt": "and guidance and mercy"
+                },
+                {
+                  "label": "H",
+                  "pair": "H",
+                  "title": "You were not on the western side",
+                  "from": 44,
+                  "to": 44,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "You were not among the witnesses",
+                  "from": 44,
+                  "to": 44,
+                  "words": [
+                    10,
+                    13
+                  ],
+                  "enStartsAt": "and you were not among"
+                },
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "Generations produced and passed",
+                  "from": 45,
+                  "to": 45,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "You were not among the people of Madyan",
+                  "from": 45,
+                  "to": 45,
+                  "words": [
+                    7,
+                    18
+                  ],
+                  "enStartsAt": "And you were not"
+                },
+                {
+                  "label": "H′",
+                  "pair": "H",
+                  "title": "You were not at the side of the mount",
+                  "from": 46,
+                  "to": 46,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "G′",
+                  "pair": "G",
+                  "title": "A mercy, to warn a people",
+                  "from": 46,
+                  "to": 46,
+                  "words": [
+                    7,
+                    20
+                  ],
+                  "enStartsAt": "but [were sent]"
+                }
+              ]
+            },
+            {
+              "id": "mirror-47-52",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "K",
+                  "pair": "K",
+                  "title": "\"Why did You not send us a messenger?\"",
+                  "from": 47,
+                  "to": 47
+                },
+                {
+                  "label": "L",
+                  "pair": "L",
+                  "title": "\"Two works of magic\"",
+                  "from": 48,
+                  "to": 48
+                },
+                {
+                  "label": "M",
+                  "pair": "M",
+                  "title": "\"Bring a scripture more guiding\"",
+                  "from": 49,
+                  "to": 49
+                },
+                {
+                  "label": "M′",
+                  "pair": "M",
+                  "title": "They only follow their desires",
+                  "from": 50,
+                  "to": 50,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "L′",
+                  "pair": "L",
+                  "title": "Who is more astray?",
+                  "from": 50,
+                  "to": 50,
+                  "words": [
+                    9,
+                    23
+                  ],
+                  "enStartsAt": "And who is more astray"
+                },
+                {
+                  "label": "K′",
+                  "pair": "K",
+                  "title": "The Quran conveyed to them",
+                  "from": 51,
+                  "to": 52
+                }
+              ]
+            }
+          ]
+        },
+        "B1": {
+          "appliesTo": [
+            "B1"
+          ],
+          "views": [
+            {
+              "id": "ring-53-57",
+              "label": "Five parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "N",
+                  "pair": "N",
+                  "title": "\"We have believed in it\"",
+                  "from": 53,
+                  "to": 54
+                },
+                {
+                  "label": "O",
+                  "pair": "O",
+                  "title": "Turning away from ill speech",
+                  "from": 55,
+                  "to": 55
+                },
+                {
+                  "label": "P",
+                  "pair": "P",
+                  "title": "You do not guide whom you love",
+                  "from": 56,
+                  "to": 56,
+                  "words": [
+                    1,
+                    5
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "O′",
+                  "pair": "O",
+                  "title": "Allah guides whom He wills",
+                  "from": 56,
+                  "to": 56,
+                  "words": [
+                    6,
+                    13
+                  ],
+                  "enStartsAt": "but Allāh guides"
+                },
+                {
+                  "label": "N′",
+                  "pair": "N",
+                  "title": "\"We would be swept from our land\"",
+                  "from": 57,
+                  "to": 57
+                }
+              ]
+            }
+          ]
+        },
+        "B2": {
+          "appliesTo": [
+            "B2"
+          ],
+          "views": [
+            {
+              "id": "ring-58-59",
+              "label": "Five parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "Q",
+                  "pair": "Q",
+                  "title": "Cities destroyed for their insolence",
+                  "from": 58,
+                  "to": 58,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "R",
+                  "pair": "R",
+                  "title": "Dwellings left empty",
+                  "from": 58,
+                  "to": 58,
+                  "words": [
+                    7,
+                    14
+                  ],
+                  "enStartsAt": "and those are their dwellings"
+                },
+                {
+                  "label": "S",
+                  "pair": "S",
+                  "title": "We were the inheritors",
+                  "from": 58,
+                  "to": 58,
+                  "words": [
+                    15,
+                    17
+                  ],
+                  "enStartsAt": "And it is We"
+                },
+                {
+                  "label": "R′",
+                  "pair": "R",
+                  "title": "Not destroyed until a messenger came",
+                  "from": 59,
+                  "to": 59,
+                  "words": [
+                    1,
+                    13
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Q′",
+                  "pair": "Q",
+                  "title": "Destroyed only for wrongdoing",
+                  "from": 59,
+                  "to": 59,
+                  "words": [
+                    14,
+                    20
+                  ],
+                  "enStartsAt": "And We would not destroy"
+                }
+              ]
+            }
+          ]
+        },
+        "B2′": {
+          "appliesTo": [
+            "B2′"
+          ],
+          "views": [
+            {
+              "id": "mirror-60-61",
+              "label": "Four parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "T",
+                  "pair": "T",
+                  "title": "The enjoyment of worldly life",
+                  "from": 60,
+                  "to": 60,
+                  "words": [
+                    1,
+                    8
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "U",
+                  "pair": "U",
+                  "title": "What is with Allah is better",
+                  "from": 60,
+                  "to": 60,
+                  "words": [
+                    9,
+                    15
+                  ],
+                  "enStartsAt": "And what is with"
+                },
+                {
+                  "label": "U′",
+                  "pair": "U",
+                  "title": "A good promise he will obtain",
+                  "from": 61,
+                  "to": 61,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "T′",
+                  "pair": "T",
+                  "title": "Worldly enjoyment, then presented for punishment",
+                  "from": 61,
+                  "to": 61,
+                  "words": [
+                    7,
+                    17
+                  ],
+                  "enStartsAt": "like he for whom"
+                }
+              ]
+            }
+          ]
+        },
+        "B1′": {
+          "appliesTo": [
+            "B1′"
+          ],
+          "views": [
+            {
+              "id": "ring-62-68",
+              "label": "Seven parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "V",
+                  "pair": "V",
+                  "title": "\"Where are My partners?\"",
+                  "from": 62,
+                  "to": 62
+                },
+                {
+                  "label": "W",
+                  "pair": "W",
+                  "title": "The misleaders disown their followers",
+                  "from": 63,
+                  "to": 63
+                },
+                {
+                  "label": "X",
+                  "pair": "X",
+                  "title": "They call their partners; no response",
+                  "from": 64,
+                  "to": 64,
+                  "words": [
+                    1,
+                    7
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "Y",
+                  "pair": "Y",
+                  "title": "They see the punishment",
+                  "from": 64,
+                  "to": 64,
+                  "words": [
+                    8,
+                    13
+                  ],
+                  "enStartsAt": "and they will see"
+                },
+                {
+                  "label": "X′",
+                  "pair": "X",
+                  "title": "No answer for the messengers",
+                  "from": 65,
+                  "to": 66
+                },
+                {
+                  "label": "W′",
+                  "pair": "W",
+                  "title": "Whoever repents will be successful",
+                  "from": 67,
+                  "to": 67
+                },
+                {
+                  "label": "V′",
+                  "pair": "V",
+                  "title": "Your Lord creates and chooses",
+                  "from": 68,
+                  "to": 68
+                }
+              ]
+            }
+          ]
+        },
+        "A7": {
+          "appliesTo": [
+            "A7",
+            "A8",
+            "A8′",
+            "A7′"
+          ],
+          "views": [
+            {
+              "id": "ring-69-88",
+              "label": "Twenty-three parts",
+              "shape": "ring",
+              "credit": "With help from Hasan Mangrio",
+              "parts": [
+                {
+                  "label": "A",
+                  "pair": "A",
+                  "title": "He knows what hearts conceal; to Him you return",
+                  "from": 69,
+                  "to": 70
+                },
+                {
+                  "label": "B",
+                  "pair": "B",
+                  "title": "Endless night, endless day",
+                  "from": 71,
+                  "to": 72
+                },
+                {
+                  "label": "C",
+                  "pair": "C",
+                  "title": "Night and day out of His mercy",
+                  "from": 73,
+                  "to": 73
+                },
+                {
+                  "label": "D",
+                  "pair": "D",
+                  "title": "\"Where are My partners?\"",
+                  "from": 74,
+                  "to": 74
+                },
+                {
+                  "label": "E",
+                  "pair": "E",
+                  "title": "A witness from every nation",
+                  "from": 75,
+                  "to": 75
+                },
+                {
+                  "label": "F",
+                  "pair": "F",
+                  "title": "Qārūn tyrannized his people",
+                  "from": 76,
+                  "to": 76
+                },
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "Seek the home of the Hereafter",
+                  "from": 77,
+                  "to": 77,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "H",
+                  "pair": "H",
+                  "title": "Do not forget your share; do good",
+                  "from": 77,
+                  "to": 77,
+                  "words": [
+                    7,
+                    16
+                  ],
+                  "enStartsAt": "and [yet], do not forget"
+                },
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "Desire not corruption in the land",
+                  "from": 77,
+                  "to": 77,
+                  "words": [
+                    17,
+                    26
+                  ],
+                  "enStartsAt": "And desire not"
+                },
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "\"Because of knowledge I have\"",
+                  "from": 78,
+                  "to": 78,
+                  "words": [
+                    1,
+                    6
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "K",
+                  "pair": "K",
+                  "title": "Greater generations destroyed before him",
+                  "from": 78,
+                  "to": 78,
+                  "words": [
+                    7,
+                    23
+                  ],
+                  "enStartsAt": "Did he not know"
+                },
+                {
+                  "label": "L",
+                  "pair": "L",
+                  "title": "The criminals will not be asked",
+                  "from": 78,
+                  "to": 78,
+                  "words": [
+                    24,
+                    28
+                  ],
+                  "enStartsAt": "But the criminals"
+                },
+                {
+                  "label": "K′",
+                  "pair": "K",
+                  "title": "Qārūn in his adornment",
+                  "from": 79,
+                  "to": 79
+                },
+                {
+                  "label": "J′",
+                  "pair": "J",
+                  "title": "Those given knowledge",
+                  "from": 80,
+                  "to": 80
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "The earth swallows him",
+                  "from": 81,
+                  "to": 81
+                },
+                {
+                  "label": "H′",
+                  "pair": "H",
+                  "title": "Allah extends and restricts provision",
+                  "from": 82,
+                  "to": 82
+                },
+                {
+                  "label": "G′",
+                  "pair": "G",
+                  "title": "That home of the Hereafter",
+                  "from": 83,
+                  "to": 83,
+                  "words": [
+                    1,
+                    3
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "F′",
+                  "pair": "F",
+                  "title": "For those who seek no exaltedness or corruption",
+                  "from": 83,
+                  "to": 83,
+                  "words": [
+                    4,
+                    14
+                  ],
+                  "enStartsAt": "We assign"
+                },
+                {
+                  "label": "E′",
+                  "pair": "E",
+                  "title": "A good deed and an evil deed",
+                  "from": 84,
+                  "to": 84
+                },
+                {
+                  "label": "D′",
+                  "pair": "D",
+                  "title": "My Lord knows who brings guidance",
+                  "from": 85,
+                  "to": 85
+                },
+                {
+                  "label": "C′",
+                  "pair": "C",
+                  "title": "The Book, a mercy from your Lord",
+                  "from": 86,
+                  "to": 86
+                },
+                {
+                  "label": "B′",
+                  "pair": "B",
+                  "title": "Do not be averted from His signs",
+                  "from": 87,
+                  "to": 87,
+                  "words": [
+                    1,
+                    9
+                  ],
+                  "enStartsAt": ""
+                },
+                {
+                  "label": "A′",
+                  "pair": "A",
+                  "title": "No deity except Him; to Him you return",
+                  "from": 87,
+                  "to": 88,
+                  "startWord": 10,
+                  "enStartsAt": "And invite"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "a-mirror:A1": {
+          "heading": "A1 and A1′",
+          "paragraphs": [
+            "The story of Moses opens with a prologue on Pharaoh's tyranny and closes with an epilogue on the message given to Moses and to the Messenger."
+          ]
+        },
+        "a-mirror:A2": {
+          "heading": "A2 and A2′",
+          "paragraphs": [
+            "Moses is thrown into the water and lives. Pharaoh and his army are thrown into the sea and drown."
+          ]
+        },
+        "a-mirror:A3": {
+          "heading": "A3 and A3′",
+          "paragraphs": [
+            "Pharaoh's wife asks him for a favor: to spare the child. Later, Pharaoh asks Haman for a favor: to build him a tower."
+          ]
+        },
+        "a-mirror:A4": {
+          "heading": "A4 and A4′",
+          "paragraphs": [
+            "The sister of Moses goes to Pharaoh's household and her words are accepted. Moses himself goes to Pharaoh and his words are rejected."
+          ]
+        },
+        "a-mirror:A5": {
+          "heading": "A5 and A5′",
+          "paragraphs": [
+            "Moses is returned to his mother. Later he finds a new family when he meets his father-in-law."
+          ]
+        },
+        "a-mirror:A6": {
+          "heading": "A6 and A6′",
+          "paragraphs": [
+            "Moses tries to help a man twice, and both times it goes wrong. He then helps two women at the well, and this time it goes well."
+          ]
+        },
+        "b-mirror:B1": {
+          "heading": "B1 and B1′",
+          "paragraphs": [
+            "Believers accept the guidance when it is recited to them. Disbelievers reject it and are questioned about it on the Day of Resurrection."
+          ]
+        },
+        "b-mirror:B2": {
+          "heading": "B2 and B2′",
+          "paragraphs": [
+            "Cities destroyed for their insolence are set beside the promise of what is with Allah, better and more lasting."
+          ]
+        },
+        "a-prime-mirror:A7": {
+          "heading": "A7 and A7′",
+          "paragraphs": [
+            "The story of Qārūn opens and closes with Allah: there is no deity except Him, His is the judgment, and to Him all are returned."
+          ]
+        },
+        "a-prime-mirror:A8": {
+          "heading": "A8 and A8′",
+          "paragraphs": [
+            "The crimes of Qārūn, his tyranny and pride in his wealth, are followed by their consequences: the earth swallows him and his home."
+          ]
+        },
+        "ring-1-6:A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "After brief remarks that introduce the story (āyāt 1–3), the ring begins with Pharaoh exalting himself and ends with him and all his followers in a state of fear."
+          ]
+        },
+        "ring-1-6:B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Pharaoh subjugated the Children of Israel, and the paired part shows Allah establishing that same people with power in the land."
+          ]
+        },
+        "ring-1-6:C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Pharaoh was killing the baby boys and oppressing the women. In the paired part, Allah makes them leaders, the opposite of an oppressed people, and heirs, which requires children."
+          ]
+        },
+        "ring-1-6:D": {
+          "heading": "D",
+          "paragraphs": [
+            "The center sums up Pharaoh's character and the damage he caused: \"he was of the corrupters.\""
+          ]
+        },
+        "mirror-7-13:E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "Allah inspires the mother of Moses to cast him into the river and not to fear or grieve (*lā taḥzanī*). The passage ends with Allah fulfilling His promise, giving her comfort so that she would not grieve (*lā taḥzana*)."
+          ]
+        },
+        "mirror-7-13:F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "Allah promises to return (*rādduhu*) Moses to his mother, and the corresponding part has Moses being returned (*radadnāhu*)."
+          ]
+        },
+        "mirror-7-13:G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "Pharaoh's household takes in Moses, and Pharaoh and his army are called deliberate sinners. In contrast, the sister of Moses directs them to her own household, which she calls sincere."
+          ]
+        },
+        "mirror-7-13:H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "Pharaoh's wife asks to keep Moses, and \"they do not perceive\" (*lā yashʿurūn*) what will follow. Similarly, the mother of Moses asks her daughter to follow him, and Pharaoh's people \"do not perceive\" (*lā yashʿurūn*) that she is watching her brother."
+          ]
+        },
+        "mirror-7-13:I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "At the center is the turmoil of the mother of Moses. Her heart is first described as empty (*fuʾād*, the emotional heart), then made firm (*qalb*, the settled heart). The first half of the passage is about the stress of losing her child, and the second half about getting him back."
+          ]
+        },
+        "mirror-14-16:J": {
+          "heading": "J and J′",
+          "paragraphs": [
+            "Allah gives Moses judgment and knowledge, a reward for those who do good. The passage ends with Moses using that wisdom to seek forgiveness for his mistake, and Allah forgives him at once."
+          ]
+        },
+        "mirror-14-16:K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "Moses entered the city at a time when its people were inattentive. It is then revealed that Moses himself was inattentive to Satan, even though Satan is a clear (*mubīn*) enemy."
+          ]
+        },
+        "mirror-14-16:L": {
+          "heading": "L and L′",
+          "paragraphs": [
+            "Two different actions of Moses. He first finds two men fighting, then he gets involved and strikes one of them, unintentionally killing him while trying to help the other."
+          ]
+        },
+        "mirror-14-16:M": {
+          "heading": "M and M′",
+          "paragraphs": [
+            "The center shows why Moses got into trouble. Two factions faced off, one from his own people and the other from the Egyptians, and he was drawn into choosing a side."
+          ]
+        },
+        "mirror-17-21:N": {
+          "heading": "N and N′",
+          "paragraphs": [
+            "Moses opens and closes the passage calling out, \"My Lord\" (*rabbi*). The first is a promise not to support the criminals, which complements his prayer to be saved from the wrongdoing people."
+          ]
+        },
+        "mirror-17-21:O": {
+          "heading": "O and O′",
+          "paragraphs": [
+            "Moses is in the city, and later leaves it, in the same state: fearful (*khāʾifan*) and anxious (*yataraqqab*)."
+          ]
+        },
+        "mirror-17-21:P": {
+          "heading": "P and P′",
+          "paragraphs": [
+            "Moses tells the man from his own people who sought his help that he is an evident deviator. In contrast, he is approached by a man of the city, from the other side, who offers his help and calls himself a sincere advisor."
+          ]
+        },
+        "mirror-17-21:Q": {
+          "heading": "Q and Q′",
+          "paragraphs": [
+            "The center sums up the passage with two different wants. Moses wants (*arāda*) to help, but he is accused of wanting (*turīdu*) to be a tyrant."
+          ]
+        },
+        "ring-22-24:R": {
+          "heading": "R and R′",
+          "paragraphs": [
+            "Moses begins the section turning toward Madyan and making a prayer. It ends with him turning to the shade and making another prayer."
+          ]
+        },
+        "ring-22-24:S": {
+          "heading": "S and S′",
+          "paragraphs": [
+            "Moses finds a crowd of people watering their flocks. The corresponding part has Moses watering the women's flock."
+          ]
+        },
+        "ring-22-24:T": {
+          "heading": "T and T′",
+          "paragraphs": [
+            "Moses finds two women holding back. They then explain why they were waiting."
+          ]
+        },
+        "ring-22-24:U": {
+          "heading": "U",
+          "paragraphs": [
+            "The ring centers on asking about the women's need. Just as they had a need, the outer parts of the ring speak of the needs of Moses."
+          ]
+        },
+        "mirror-25-27a:V": {
+          "heading": "V and V′",
+          "paragraphs": [
+            "The woman coming to Moses with modesty pairs with the offer to Moses to marry one of the daughters. Presumably the \"one of the two\" women who brought Moses is the same \"one of the two\" daughters who married him."
+          ]
+        },
+        "mirror-25-27a:W": {
+          "heading": "W and W′",
+          "paragraphs": [
+            "The woman says her father wants to reward Moses, but later we learn that she is the one who proposes the reward to her father."
+          ]
+        },
+        "mirror-25-27a:X": {
+          "heading": "X and X′",
+          "paragraphs": [
+            "Moses tells his story to his future father-in-law and is told he is free of its consequences. Taken together, the center speaks of his past, [W] and [W′] of his present, and [V] and [V′] of his future: his life to this point is summarized in this structure."
+          ]
+        },
+        "mirror-27b-28:Y": {
+          "heading": "Y and Y′",
+          "paragraphs": [
+            "The father offers Moses two options, and in the corresponding part Moses leaves his options open without committing to either."
+          ]
+        },
+        "mirror-27b-28:Z": {
+          "heading": "Z and Z′",
+          "paragraphs": [
+            "The father gives his selling points, not being hard on Moses and being among the righteous, and Moses accepts the offer."
+          ]
+        },
+        "mirror-29-35:A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "Moses travels with his family, his wife and children, and goes to a fire hoping for help. In the connected part, the now Prophet Moses asks for help from family again, his brother Aaron, who is made a prophet with him."
+          ]
+        },
+        "mirror-29-35:B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Allah speaks to Moses: \"Indeed, I am Allah, Lord (*rabb*) of the worlds.\" Moses later speaks to Allah and immediately calls on Him as \"My Lord\" (*rabbi*), asking for help with a matter only the Lord of all could handle."
+          ]
+        },
+        "mirror-29-35:C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "The section centers on the two signs Allah gave Moses at the mount, the staff and the hand, which serve as proofs of his prophethood."
+          ]
+        },
+        "mirror-36-43a:D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "Moses came with clear signs, but they denied him: \"We have not heard of this among our forefathers.\" Later, Allah says He gave Moses the Scripture, the greatest sign, after the former generations had been destroyed."
+          ]
+        },
+        "mirror-36-43a:E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "Moses speaks of the final home (*ʿāqibat ad-dār*) and says that wrongdoers do not succeed. The corresponding part shows the end (*ʿāqibah*) of those who denied the message: see how the end of the wrongdoers was."
+          ]
+        },
+        "mirror-36-43a:F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "Pharaoh mocks Moses and claims divinity. The linked āyah sums up why: he and his soldiers were arrogant and thought they would not be returned to Allah."
+          ]
+        },
+        "ring-43b-46:G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "Both parts speak of mercy (*raḥmah*) and a kind of guidance: the first mentions guidance, the second a warner. Both end with \"that they might be reminded\" (*laʿallahum yatadhakkarūn*)."
+          ]
+        },
+        "ring-43b-46:H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "Both parts share the wording \"And you were not at the side\" (*wa mā kunta bi-jānibi*)…when We revealed or called."
+          ]
+        },
+        "ring-43b-46:I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "The Messenger was not among the witnesses, nor was he a resident among the people of Madyan. Since he was not a resident, he could not have witnessed the events."
+          ]
+        },
+        "ring-43b-46:J": {
+          "heading": "J",
+          "paragraphs": [
+            "The ring centers on generations that came and passed. As the outer parts show, nations receive messengers, are given a chance, and are replaced by others over time."
+          ]
+        },
+        "mirror-47-52:K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "When a disaster strikes, the disbelievers say (*yaqūlū*), \"Why did You not send us a messenger?\" Allah then tells us that the word (*al-qawl*, from the same root) has been conveyed to them again and again, and others before them believed in it."
+          ]
+        },
+        "mirror-47-52:L": {
+          "heading": "L and L′",
+          "paragraphs": [
+            "When the truth came to them, they asked for what Moses was given and insulted the message. Allah then asks who is more astray than one who follows his desire without guidance from Allah, and says He does not guide the wrongdoing people, those who mock the message."
+          ]
+        },
+        "mirror-47-52:M": {
+          "heading": "M and M′",
+          "paragraphs": [
+            "First they are challenged to bring a scripture more guiding than both. In the corresponding part, Allah reveals the state of those who do not respond: they only follow their desires."
+          ]
+        },
+        "ring-53-57:N": {
+          "heading": "N and N′",
+          "paragraphs": [
+            "The section begins with the believers saying, \"We have believed in it,\" contrasted with those who say, \"If we were to follow the guidance with you, we would be swept from our land.\" The two rewards promised to the believers pair with the two gifts mentioned later: a safe sanctuary and fruits."
+          ]
+        },
+        "ring-53-57:O": {
+          "heading": "O and O′",
+          "paragraphs": [
+            "A description of turning away from the ignorant is connected to the fact that Allah is the one who guides, and He knows best who is guided."
+          ]
+        },
+        "ring-53-57:P": {
+          "heading": "P",
+          "paragraphs": [
+            "Allah reminds us that all guidance is in His control: \"you do not guide whom you love.\" These words concern Abū Ṭālib, the uncle of the Messenger, whom he loved dearly and who helped the early Muslim community greatly, but who did not accept faith before his death."
+          ]
+        },
+        "ring-58-59:Q": {
+          "heading": "Q and Q′",
+          "paragraphs": [
+            "Allah describes cities He destroyed for their insolence, then clarifies that He never destroys cities except while their people are wrongdoers."
+          ]
+        },
+        "ring-58-59:R": {
+          "heading": "R and R′",
+          "paragraphs": [
+            "No one has lived in those cities since their destruction, but Allah did not destroy them until they rejected a messenger He had sent among them."
+          ]
+        },
+        "ring-58-59:S": {
+          "heading": "S",
+          "paragraphs": [
+            "Allah inherits all, especially after He destroys a people."
+          ]
+        },
+        "mirror-60-61:T": {
+          "heading": "T and T′",
+          "paragraphs": [
+            "Both parts mention the enjoyment of worldly life (*matāʿ al-ḥayāt ad-dunyā*) and make clear that those who only indulge in it will be presented for punishment."
+          ]
+        },
+        "mirror-60-61:U": {
+          "heading": "U and U′",
+          "paragraphs": [
+            "What is with Allah is better and more lasting. The next part describes it as a good promise that the believer will obtain."
+          ]
+        },
+        "ring-62-68:V": {
+          "heading": "V and V′",
+          "paragraphs": [
+            "Allah will first ask the disbelievers to present their false gods. Later, He explains that He creates and chooses, and is above all they associate with Him."
+          ]
+        },
+        "ring-62-68:W": {
+          "heading": "W and W′",
+          "paragraphs": [
+            "The misleaders are depicted disowning their followers on the Day of Judgment. The corresponding part tells us to repent while we are still alive in order to be successful and avoid their fate."
+          ]
+        },
+        "ring-62-68:X": {
+          "heading": "X and X′",
+          "paragraphs": [
+            "The disbelievers will call on their false gods, who will not respond. Then they will be asked how they answered the messengers, and they will have no response either."
+          ]
+        },
+        "ring-62-68:Y": {
+          "heading": "Y",
+          "paragraphs": [
+            "The ring centers on a summary of the surrounding parts: the punishment could have been avoided had they followed guidance."
+          ]
+        },
+        "ring-69-88:A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "Both parts share much of the same language: \"Lord\" (*rabb*), \"there is no deity except Him\" (*lā ilāha illā huwa*), and \"His is the judgment, and to Him you will be returned\" (*lahu al-ḥukmu wa ilayhi turjaʿūn*)."
+          ]
+        },
+        "ring-69-88:B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "Allah describes His signs in nature, which point to a Creator. Toward the end of the *sūrah*, He warns not to be averted from His revealed signs."
+          ]
+        },
+        "ring-69-88:C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "Two kinds of mercy (*raḥmah*): the first is the night and the day, the second is revelation."
+          ]
+        },
+        "ring-69-88:D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "The disbelievers will be called to bring their false gods. In the corresponding āyah, the Messenger is told to say that Allah already knows who brings guidance and who is in clear error."
+          ]
+        },
+        "ring-69-88:E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "On the Day of Judgment, Allah will bring a witness, a prophet, from every nation and ask the disbelievers for their proof. The related āyah says that whoever does good will have better than it, and those who do evil will be recompensed only for what they did."
+          ]
+        },
+        "ring-69-88:F": {
+          "heading": "F and F′",
+          "paragraphs": [
+            "Qārūn was from the people of Moses, but he tyrannized them. The home of the Hereafter is for those who do not seek exaltedness on the earth or corruption."
+          ]
+        },
+        "ring-69-88:G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "Both parts share \"the home of the Hereafter\" (*ad-dār al-ākhirah*)."
+          ]
+        },
+        "ring-69-88:H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "Qārūn is told not to forget his share of this world and to do good with it. Then those who wished for his position say that Allah extends and restricts provision as He wills, and confers His favor."
+          ]
+        },
+        "ring-69-88:I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "Allah forbids spreading corruption in the land (*al-arḍ*), which connects to the fate of Qārūn, who was swallowed by the earth (*al-arḍ*) for his arrogance and corruption."
+          ]
+        },
+        "ring-69-88:J": {
+          "heading": "J and J′",
+          "paragraphs": [
+            "Qārūn claims he received his wealth through his own knowledge. In contrast, the true people of knowledge, described as having been given their knowledge, advise their people."
+          ]
+        },
+        "ring-69-88:K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "Allah destroyed people who were stronger and wealthier than Qārūn. The corresponding part shows Qārūn flaunting his power and wealth."
+          ]
+        },
+        "ring-69-88:L": {
+          "heading": "L",
+          "paragraphs": [
+            "The criminals will not be asked about their sins, much like Qārūn, who was swallowed up suddenly. This brief center sums up the state of Qārūn and those like him, and Allah's power to take people to account as He pleases."
+          ]
+        }
+      }
+    }
+  ]
+}

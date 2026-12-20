@@ -88,7 +88,11 @@ export interface InnerStructurePart {
   endWord?: number;
   /** @nullable */
   enStartsAt?: string | null;
+  /** @nullable */
+  innerStructure?: string | null;
 }
+
+export type InnerStructureViewInnerStructures = { [key: string]: unknown };
 
 export interface InnerStructureView {
   id: string;
@@ -97,11 +101,15 @@ export interface InnerStructureView {
   /** @nullable */
   credit: string | null;
   parts: InnerStructurePart[];
+  innerStructures?: InnerStructureViewInnerStructures;
 }
+
+export type InnerStructureGroupInnerStructures = { [key: string]: unknown };
 
 export interface InnerStructureGroup {
   appliesTo: string[];
   views: InnerStructureView[];
+  innerStructures?: InnerStructureGroupInnerStructures;
 }
 
 export type SurahReadingConnections = {[key: string]: ConnectionNote};
@@ -140,6 +148,7 @@ export interface AyahText {
 export interface SurahAttribution {
   provider: string;
   providerUrl: string;
+  translationId: number;
   translationName: string;
   fetchedAt: string;
 }
@@ -199,4 +208,12 @@ export interface SurahAudioResponse {
   audioUrl: string;
   timestamps: AyahTimestamp[];
 }
+
+export type GetSurahParams = {
+  /**
+   * Quran Foundation English translation ID (20 Sahih International, 85 M.A.S. Abdel Haleem, 84 Mufti Taqi Usmani). Defaults to 20.
+   * @minimum 1
+   */
+  translationId?: number;
+};
 

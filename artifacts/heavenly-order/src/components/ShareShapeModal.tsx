@@ -6,6 +6,12 @@ interface ShareShapeModalProps {
   onClose: () => void;
   data: SurahDetail;
   initialReadingId: string;
+  innerStructureKey?: string | null;
+  innerViewId?: string | null;
+  customPreviewUrl?: string | null;
+  customShareUrl?: string | null;
+  customFileSuffix?: string | null;
+  customShareLabel?: string | null;
   onToast: (message: string) => void;
 }
 
@@ -16,6 +22,12 @@ export function ShareShapeModal({
   onClose,
   data,
   initialReadingId,
+  innerStructureKey,
+  innerViewId,
+  customPreviewUrl,
+  customShareUrl,
+  customFileSuffix,
+  customShareLabel,
   onToast,
 }: ShareShapeModalProps) {
   const [busy, setBusy] = useState(false);
@@ -45,9 +57,23 @@ export function ShareShapeModal({
   const selectedReading: SurahReading | undefined = data.readings.find(
     (reading) => reading.id === initialReadingId,
   );
-  const previewUrl = selectedReading
-    ? `/api/share/${encodeURIComponent(String(data.surah))}.png?reading=${encodeURIComponent(selectedReading.id)}`
-    : null;
+  const selectedInnerView =
+    selectedReading && innerStructureKey && innerViewId
+      ? selectedReading.innerStructures?.[innerStructureKey]?.views.find(
+          (view) => view.id === innerViewId,
+        )
+      : undefined;
+  const previewParams = new URLSearchParams();
+  if (selectedReading) previewParams.set("reading", selectedReading.id);
+  if (innerStructureKey && innerViewId) {
+    previewParams.set("innerStructure", innerStructureKey);
+    previewParams.set("innerView", innerViewId);
+  }
+  const previewUrl =
+    customPreviewUrl ??
+    (selectedReading
+      ? `/api/share/${encodeURIComponent(String(data.surah))}.png?${previewParams.toString()}`
+      : null);
   const currentPreviewStatus =
     previewUrl && previewState?.url === previewUrl
       ? previewState.status
@@ -56,9 +82,18 @@ export function ShareShapeModal({
     previewUrl && previewState?.url === previewUrl
       ? previewState.height
       : undefined;
-  const shareUrl = `https://${SHARE_SITE_HOST}/${data.surah}`;
-  const fileSuffix = selectedReading?.id ?? "shape";
+  const shareUrl = customShareUrl ?? `https://${SHARE_SITE_HOST}/${data.surah}`;
+  const fileSuffix =
+    customFileSuffix ??
+    selectedInnerView?.id ??
+    selectedReading?.id ??
+    "shape";
   const fileName = `heavenly-order-surah-${data.surah}-${fileSuffix}.png`;
+  const sharedShapeLabel =
+    customShareLabel ??
+    selectedInnerView?.label ??
+    selectedReading?.label ??
+    "shape";
 
   const fetchSelectedImage = async (): Promise<Blob> => {
     if (!previewUrl || !selectedReading) {
@@ -109,8 +144,8 @@ export function ShareShapeModal({
       const blob = await fetchSelectedImage();
       const file = new File([blob], fileName, { type: "image/png" });
       const shareData: ShareData = {
-        title: `Sūrat ${data.name} — Heavenly Order`,
-        text: `The shape of Sūrat ${data.name} (Sūrah ${data.surah}). Read the connections at ${shareUrl}`,
+        title: `Sūrat ${data.name} — ${sharedShapeLabel}`,
+        text: `The ${sharedShapeLabel} structure of Sūrat ${data.name} (Sūrah ${data.surah}). Read the connections at ${shareUrl}`,
         url: shareUrl,
         files: [file],
       };
@@ -181,7 +216,7 @@ export function ShareShapeModal({
               <img
                 key={`${previewUrl}-${previewAttempt}`}
                 src={previewUrl}
-                alt={`Share image for Sūrat ${data.name}, ${selectedReading.label} reading. A structured map of its sections and āyah ranges.`}
+                alt={`Share image for Sūrat ${data.name}, ${sharedShapeLabel}. A structured map of its sections and āyah ranges.`}
                 data-testid="img-share-preview"
                 onLoad={(event) =>
                   setPreviewState({
@@ -228,7 +263,7 @@ export function ShareShapeModal({
                     Image unavailable
                   </span>
                   <span className="font-sans text-[13px] leading-relaxed">
-                    We couldn’t load the {selectedReading.label} reading image.
+                    We couldn’t load the {sharedShapeLabel} image.
                   </span>
                   <button
                     type="button"

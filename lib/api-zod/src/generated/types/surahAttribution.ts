@@ -9,6 +9,7 @@
 export interface SurahAttribution {
   provider: string;
   providerUrl: string;
+  translationId: number;
   translationName: string;
   fetchedAt: string;
 }

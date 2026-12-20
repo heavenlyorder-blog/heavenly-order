@@ -12,13 +12,21 @@ import type {
   SurahSection,
 } from "@workspace/api-client-react";
 import { BottomSheet } from "./BottomSheet";
-import { formatSectionAyahRange, pairColor } from "@/lib/pairs";
+import {
+  formatAyahRange,
+  formatSectionAyahRange,
+  pairColor,
+} from "@/lib/pairs";
 import { sliceAyahForPart } from "@/lib/partial-ayah";
 import {
   renderInlineItalics,
   renderTextWithQuranicSymbols,
 } from "@/lib/rich-text";
-import { sectionConnectionKey } from "@/lib/shape-layout";
+import {
+  buildShapeRows,
+  parallelRound,
+  sectionConnectionKey,
+} from "@/lib/shape-layout";
 
 interface ConnectionsProps {
   open: boolean;
@@ -29,6 +37,7 @@ interface ConnectionsProps {
   reading: SurahReading | null;
   ayahs: AyahText[];
   dark: boolean;
+  onShareInnerView: (structureKey: string, viewId: string) => void;
 }
 
 function formatCredit(credit: string | null | undefined): string | null {
@@ -197,6 +206,7 @@ function ConnectionsBody({
   reading,
   ayahs,
   dark,
+  onShareInnerView,
 }: Omit<ConnectionsProps, "onClose">) {
   const [tab, setTab] = useState<"text" | "inner">(initialTab);
   const [viewId, setViewId] = useState<string | null>(null);
@@ -322,9 +332,7 @@ function ConnectionsBody({
           pair === null
             ? items
             : [...items].sort((left, right) => {
-                const leftIsPrimed = /[′']/u.test(left.label);
-                const rightIsPrimed = /[′']/u.test(right.label);
-                return Number(leftIsPrimed) - Number(rightIsPrimed);
+                return parallelRound(left.label) - parallelRound(right.label);
               });
         innerGroups.push({
           key: pair ?? items[0]?.label ?? "opening",
@@ -348,6 +356,19 @@ function ConnectionsBody({
   }
 
   const creditText = formatCredit(activeView?.credit);
+  const innerShapeRows = activeView
+    ? buildShapeRows({
+        shape: activeView.shape,
+        sections: activeView.parts.map((part) => ({
+          ...part,
+          title: part.title ?? part.label,
+        })),
+      })
+    : [];
+  const innerRoundCount = Math.max(
+    1,
+    ...innerShapeRows.map((row) => row.sectionIndexes.length),
+  );
 
   return (
     <div className="flex flex-col gap-[14px]">
@@ -601,6 +622,110 @@ function ConnectionsBody({
               {creditText}
             </p>
           )}
+
+          <section
+            className="rounded-[12px] border p-3"
+            style={{
+              background: "var(--ho-card)",
+              borderColor: "var(--ho-line2)",
+            }}
+            aria-label="Shape map"
+            data-testid="inner-shape-map"
+          >
+            <div className="mb-2 flex items-center justify-between gap-2">
+              <p
+                className="m-0 font-sans text-[12px] font-semibold uppercase tracking-[0.06em]"
+                style={{ color: "var(--ho-muted)" }}
+              >
+                Shape map
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  if (selectedStructureKey && activeView) {
+                    onShareInnerView(selectedStructureKey, activeView.id);
+                  }
+                }}
+                data-testid={`button-share-inner-view-${activeView.id}`}
+                className="min-h-[34px] px-3 rounded-[17px] border-0 cursor-pointer font-sans text-[12px] font-semibold"
+                style={{
+                  background: color,
+                  color: "var(--ho-on-accent)",
+                }}
+              >
+                Share image
+              </button>
+            </div>
+            {activeView.shape.toLowerCase() === "parallel" &&
+              innerRoundCount > 1 && (
+                <div
+                  className="mb-1.5 grid gap-1.5"
+                  style={{
+                    gridTemplateColumns: `repeat(${innerRoundCount}, minmax(0, 1fr))`,
+                  }}
+                  aria-label="Parallel rounds"
+                >
+                  {Array.from({ length: innerRoundCount }, (_, index) => (
+                    <span
+                      key={`inner-round-${index + 1}`}
+                      className="text-center font-sans text-[10px] font-semibold uppercase tracking-[0.04em]"
+                      style={{ color: "var(--ho-muted)" }}
+                    >
+                      Round {index + 1}
+                    </span>
+                  ))}
+                </div>
+              )}
+            <div className="flex flex-col gap-1.5">
+              {innerShapeRows.map((row, rowIndex) => {
+                const pad = Math.min(row.indentLevel * 14, 42);
+                return (
+                  <div
+                    key={`inner-map-row-${rowIndex}`}
+                    className="grid gap-1.5"
+                    style={{
+                      paddingLeft: row.fullWidth ? 0 : pad,
+                      paddingRight: row.fullWidth ? 0 : pad,
+                      gridTemplateColumns: `repeat(${row.sectionIndexes.length}, minmax(0, 1fr))`,
+                    }}
+                  >
+                    {row.sectionIndexes.map((partIndex) => {
+                      const part = activeView.parts[partIndex];
+                      const partColor = pairColor(part.pair ?? part.label, dark);
+                      return (
+                        <div
+                          key={`${part.label}-${partIndex}`}
+                          className="flex min-w-0 items-center gap-1.5 rounded-[8px] px-2 py-1.5"
+                          style={{
+                            background: partColor.tint,
+                            color: "var(--ho-ink)",
+                          }}
+                          title={`${part.label}: ${part.title}`}
+                          aria-label={`${part.label}: ${part.title}`}
+                        >
+                          <span
+                            className="shrink-0 rounded-[4px] px-1.5 py-0.5 font-sans text-[10px] font-semibold"
+                            style={{
+                              background: partColor.color,
+                              color: "var(--ho-on-accent)",
+                            }}
+                          >
+                            {part.label}
+                          </span>
+                          <span
+                            className="min-w-0 truncate font-sans text-[10px] font-medium"
+                            style={{ color: "var(--ho-muted)" }}
+                          >
+                            {formatAyahRange(part.from, part.to)}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                );
+              })}
+            </div>
+          </section>
 
           {innerGroups.map((group) => {
             const isOpen =

@@ -1,0 +1,483 @@
+{
+  "surah": 48,
+  "name": "al-Fatḥ",
+  "englishName": "The Triumph",
+  "arabicName": "الفتح",
+  "ayahCount": 29,
+  "revelation": "Madinan",
+  "neighbors": {
+    "previous": {
+      "surah": 47,
+      "name": "Muḥammad"
+    },
+    "next": {
+      "surah": 49,
+      "name": "al-Ḥujurāt"
+    }
+  },
+  "readings": [
+    {
+      "id": "eleven-parts",
+      "label": "Eleven parts",
+      "shape": "ring",
+      "credit": "Proposed by Nouman Ali Khan",
+      "note": null,
+      "sections": [
+        {
+          "label": "A",
+          "pair": "A",
+          "title": "Promise of triumph; forgiveness",
+          "from": 1,
+          "to": 3
+        },
+        {
+          "label": "B",
+          "pair": "B",
+          "title": "He sent down tranquility",
+          "from": 4,
+          "to": 6
+        },
+        {
+          "label": "C",
+          "pair": "C",
+          "title": "To Allah belong the soldiers of the heavens and the earth",
+          "from": 7,
+          "to": 7
+        },
+        {
+          "label": "D",
+          "pair": "D",
+          "title": "The pledge",
+          "from": 8,
+          "to": 10
+        },
+        {
+          "label": "E",
+          "pair": "E",
+          "title": "Those who remained behind",
+          "from": 11,
+          "to": 13
+        },
+        {
+          "label": "F",
+          "pair": "F",
+          "title": "Allah's dominion and forgiveness",
+          "from": 14,
+          "to": 14
+        },
+        {
+          "label": "E′",
+          "pair": "E",
+          "title": "Those who remained behind",
+          "from": 15,
+          "to": 17
+        },
+        {
+          "label": "D′",
+          "pair": "D",
+          "title": "The pledge",
+          "from": 18,
+          "to": 21
+        },
+        {
+          "label": "C′",
+          "pair": "C",
+          "title": "The enemies cannot defeat you",
+          "from": 22,
+          "to": 23
+        },
+        {
+          "label": "B′",
+          "pair": "B",
+          "title": "He sent down tranquility",
+          "from": 24,
+          "to": 26
+        },
+        {
+          "label": "A′",
+          "pair": "A",
+          "title": "The promise of triumph explained; forgiveness",
+          "from": 27,
+          "to": 29
+        }
+      ],
+      "connections": {
+        "A": {
+          "heading": "A and A′",
+          "paragraphs": [
+            "The *sūrah* begins with Allah telling the dejected Muslims that they had been granted a clear triumph, without yet explaining it, and promising them forgiveness. It ends on the same note: Allah explains what He meant by the triumph, praises the Messenger and his companions for their resolve, and again promises forgiveness to those who believe and do righteous deeds."
+          ]
+        },
+        "B": {
+          "heading": "B and B′",
+          "paragraphs": [
+            "[B] begins with Allah sending down tranquility *fī* (into) the hearts of the believers. The corresponding section speaks of His tranquility sent down *ʿalā* (upon) the believers.",
+            "The two prepositions fit the state of the Muslims each time. In [B], angry at being turned away so close to the Kaʿbah, they needed tranquility sent into their hearts to calm the rage in their chests. In [B′], facing the possibility of fighting the Makkans unprepared, their fear was eased by tranquility coming upon them, perhaps because fear is more passing than anger and is usually described in outward terms, like skin crawling or trembling hands."
+          ]
+        },
+        "C": {
+          "heading": "C and C′",
+          "paragraphs": [
+            "In [C], Allah states that the soldiers of the heavens and the earth belong to Him alone. [C′] reinforces this: had the disbelievers fought, they would have turned their backs in defeat, as Allah's way has been in the past."
+          ]
+        },
+        "D": {
+          "heading": "D and D′",
+          "paragraphs": [
+            "Both sections praise the believers for pledging themselves to the cause and promise them reward, in this life through conquest and spoils, and in the next."
+          ]
+        },
+        "E": {
+          "heading": "E and E′",
+          "paragraphs": [
+            "Both sections speak of those who did not go out with the Muslims, some of them blameworthy and some excused."
+          ]
+        },
+        "F": {
+          "heading": "F",
+          "paragraphs": [
+            "The ring centers on Allah's dominion over everything and His power to forgive whom He wills. The central theme of forgiveness matches how the *sūrah* begins and ends."
+          ]
+        }
+      }
+    },
+    {
+      "id": "three-parts",
+      "label": "Three parts",
+      "shape": "ring",
+      "credit": null,
+      "note": null,
+      "sections": [
+        {
+          "label": "S",
+          "pair": "S",
+          "title": "Believers versus disbelievers",
+          "from": 1,
+          "to": 9,
+          "innerStructure": "S"
+        },
+        {
+          "label": "T",
+          "pair": "T",
+          "title": "Allah's control over forgiveness and punishment",
+          "from": 10,
+          "to": 19,
+          "innerStructure": "T"
+        },
+        {
+          "label": "S′",
+          "pair": "S",
+          "title": "Believers versus disbelievers",
+          "from": 20,
+          "to": 29,
+          "innerStructure": "S′"
+        }
+      ],
+      "connections": {
+        "S": {
+          "heading": "S and S′",
+          "paragraphs": [
+            "Both outer thirds set the believers against the disbelievers. The first opens with the triumph, the tranquility sent to the believers and the fate of each group. The last closes with the promised conquest, the chauvinism of the disbelievers, and the description of the believers in the Torah and the Gospel."
+          ]
+        },
+        "T": {
+          "heading": "T",
+          "paragraphs": [
+            "At the center is Allah's control over forgiveness and punishment: \"And to Allah belongs the dominion of the heavens and the earth. He forgives whom He wills and punishes whom He wills.\""
+          ]
+        }
+      },
+      "innerStructures": {
+        "S": {
+          "appliesTo": [
+            "S"
+          ],
+          "views": [
+            {
+              "id": "g-mirror",
+              "label": "Six parts",
+              "shape": "mirror",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "G",
+                  "pair": "G",
+                  "title": "A clear triumph, forgiveness and guidance",
+                  "from": 1,
+                  "to": 3
+                },
+                {
+                  "label": "H",
+                  "pair": "H",
+                  "title": "Tranquility; the soldiers of the heavens and the earth",
+                  "from": 4,
+                  "to": 4
+                },
+                {
+                  "label": "I",
+                  "pair": "I",
+                  "title": "The believers admitted to gardens",
+                  "from": 5,
+                  "to": 5
+                },
+                {
+                  "label": "I′",
+                  "pair": "I",
+                  "title": "The hypocrites and polytheists punished",
+                  "from": 6,
+                  "to": 6
+                },
+                {
+                  "label": "H′",
+                  "pair": "H",
+                  "title": "The soldiers of the heavens and the earth",
+                  "from": 7,
+                  "to": 7
+                },
+                {
+                  "label": "G′",
+                  "pair": "G",
+                  "title": "Sent as a witness, bringer of good tidings and warner",
+                  "from": 8,
+                  "to": 9
+                }
+              ]
+            }
+          ]
+        },
+        "T": {
+          "appliesTo": [
+            "T"
+          ],
+          "views": [
+            {
+              "id": "j-ring",
+              "label": "Five parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "J",
+                  "pair": "J",
+                  "title": "Pledging allegiance to Allah",
+                  "from": 10,
+                  "to": 10
+                },
+                {
+                  "label": "K",
+                  "pair": "K",
+                  "title": "The Bedouins who remained behind make excuses",
+                  "from": 11,
+                  "to": 13
+                },
+                {
+                  "label": "L",
+                  "pair": "L",
+                  "title": "He forgives whom He wills and punishes whom He wills",
+                  "from": 14,
+                  "to": 14
+                },
+                {
+                  "label": "K′",
+                  "pair": "K",
+                  "title": "Those who remained behind ask to follow",
+                  "from": 15,
+                  "to": 17
+                },
+                {
+                  "label": "J′",
+                  "pair": "J",
+                  "title": "Allah pleased with those who pledged under the tree",
+                  "from": 18,
+                  "to": 19
+                }
+              ]
+            }
+          ]
+        },
+        "S′": {
+          "appliesTo": [
+            "S′"
+          ],
+          "views": [
+            {
+              "id": "m-ring",
+              "label": "Eleven parts",
+              "shape": "ring",
+              "credit": null,
+              "parts": [
+                {
+                  "label": "M",
+                  "pair": "M",
+                  "title": "The promise of much booty and other victories",
+                  "from": 20,
+                  "to": 21
+                },
+                {
+                  "label": "N",
+                  "pair": "N",
+                  "title": "Had the disbelievers fought, they would have fled",
+                  "from": 22,
+                  "to": 22
+                },
+                {
+                  "label": "O",
+                  "pair": "O",
+                  "title": "The established way of Allah never changes",
+                  "from": 23,
+                  "to": 23
+                },
+                {
+                  "label": "P",
+                  "pair": "P",
+                  "title": "He withheld their hands from you and yours from them",
+                  "from": 24,
+                  "to": 24
+                },
+                {
+                  "label": "Q",
+                  "pair": "Q",
+                  "title": "Kept from al-Masjid al-Ḥarām",
+                  "from": 25,
+                  "to": 25
+                },
+                {
+                  "label": "R",
+                  "pair": "R",
+                  "title": "The chauvinism of ignorance and the tranquility of the believers",
+                  "from": 26,
+                  "to": 26
+                },
+                {
+                  "label": "Q′",
+                  "pair": "Q",
+                  "title": "You will surely enter al-Masjid al-Ḥarām",
+                  "from": 27,
+                  "to": 27
+                },
+                {
+                  "label": "P′",
+                  "pair": "P",
+                  "title": "His religion manifest over all religion",
+                  "from": 28,
+                  "to": 29,
+                  "endWord": 10
+                },
+                {
+                  "label": "O′",
+                  "pair": "O",
+                  "title": "Their description in the Torah",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    11,
+                    28
+                  ],
+                  "enStartsAt": "You see them"
+                },
+                {
+                  "label": "N′",
+                  "pair": "N",
+                  "title": "Their description in the Gospel",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    29,
+                    44
+                  ],
+                  "enStartsAt": "And their description in the Gospel"
+                },
+                {
+                  "label": "M′",
+                  "pair": "M",
+                  "title": "Forgiveness and a great reward",
+                  "from": 29,
+                  "to": 29,
+                  "words": [
+                    45,
+                    54
+                  ],
+                  "enStartsAt": "Allāh has promised"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "innerConnections": {
+        "g-mirror:G": {
+          "heading": "G and G′",
+          "paragraphs": [
+            "The structure begins and ends with Allah giving the Messenger great gifts, a triumph and his prophethood. Each time, the gift is followed at once by its purpose: forgiveness, and guidance for the people."
+          ]
+        },
+        "g-mirror:H": {
+          "heading": "H and H′",
+          "paragraphs": [
+            "Both parts repeat that the soldiers of the heavens and the earth belong to Allah alone."
+          ]
+        },
+        "g-mirror:I": {
+          "heading": "I and I′",
+          "paragraphs": [
+            "The center begins with the believers and their reward, and ends with the opposite group, the hypocrites and polytheists, and their outcome if they remain on disbelief."
+          ]
+        },
+        "j-ring:J": {
+          "heading": "J and J′",
+          "paragraphs": [
+            "The ring begins and ends with Allah praising those who pledged themselves to Allah and His Messenger."
+          ]
+        },
+        "j-ring:K": {
+          "heading": "K and K′",
+          "paragraphs": [
+            "Both parts begin by censuring those who did not go out with the Muslims, and both end warning those who disbelieve or disobey Allah and His Messenger of a painful punishment."
+          ]
+        },
+        "j-ring:L": {
+          "heading": "L",
+          "paragraphs": [
+            "The ring centers on Allah's absolute control over our existence. He alone forgives, and He alone punishes."
+          ]
+        },
+        "m-ring:M": {
+          "heading": "M and M′",
+          "paragraphs": [
+            "The ring begins and ends with Allah's promise. The first part gives its details, and the last sums it up as \"forgiveness and a great reward.\""
+          ]
+        },
+        "m-ring:N": {
+          "heading": "N and N′",
+          "paragraphs": [
+            "Both parts refer to the disbelievers being defeated and overcome by the believers."
+          ]
+        },
+        "m-ring:O": {
+          "heading": "O and O′",
+          "paragraphs": [
+            "Allah first states that His *sunnah* (established way) never changes. As if to reinforce it, the corresponding part describes the prayer of the believers, the same as found in earlier scripture."
+          ]
+        },
+        "m-ring:P": {
+          "heading": "P and P′",
+          "paragraphs": [
+            "In the first part, Allah tells how He held the Muslims back from fighting the disbelievers when they came for *ʿumrah*. The corresponding part tells the Messenger that his religion will prevail over all religion."
+          ]
+        },
+        "m-ring:Q": {
+          "heading": "Q and Q′",
+          "paragraphs": [
+            "The first part acknowledges that the Muslims were kept from al-Masjid al-Ḥarām. The corresponding part promises they will enter it in safety. Both explain why the Muslims were held back from entering by force: Allah did not want them to harm believers among the Makkans whom they did not know. Allah ends the point with, \"He knew what you did not know and has arranged before that a conquest near [at hand].\""
+          ]
+        },
+        "m-ring:R": {
+          "heading": "R",
+          "paragraphs": [
+            "The ring centers on the difference between the hearts of the believers and the disbelievers: chauvinism in one, tranquility and the word of righteousness in the other."
+          ]
+        }
+      }
+    }
+  ]
+}
